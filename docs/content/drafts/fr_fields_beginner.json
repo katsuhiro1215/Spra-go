@@ -1,0 +1,5257 @@
+{
+ "country_name": "フランス",
+ "country_code": "FR",
+ "difficulty": "初級",
+ "stages": [
+  {
+   "stage_number": 21,
+   "theme_key": "phrase",
+   "theme_name": "フランス語とマナー",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR01-B-001",
+     "type": "multiple_choice",
+     "prompt": "フランスのパン屋に来たよ。店の人にパンをたのむ前に、まず何をする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "あいさつをする",
+       "is_correct": true
+      },
+      {
+       "label": "お金をわたす",
+       "is_correct": false
+      },
+      {
+       "label": "ほしい数を言う",
+       "is_correct": false
+      },
+      {
+       "label": "パンを受け取る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "小さなお店では、買いたいものをたのむ前にあいさつするよ。",
+     "image": "/quiz/fr/fr01-shop-counter.webp"
+    },
+    {
+     "key": "FR01-B-002",
+     "type": "multiple_choice",
+     "prompt": "フランスの食たくで、長いパンを一口分だけ食べたい。どんな取り方をよくする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フォークで切り分ける",
+       "is_correct": false
+      },
+      {
+       "label": "手でちぎる",
+       "is_correct": true
+      },
+      {
+       "label": "そのままかじる",
+       "is_correct": false
+      },
+      {
+       "label": "ナイフで切り分ける",
+       "is_correct": false
+      }
+     ],
+     "explanation": "食たくのパンは、食べる分を手で小さくちぎるよ。",
+     "image": "/quiz/fr/fr01-bread-at-table.webp"
+    },
+    {
+     "key": "FR01-B-003",
+     "type": "multiple_choice",
+     "prompt": "パリの地下てつがえきに着いたよ。ドアのところでは、どの人が先に通る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "近くのいすで待った人",
+       "is_correct": false
+      },
+      {
+       "label": "電車の中からおりる人",
+       "is_correct": true
+      },
+      {
+       "label": "ホームに来たばかりの人",
+       "is_correct": false
+      },
+      {
+       "label": "いちばん先に乗りに来た人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "先におりてもらうと、乗る人も中に入りやすいね。",
+     "image": "/quiz/fr/fr01-metro-exit.webp"
+    },
+    {
+     "key": "FR01-B-004",
+     "type": "multiple_choice",
+     "prompt": "花屋さんで「ブーケを作ってください」とたのんだよ。受け取るものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "花びん",
+       "is_correct": false
+      },
+      {
+       "label": "花のなえ",
+       "is_correct": false
+      },
+      {
+       "label": "花のたね",
+       "is_correct": false
+      },
+      {
+       "label": "花たば",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ブーケは、花をたばねたもの。フランス語から来た言葉だよ。"
+    },
+    {
+     "key": "FR01-B-005",
+     "type": "true_false",
+     "prompt": "フランスの食たくで、食事のナプキンをひざに広げる。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ひざに広げれば、パンくずなどが服につきにくいね。"
+    },
+    {
+     "key": "FR01-B-006",
+     "type": "multiple_choice",
+     "prompt": "パリの電車の中で、スマホでどうがを見るよ。まわりに音が聞こえないようにするには？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スマホをひざの上におく",
+       "is_correct": false
+      },
+      {
+       "label": "スピーカーの音を切る",
+       "is_correct": true
+      },
+      {
+       "label": "手で画面をおおう",
+       "is_correct": false
+      },
+      {
+       "label": "スマホを自分に向ける",
+       "is_correct": false
+      }
+     ],
+     "explanation": "電車の中でどうがを見るときは、音がまわりに聞こえないようにしよう。"
+    },
+    {
+     "key": "FR01-B-007",
+     "type": "multiple_choice",
+     "prompt": "日本の「クレヨン」はフランス語から来た言葉だよ。どんな遊びに使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "紙を切って形を作る",
+       "is_correct": false
+      },
+      {
+       "label": "紙をはってかざる",
+       "is_correct": false
+      },
+      {
+       "label": "紙にあなをあける",
+       "is_correct": false
+      },
+      {
+       "label": "紙に色をぬる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "日本では、絵に色をぬる道具の一つをクレヨンとよぶよ。"
+    },
+    {
+     "key": "FR01-B-008",
+     "type": "multiple_choice",
+     "prompt": "フランスで手紙を出すよ。ふうとうの表のどこに切手をはる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "左上のすみ",
+       "is_correct": false
+      },
+      {
+       "label": "左下のすみ",
+       "is_correct": false
+      },
+      {
+       "label": "右下のすみ",
+       "is_correct": false
+      },
+      {
+       "label": "右上のすみ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスでは、ふうとうの右上に切手をはるよ。"
+    },
+    {
+     "key": "FR01-B-009",
+     "type": "multiple_choice",
+     "prompt": "フランスの「ビズ」は、親しい人どうしが顔を近づけるあいさつ。顔のどこを近づける？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "あごの下",
+       "is_correct": false
+      },
+      {
+       "label": "はなの先",
+       "is_correct": false
+      },
+      {
+       "label": "ほっぺた",
+       "is_correct": true
+      },
+      {
+       "label": "ひたい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ビズは、ほっぺたを近づけてかわすあいさつだよ。",
+     "image": "/quiz/fr/fr01-bise.webp"
+    },
+    {
+     "key": "FR01-B-010",
+     "type": "multiple_choice",
+     "prompt": "フランスの食たく。みんなで分ける大きなおさらのとなりに、とり分け用のスプーンがあるよ。どうやって取る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "自分のさらですくい取る",
+       "is_correct": false
+      },
+      {
+       "label": "そえてあるスプーンで取る",
+       "is_correct": true
+      },
+      {
+       "label": "口をつけた道具で取る",
+       "is_correct": false
+      },
+      {
+       "label": "自分の手でつまみ取る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "みんなで分けるりょうりには、そえてあるとり分け用の道具を使うよ。"
+    },
+    {
+     "key": "FR01-B-011",
+     "type": "multiple_choice",
+     "prompt": "パリの電車で、立っているのがむずかしそうな人が来たよ。ゆう先せきにすわっていたら、どうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "自分のせきをゆずる",
+       "is_correct": true
+      },
+      {
+       "label": "つめて立つように言う",
+       "is_correct": false
+      },
+      {
+       "label": "近くの人に立つように言う",
+       "is_correct": false
+      },
+      {
+       "label": "ずっとすわって待つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゆう先せきは、立っているのがむずかしい人が使うせきだよ。"
+    },
+    {
+     "key": "FR01-B-012",
+     "type": "multiple_choice",
+     "prompt": "日本でも聞く「パティシエ」はフランス語から来た言葉。どんなものを作る仕事？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ケーキやクッキー",
+       "is_correct": true
+      },
+      {
+       "label": "かばんやくつ",
+       "is_correct": false
+      },
+      {
+       "label": "いすやテーブル",
+       "is_correct": false
+      },
+      {
+       "label": "コップやおさら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パティシエは、ケーキやクッキーなどのおかしを作る人だよ。"
+    },
+    {
+     "key": "FR01-B-013",
+     "type": "true_false",
+     "prompt": "フランスの家で、みんなと食事をするよ。自分の分だけ先に来たので、すぐ食べ始める。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "みんなにりょうりが行きわたってから食べ始めるのがさほうだよ。"
+    },
+    {
+     "key": "FR01-B-014",
+     "type": "multiple_choice",
+     "prompt": "パリの地下てつがこんでいるよ。せおっているリュックはどうするといい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "せおったまま人にせを向ける",
+       "is_correct": false
+      },
+      {
+       "label": "せ中からおろして手に持つ",
+       "is_correct": true
+      },
+      {
+       "label": "リュックをせおい直して立つ",
+       "is_correct": false
+      },
+      {
+       "label": "人が通るところにおいておく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "こんだ車内ではリュックをおろすと、まわりの人に当たりにくいよ。"
+    },
+    {
+     "key": "FR01-B-015",
+     "type": "multiple_choice",
+     "prompt": "フランスのお店で、パンを一つたのむよ。「パンを一つ」に、どんな言葉をそえるとていねい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "おわかれの言葉",
+       "is_correct": false
+      },
+      {
+       "label": "おわびの言葉",
+       "is_correct": false
+      },
+      {
+       "label": "おねがいの言葉",
+       "is_correct": true
+      },
+      {
+       "label": "おいわいの言葉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「シルヴプレ」のような、おねがいの言葉をそえるとていねいだよ。"
+    },
+    {
+     "key": "FR01-B-016",
+     "type": "multiple_choice",
+     "prompt": "フランスの家に食事にまねかれたよ。お礼の気持ちでわたす小さなおくり物として、よくあるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "花やチョコレート",
+       "is_correct": true
+      },
+      {
+       "label": "せっけんやはブラシ",
+       "is_correct": false
+      },
+      {
+       "label": "さらやスプーン",
+       "is_correct": false
+      },
+      {
+       "label": "ペンやノート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "お食事にまねかれた時に、花やチョコレートを持っていく人もいるよ。"
+    },
+    {
+     "key": "FR01-B-017",
+     "type": "multiple_choice",
+     "prompt": "パリの電車で、おやつの空のふくろが手元にあるよ。どうするといい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "持ち帰ってすてる",
+       "is_correct": true
+      },
+      {
+       "label": "えきのベンチにおく",
+       "is_correct": false
+      },
+      {
+       "label": "いすの下に入れる",
+       "is_correct": false
+      },
+      {
+       "label": "いすの横にはさむ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "次の人にも気持ちよく使ってもらえるよう、ごみはその場にのこさないよ。"
+    },
+    {
+     "key": "FR01-B-018",
+     "type": "multiple_choice",
+     "prompt": "学校で「すきな遊びを教えて」と、クラスのみんなに同じ紙をくばったよ。これは何？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "グループ分け",
+       "is_correct": false
+      },
+      {
+       "label": "プリントの時間表",
+       "is_correct": false
+      },
+      {
+       "label": "なまえカード",
+       "is_correct": false
+      },
+      {
+       "label": "アンケート",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アンケートは、みんなに同じことをたずねて答えを集めることだよ。"
+    },
+    {
+     "key": "FR01-B-019",
+     "type": "multiple_choice",
+     "prompt": "フランスのレストランで、店の人に気づいてもらいたい。どんなやり方がいい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "おさらをたたいて知らせる",
+       "is_correct": false
+      },
+      {
+       "label": "通路に出て大声でよぶ",
+       "is_correct": false
+      },
+      {
+       "label": "ナプキンを広げてふる",
+       "is_correct": false
+      },
+      {
+       "label": "目が合った時に合図する",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大声で店の人をよぶより、小さな合図で知らせるのがていねいだよ。"
+    },
+    {
+     "key": "FR01-B-020",
+     "type": "true_false",
+     "prompt": "フランスのふうとうの表には、手紙を出した人の住しょを書く。うらには、受け取る人の住しょを書く。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "表には受け取る人の住しょを、うらには出した人の住しょを書くよ。"
+    },
+    {
+     "key": "FR01-B-021",
+     "type": "multiple_choice",
+     "prompt": "フランス語で、相手が一人なら「テュ」と「ヴー」を使い分けるよ。どんなことがかんけいする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "話すのが朝か夜か",
+       "is_correct": false
+      },
+      {
+       "label": "相手とどのくらい親しいか",
+       "is_correct": true
+      },
+      {
+       "label": "相手がどちらを向いているか",
+       "is_correct": false
+      },
+      {
+       "label": "相手とどこで会うかだけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "相手と親しいかどうかで、えらぶ言い方がかわるよ。"
+    },
+    {
+     "key": "FR01-B-022",
+     "type": "multiple_choice",
+     "prompt": "パリのルーヴルびじゅつかんで、石でできた作品を見ているよ。どうやって見るといい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "手をふれずに見る",
+       "is_correct": true
+      },
+      {
+       "label": "台に乗って上から見る",
+       "is_correct": false
+      },
+      {
+       "label": "持ち上げて下から見る",
+       "is_correct": false
+      },
+      {
+       "label": "手でなでながら見る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "手をふれずに見ると、みんなで作品を大切にできるね。"
+    },
+    {
+     "key": "FR01-B-023",
+     "type": "multiple_choice",
+     "prompt": "日本語の「コラージュ」もフランス語から来たよ。どんな作り方の作品かな？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "形をほった板で紙にすり出す",
+       "is_correct": false
+      },
+      {
+       "label": "紙をおって動物の形にする",
+       "is_correct": false
+      },
+      {
+       "label": "切った紙などをはり合わせる",
+       "is_correct": true
+      },
+      {
+       "label": "ねん土をこねて形を作る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "切った紙やぬのなどをはり合わせると、コラージュの作品ができるよ。"
+    },
+    {
+     "key": "FR01-B-024",
+     "type": "multiple_choice",
+     "prompt": "フランスの町のもよおしが「18 h」から始まるよ。日本でいうごご何時？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ごご4時",
+       "is_correct": false
+      },
+      {
+       "label": "ごご7時",
+       "is_correct": false
+      },
+      {
+       "label": "ごご6時",
+       "is_correct": true
+      },
+      {
+       "label": "ごご9時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "18時は、ごご6時と同じだよ。"
+    },
+    {
+     "key": "FR01-B-025",
+     "type": "multiple_choice",
+     "prompt": "日本で「アトリエで絵をかく」と言ったよ。アトリエはどんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "作品を売る場所",
+       "is_correct": false
+      },
+      {
+       "label": "本をかりる場所",
+       "is_correct": false
+      },
+      {
+       "label": "えい画を見る場所",
+       "is_correct": false
+      },
+      {
+       "label": "作品を作る場所",
+       "is_correct": true
+      }
+     ],
+     "explanation": "絵などの作品を作る場所をアトリエとよぶよ。フランス語から来た言葉だよ。"
+    },
+    {
+     "key": "FR01-B-026",
+     "type": "multiple_choice",
+     "prompt": "フランスから絵はがきを出すよ。字を書くほうの面が左右に分かれていたら、受け取る人の住しょはどちら？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "左がわ",
+       "is_correct": false
+      },
+      {
+       "label": "絵の面の左がわ",
+       "is_correct": false
+      },
+      {
+       "label": "絵の面の右がわ",
+       "is_correct": false
+      },
+      {
+       "label": "右がわ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "二つに分かれた面の右がわは住しょ、左がわはおたよりに使うよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 22,
+   "theme_key": "geography",
+   "theme_name": "フランスの基本情報",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR02-B-001",
+     "type": "multiple_choice",
+     "prompt": "フランス本土は、ヨーロッパのどのあたりにある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北のはし",
+       "is_correct": false
+      },
+      {
+       "label": "西の方",
+       "is_correct": true
+      },
+      {
+       "label": "南東のはし",
+       "is_correct": false
+      },
+      {
+       "label": "東の方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインやドイツに近い、西ヨーロッパの国だよ。"
+    },
+    {
+     "key": "FR02-B-002",
+     "type": "multiple_choice",
+     "prompt": "パリと東京には、国の中で同じ役わりがあるよ。二つの町は何とよばれる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "首都",
+       "is_correct": true
+      },
+      {
+       "label": "山の町",
+       "is_correct": false
+      },
+      {
+       "label": "国ざかいの町",
+       "is_correct": false
+      },
+      {
+       "label": "港町",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスの首都はパリで、日本の首都は東京だよ。"
+    },
+    {
+     "key": "FR02-B-003",
+     "type": "multiple_choice",
+     "prompt": "フランス本土のたいりくの部分を、角がいくつある形にたとえることが多い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "6つ",
+       "is_correct": true
+      },
+      {
+       "label": "8つ",
+       "is_correct": false
+      },
+      {
+       "label": "3つ",
+       "is_correct": false
+      },
+      {
+       "label": "4つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国のかたちをざっくりなぞると、六角形に見えるよ。"
+    },
+    {
+     "key": "FR02-B-004",
+     "type": "multiple_choice",
+     "prompt": "青、白、赤のフランスのはた。色の分かれ目はどの向き？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "右上がり",
+       "is_correct": false
+      },
+      {
+       "label": "横",
+       "is_correct": false
+      },
+      {
+       "label": "右下がり",
+       "is_correct": false
+      },
+      {
+       "label": "たて",
+       "is_correct": true
+      }
+     ],
+     "explanation": "一本ずつ、上から下まで同じ色がつづくよ。"
+    },
+    {
+     "key": "FR02-B-005",
+     "type": "multiple_choice",
+     "prompt": "とさかが目じるしの鳥で、フランスのしるしとして親しまれるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ガチョウ",
+       "is_correct": false
+      },
+      {
+       "label": "クジャク",
+       "is_correct": false
+      },
+      {
+       "label": "おんどり",
+       "is_correct": true
+      },
+      {
+       "label": "キジ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "おんどりは、ニワトリのオスだよ。"
+    },
+    {
+     "key": "FR02-B-006",
+     "type": "multiple_choice",
+     "prompt": "スポーツなどでフランスを表す歌が流れたよ。国歌の題名を見つけよう。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ドイツの歌",
+       "is_correct": false
+      },
+      {
+       "label": "きみがよ",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・マルセイエーズ",
+       "is_correct": true
+      },
+      {
+       "label": "よろこびの歌",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスを表す歌として、式などでも流れるよ。"
+    },
+    {
+     "key": "FR02-B-007",
+     "type": "multiple_choice",
+     "prompt": "フランス本土のお店で使うお金。どの名まえをさがせばいい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クローネ",
+       "is_correct": false
+      },
+      {
+       "label": "ユーロ",
+       "is_correct": true
+      },
+      {
+       "label": "フラン",
+       "is_correct": false
+      },
+      {
+       "label": "ポンド",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスと同じお金を使うヨーロッパの国があるよ。"
+    },
+    {
+     "key": "FR02-B-008",
+     "type": "multiple_choice",
+     "prompt": "ヨーロッパのいくつもの国が力を合わせるために作った集まり。フランスも入るのはどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "国さいれんごう",
+       "is_correct": false
+      },
+      {
+       "label": "アラブれんめい",
+       "is_correct": false
+      },
+      {
+       "label": "EU",
+       "is_correct": true
+      },
+      {
+       "label": "アフリカれんごう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "EUは、日本語で「おうしゅうれんごう」とよばれるよ。"
+    },
+    {
+     "key": "FR02-B-009",
+     "type": "multiple_choice",
+     "prompt": "スペインから、その北がわで地つづきになっている国へ向かうよ。どの国？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "オランダ",
+       "is_correct": false
+      },
+      {
+       "label": "ポルトガル",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア",
+       "is_correct": false
+      },
+      {
+       "label": "フランス",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スペインの北には、フランスとの国ざかいがあるよ。"
+    },
+    {
+     "key": "FR02-B-010",
+     "type": "multiple_choice",
+     "prompt": "フランスの国の正式な名まえ。「フランス」のあとにつづくことばは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "王国",
+       "is_correct": false
+      },
+      {
+       "label": "公国",
+       "is_correct": false
+      },
+      {
+       "label": "てい国",
+       "is_correct": false
+      },
+      {
+       "label": "きょうわ国",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスきょうわ国には、国の代表として大とうりょうがいるよ。"
+    },
+    {
+     "key": "FR02-B-011",
+     "type": "multiple_choice",
+     "prompt": "フランスのお店のねだん表を作るよ。「ユーロ」を一文字で表すしるしは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "€",
+       "is_correct": true
+      },
+      {
+       "label": "£",
+       "is_correct": false
+      },
+      {
+       "label": "$",
+       "is_correct": false
+      },
+      {
+       "label": "¥",
+       "is_correct": false
+      }
+     ],
+     "explanation": "たとえば、5ユーロのねだんには「5 €」と書くよ。"
+    },
+    {
+     "key": "FR02-B-012",
+     "type": "multiple_choice",
+     "prompt": "フランスの国のきまりで、国のことばとされているのはどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "イタリア語",
+       "is_correct": false
+      },
+      {
+       "label": "フランス語",
+       "is_correct": true
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": false
+      },
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスのけんぽうには、国のことばが書かれているよ。"
+    },
+    {
+     "key": "FR02-B-013",
+     "type": "true_false",
+     "prompt": "フランスの土地は、ヨーロッパの本土とその近くだけにある。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスには、ヨーロッパから海をへだてた土地もあるよ。"
+    },
+    {
+     "key": "FR02-B-014",
+     "type": "multiple_choice",
+     "prompt": "フランスの市役所などにかざられる、きょうわ国を表す女の人のぞう。この人の名まえは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ユスティティア",
+       "is_correct": false
+      },
+      {
+       "label": "アテナ",
+       "is_correct": false
+      },
+      {
+       "label": "ヨーロッパ",
+       "is_correct": false
+      },
+      {
+       "label": "マリアンヌ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "マリアンヌは、フランスきょうわ国を人のすがたで表したものだよ。"
+    },
+    {
+     "key": "FR02-B-015",
+     "type": "multiple_choice",
+     "prompt": "フランス本土の西がわから船に乗るよ。どの大きな海へ出る？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "太平洋",
+       "is_correct": false
+      },
+      {
+       "label": "北きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "大西洋",
+       "is_correct": true
+      },
+      {
+       "label": "インド洋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランス本土の西がわの海岸は、大西洋に面しているよ。"
+    },
+    {
+     "key": "FR02-B-016",
+     "type": "multiple_choice",
+     "prompt": "1ユーロと同じねだんを、小さなお金のたんい「セント」で表すと？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "50セント",
+       "is_correct": false
+      },
+      {
+       "label": "1000セント",
+       "is_correct": false
+      },
+      {
+       "label": "10セント",
+       "is_correct": false
+      },
+      {
+       "label": "100セント",
+       "is_correct": true
+      }
+     ],
+     "explanation": "1ユーロは100セントに分けられるよ。"
+    },
+    {
+     "key": "FR02-B-017",
+     "type": "multiple_choice",
+     "prompt": "フランスも入るEUのしるしでは、星をどんな形にならべている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "三角の形",
+       "is_correct": false
+      },
+      {
+       "label": "丸い形",
+       "is_correct": true
+      },
+      {
+       "label": "ひし形",
+       "is_correct": false
+      },
+      {
+       "label": "四角い形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "青い地に、金色の星が丸くならんでいるよ。"
+    },
+    {
+     "key": "FR02-B-018",
+     "type": "multiple_choice",
+     "prompt": "フランスでは、大とうりょうのほかに、せいふをまとめる役の人もいる。その役は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ぎ長",
+       "is_correct": false
+      },
+      {
+       "label": "知事",
+       "is_correct": false
+      },
+      {
+       "label": "首相",
+       "is_correct": true
+      },
+      {
+       "label": "市長",
+       "is_correct": false
+      }
+     ],
+     "explanation": "首相は、国のせいふのしごとをまとめるよ。"
+    },
+    {
+     "key": "FR02-B-019",
+     "type": "multiple_choice",
+     "prompt": "フランスの国の合いことばは「自由・平等・友あい」。「友あい」に近いのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "たがいを大切にする",
+       "is_correct": true
+      },
+      {
+       "label": "同じきまりが当てはまる",
+       "is_correct": false
+      },
+      {
+       "label": "自分の行き先をえらべる",
+       "is_correct": false
+      },
+      {
+       "label": "自分の考えを話せる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "友だちのように人を思いやる気もちを表すよ。"
+    },
+    {
+     "key": "FR02-B-020",
+     "type": "multiple_choice",
+     "prompt": "ユーロのお金を四つならべたよ。おさつはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "50セント",
+       "is_correct": false
+      },
+      {
+       "label": "5ユーロ",
+       "is_correct": true
+      },
+      {
+       "label": "2ユーロ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "2ユーロや1ユーロはこうかだよ。"
+    },
+    {
+     "key": "FR02-B-021",
+     "type": "multiple_choice",
+     "prompt": "フランスの三色のはたをぼうにつけると、白い部分の場所は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ぼうにいちばん近い所",
+       "is_correct": false
+      },
+      {
+       "label": "青と赤の間",
+       "is_correct": true
+      },
+      {
+       "label": "はたの下半分だけ",
+       "is_correct": false
+      },
+      {
+       "label": "ぼうからいちばん遠い所",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ぼうの近くが青で、いちばん遠い方が赤だよ。"
+    },
+    {
+     "key": "FR02-B-022",
+     "type": "true_false",
+     "prompt": "フランスからイタリアへ行くよ。お店では、どちらの国でもユーロでねだんを表す。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "同じお金なら、旅行先でもねだんをくらべやすいね。"
+    },
+    {
+     "key": "FR02-B-023",
+     "type": "multiple_choice",
+     "prompt": "フランス本土の南東がわから、地中海ぞいに国ざかいをこえて行ける国はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ベルギー",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア",
+       "is_correct": true
+      },
+      {
+       "label": "スイス",
+       "is_correct": false
+      },
+      {
+       "label": "ドイツ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアとの国ざかいは、地中海ぞいまでつながっているよ。"
+    },
+    {
+     "key": "FR02-B-024",
+     "type": "multiple_choice",
+     "prompt": "フランスのユーロこうかは、かた面に国ごとの絵がある。反対の面の絵はどうなっている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "出す銀行ごとにちがう",
+       "is_correct": false
+      },
+      {
+       "label": "ユーロを使う国で同じ",
+       "is_correct": true
+      },
+      {
+       "label": "町ごとにちがう",
+       "is_correct": false
+      },
+      {
+       "label": "同じ国でも毎年かわる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "もう一方の面は、出した国ごとの絵になっているよ。"
+    },
+    {
+     "key": "FR02-B-025",
+     "type": "multiple_choice",
+     "prompt": "フランスの国会には、話し合いをする会がいくつある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "四つ",
+       "is_correct": false
+      },
+      {
+       "label": "一つ",
+       "is_correct": false
+      },
+      {
+       "label": "三つ",
+       "is_correct": false
+      },
+      {
+       "label": "二つ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "国みんぎ会と上院という、二つの会でできているよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 23,
+   "theme_key": "geography",
+   "theme_name": "地域と県・主な都市",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR03-B-001",
+     "type": "multiple_choice",
+     "prompt": "昔からのブルターニュ地方。海に向かって長く出ていて、三方を海にかこまれた土地を何という？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "半島",
+       "is_correct": true
+      },
+      {
+       "label": "川の出口の島",
+       "is_correct": false
+      },
+      {
+       "label": "入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "海ぞいの平地",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランス北西部で、海に向かってつき出した形をしているよ。"
+    },
+    {
+     "key": "FR03-B-002",
+     "type": "multiple_choice",
+     "prompt": "昔からのプロヴァンス地方の夏の畑。一面をむらさき色にそめる花は何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ナノハナ",
+       "is_correct": false
+      },
+      {
+       "label": "ヒマワリ",
+       "is_correct": false
+      },
+      {
+       "label": "ラベンダー",
+       "is_correct": true
+      },
+      {
+       "label": "ポピー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "南フランスには、ラベンダーの畑が広がる場所があるよ。"
+    },
+    {
+     "key": "FR03-B-003",
+     "type": "multiple_choice",
+     "prompt": "マルセイユの港から船を出すよ。出発する海は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "地中海",
+       "is_correct": true
+      },
+      {
+       "label": "大西洋",
+       "is_correct": false
+      },
+      {
+       "label": "イギリス海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "北海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルセイユはフランスの南の海べにあるよ。"
+    },
+    {
+     "key": "FR03-B-004",
+     "type": "multiple_choice",
+     "prompt": "ローヌ川とソーヌ川が出会う町を見つけよう。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "トゥールーズ",
+       "is_correct": false
+      },
+      {
+       "label": "リヨン",
+       "is_correct": true
+      },
+      {
+       "label": "パリ",
+       "is_correct": false
+      },
+      {
+       "label": "ナント",
+       "is_correct": false
+      }
+     ],
+     "explanation": "二つの大きな川が、町の南よりで一つになるよ。"
+    },
+    {
+     "key": "FR03-B-005",
+     "type": "multiple_choice",
+     "prompt": "ボルドーの町の中を流れ、港に船が入る道になってきた川は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ローヌ川",
+       "is_correct": false
+      },
+      {
+       "label": "ガロンヌ川",
+       "is_correct": true
+      },
+      {
+       "label": "ロワール川",
+       "is_correct": false
+      },
+      {
+       "label": "ソーヌ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海の船もこの川を通って町へ来たんだ。"
+    },
+    {
+     "key": "FR03-B-006",
+     "type": "multiple_choice",
+     "prompt": "パリの西のブローニュと、東のヴァンセンヌ。どちらにも広がる緑の場所は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "広いぶどう畑",
+       "is_correct": false
+      },
+      {
+       "label": "大きな森",
+       "is_correct": true
+      },
+      {
+       "label": "広い田んぼ",
+       "is_correct": false
+      },
+      {
+       "label": "広い草原",
+       "is_correct": false
+      }
+     ],
+     "explanation": "西にブローニュの森、東にヴァンセンヌの森があるよ。"
+    },
+    {
+     "key": "FR03-B-007",
+     "type": "multiple_choice",
+     "prompt": "フランスのたいりくの部分から、コルシカ島へ向かうよ。おおまかにどちらへ進む？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "南西",
+       "is_correct": false
+      },
+      {
+       "label": "北西",
+       "is_correct": false
+      },
+      {
+       "label": "南東",
+       "is_correct": true
+      },
+      {
+       "label": "北東",
+       "is_correct": false
+      }
+     ],
+     "explanation": "南東の海に、山の多いコルシカ島が見えるよ。"
+    },
+    {
+     "key": "FR03-B-008",
+     "type": "multiple_choice",
+     "prompt": "昔からのノルマンディー地方にあるエトルタの海べ。高く切り立つ岩は、何色に見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "黒",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": false
+      },
+      {
+       "label": "白",
+       "is_correct": true
+      },
+      {
+       "label": "茶色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "白っぽい岩のかべが、海に向かって立っているよ。"
+    },
+    {
+     "key": "FR03-B-009",
+     "type": "multiple_choice",
+     "prompt": "昔からのアルザス地方の古い家では、かべの外から何が見えることがある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "木を組んだもよう",
+       "is_correct": true
+      },
+      {
+       "label": "れんがを組んだもよう",
+       "is_correct": false
+      },
+      {
+       "label": "石を組んだもよう",
+       "is_correct": false
+      },
+      {
+       "label": "タイルを組んだもよう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "木の柱やななめの木が、家の外から見えるよ。"
+    },
+    {
+     "key": "FR03-B-010",
+     "type": "multiple_choice",
+     "prompt": "ニースの海岸を歩くよ。町の前の広いはまで、足元に多く見られるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸い小石",
+       "is_correct": true
+      },
+      {
+       "label": "細かいすな",
+       "is_correct": false
+      },
+      {
+       "label": "大きな貝がら",
+       "is_correct": false
+      },
+      {
+       "label": "黒い土",
+       "is_correct": false
+      }
+     ],
+     "explanation": "小石がころがるはまが、海ぞいにつづいているよ。"
+    },
+    {
+     "key": "FR03-B-011",
+     "type": "multiple_choice",
+     "prompt": "昔からのブルターニュ地方の「ピンク色の海岸」。波や海の色とちがい、何がピンク色に見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ごつごつした岩",
+       "is_correct": true
+      },
+      {
+       "label": "波のあわ",
+       "is_correct": false
+      },
+      {
+       "label": "水の中の海そう",
+       "is_correct": false
+      },
+      {
+       "label": "はまの貝がら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "岩の色が、海岸のよび名になっているよ。"
+    },
+    {
+     "key": "FR03-B-012",
+     "type": "multiple_choice",
+     "prompt": "ストラスブールの古い中心部は島の形をしている。イル川と何がまわりをかこむ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "池のつらなり",
+       "is_correct": false
+      },
+      {
+       "label": "細いたき",
+       "is_correct": false
+      },
+      {
+       "label": "うんが",
+       "is_correct": true
+      },
+      {
+       "label": "海の入りえ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水にかこまれた町の中心は、グラン・ディルとよばれるよ。"
+    },
+    {
+     "key": "FR03-B-013",
+     "type": "multiple_choice",
+     "prompt": "フランスでは、いくつかの県をまとめた広い分け方がある。何とよぶ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "村",
+       "is_correct": false
+      },
+      {
+       "label": "町",
+       "is_correct": false
+      },
+      {
+       "label": "市",
+       "is_correct": false
+      },
+      {
+       "label": "ちいきけん",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスには、県より広いちいきけんという分け方があるよ。"
+    },
+    {
+     "key": "FR03-B-014",
+     "type": "multiple_choice",
+     "prompt": "リヨンのフルヴィエールとクロワ・ルース。どちらも町の中にある、どんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "谷",
+       "is_correct": false
+      },
+      {
+       "label": "湖",
+       "is_correct": false
+      },
+      {
+       "label": "島",
+       "is_correct": false
+      },
+      {
+       "label": "おか",
+       "is_correct": true
+      }
+     ],
+     "explanation": "二つのおかは、町のたてものより高い所にあるよ。"
+    },
+    {
+     "key": "FR03-B-015",
+     "type": "multiple_choice",
+     "prompt": "マルセイユの昔からの港。海から来る船を見わたせるように、入り口の両がわに何が作られた？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "船を直す工場",
+       "is_correct": false
+      },
+      {
+       "label": "船に水をくばるたてもの",
+       "is_correct": false
+      },
+      {
+       "label": "港を守るとりで",
+       "is_correct": true
+      },
+      {
+       "label": "荷物をしまうそうこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "二つのとりでは、今も港の入り口の両がわにあるよ。"
+    },
+    {
+     "key": "FR03-B-016",
+     "type": "multiple_choice",
+     "prompt": "昔からのノルマンディー地方の北の海岸から、船で出発するよ。岸のすぐ先に広がる海は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ボニファシオ海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "メッシーナ海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "イギリス海きょう",
+       "is_correct": true
+      },
+      {
+       "label": "ジブラルタル海きょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスとイギリスの間に広がる海だよ。"
+    },
+    {
+     "key": "FR03-B-017",
+     "type": "multiple_choice",
+     "prompt": "昔からのプロヴァンス地方のカマルグ。野原にいる白い動物が、この土地のしるしになっているよ。どの動物？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "やぎ",
+       "is_correct": false
+      },
+      {
+       "label": "馬",
+       "is_correct": true
+      },
+      {
+       "label": "ひつじ",
+       "is_correct": false
+      },
+      {
+       "label": "牛",
+       "is_correct": false
+      }
+     ],
+     "explanation": "広いしっ地で、白い馬のすがたが見られるよ。"
+    },
+    {
+     "key": "FR03-B-018",
+     "type": "multiple_choice",
+     "prompt": "ニースで、港と大きな入りえを上から見たい。町のどこへ行けば見わたせる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "おしろのおかの上",
+       "is_correct": true
+      },
+      {
+       "label": "港の船着き場",
+       "is_correct": false
+      },
+      {
+       "label": "町の地下通路",
+       "is_correct": false
+      },
+      {
+       "label": "海岸の小道",
+       "is_correct": false
+      }
+     ],
+     "explanation": "おかの公園から、町や海の広がりが見えるよ。"
+    },
+    {
+     "key": "FR03-B-019",
+     "type": "multiple_choice",
+     "prompt": "ボルドーの川べりは、大きく曲がった川のため「月の港」とよばれるよ。どんな月の形ににている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "まん月",
+       "is_correct": false
+      },
+      {
+       "label": "三日月",
+       "is_correct": true
+      },
+      {
+       "label": "ほとんど見えない月",
+       "is_correct": false
+      },
+      {
+       "label": "半月",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川が町をかかえるように、大きな弓の形に曲がるよ。"
+    },
+    {
+     "key": "FR03-B-020",
+     "type": "multiple_choice",
+     "prompt": "昔からのアルザス地方の東がわ。ドイツとの間を流れる川をえらぼう。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ロワール川",
+       "is_correct": false
+      },
+      {
+       "label": "セーヌ川",
+       "is_correct": false
+      },
+      {
+       "label": "ライン川",
+       "is_correct": true
+      },
+      {
+       "label": "ガロンヌ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川の西がわにフランスの町や野原が広がるよ。"
+    },
+    {
+     "key": "FR03-B-021",
+     "type": "true_false",
+     "prompt": "コルシカ島では、海岸から島の中ほどに進むと山が見られる。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海ぞいの町から山あいの村へ行く道もあるよ。"
+    },
+    {
+     "key": "FR03-B-022",
+     "type": "multiple_choice",
+     "prompt": "パリの町のはしを通る大きな道路は、どんな形で町をとりかこんでいる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "二本の平行な道",
+       "is_correct": false
+      },
+      {
+       "label": "東西の直線",
+       "is_correct": false
+      },
+      {
+       "label": "四本の行き止まり",
+       "is_correct": false
+      },
+      {
+       "label": "町をぐるりと回る道",
+       "is_correct": true
+      }
+     ],
+     "explanation": "パリの中心を通らず、町の外がわを回れるよ。"
+    },
+    {
+     "key": "FR03-B-023",
+     "type": "multiple_choice",
+     "prompt": "昔からのブルターニュ地方。夜の海で、船に岩場やりくの場所を光で知らせるものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "船着き場",
+       "is_correct": false
+      },
+      {
+       "label": "海べの見はり台",
+       "is_correct": false
+      },
+      {
+       "label": "とう台",
+       "is_correct": true
+      },
+      {
+       "label": "波をさえぎるかべ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海に光を送り、船が進む目じるしになるよ。"
+    },
+    {
+     "key": "FR03-B-024",
+     "type": "multiple_choice",
+     "prompt": "マルセイユの近くで「カランク」とよばれるのは、どんな地形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "広く開けたすなはま",
+       "is_correct": false
+      },
+      {
+       "label": "岩の間に入った海",
+       "is_correct": true
+      },
+      {
+       "label": "山の上の小さな池",
+       "is_correct": false
+      },
+      {
+       "label": "川が落ちる高いたき",
+       "is_correct": false
+      }
+     ],
+     "explanation": "細い入りえの両がわに、岩のかべがそびえるよ。"
+    },
+    {
+     "key": "FR03-B-025",
+     "type": "multiple_choice",
+     "prompt": "リヨンの古い町からフルヴィエールのおかへ。急な坂を上る乗り物をえらぼう。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "川の遊らん船",
+       "is_correct": false
+      },
+      {
+       "label": "ケーブルカー",
+       "is_correct": true
+      },
+      {
+       "label": "長いきょり列車",
+       "is_correct": false
+      },
+      {
+       "label": "路面電車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "車両をケーブルで引き上げて、おかの上まで運ぶよ。"
+    },
+    {
+     "key": "FR03-B-026",
+     "type": "multiple_choice",
+     "prompt": "「天使のわん」とよばれる海の曲がりにそって、海岸通りがつづく町は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カンヌ",
+       "is_correct": false
+      },
+      {
+       "label": "トゥーロン",
+       "is_correct": false
+      },
+      {
+       "label": "サン・トロペ",
+       "is_correct": false
+      },
+      {
+       "label": "ニース",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海の方を見ながら歩ける、長い通りがあるよ。"
+    },
+    {
+     "key": "FR03-B-027",
+     "type": "multiple_choice",
+     "prompt": "昔からのプロヴァンス地方で「ミストラル」とよばれるものは、どれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ふきぬける強い風",
+       "is_correct": true
+      },
+      {
+       "label": "海岸に打ちよせる波",
+       "is_correct": false
+      },
+      {
+       "label": "わき出すあたたかい水",
+       "is_correct": false
+      },
+      {
+       "label": "夏の短いにわか雨",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローヌ川の谷を通り、南の海岸にもとどく風だよ。"
+    },
+    {
+     "key": "FR03-B-028",
+     "type": "true_false",
+     "prompt": "昔からのノルマンディー地方のコタンタンは、りくから水でへだてられた島だ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海に長くつき出しているけれど、もとの土地とつながる半島だよ。"
+    },
+    {
+     "key": "FR03-B-029",
+     "type": "multiple_choice",
+     "prompt": "ボルドーに行くには、フランスのたいりくの部分のどのあたりをさがす？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "南東",
+       "is_correct": false
+      },
+      {
+       "label": "北東",
+       "is_correct": false
+      },
+      {
+       "label": "北西",
+       "is_correct": false
+      },
+      {
+       "label": "南西",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海に近い西がわにあり、ピレネー山地より北にあるよ。"
+    },
+    {
+     "key": "FR03-B-030",
+     "type": "multiple_choice",
+     "prompt": "昔からのアルザス地方の西がわにそびえる山地の名まえをえらぼう。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ピレネー山地",
+       "is_correct": false
+      },
+      {
+       "label": "アルプス山地",
+       "is_correct": false
+      },
+      {
+       "label": "中央山地",
+       "is_correct": false
+      },
+      {
+       "label": "ヴォージュ山地",
+       "is_correct": true
+      }
+     ],
+     "explanation": "山の東には、町や畑がある平らな土地も広がるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 24,
+   "theme_key": "heritage",
+   "theme_name": "祝日・行事・くらし・スポーツ",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR04-B-001",
+     "type": "multiple_choice",
+     "prompt": "フランスで、国をあげておいわいする「国のしゅく日」は、カレンダーのどの日？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "6月14日",
+       "is_correct": false
+      },
+      {
+       "label": "7月14日",
+       "is_correct": true
+      },
+      {
+       "label": "9月14日",
+       "is_correct": false
+      },
+      {
+       "label": "8月14日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "この日はフランスのいろいろな町でおいわいをするよ。"
+    },
+    {
+     "key": "FR04-B-002",
+     "type": "multiple_choice",
+     "prompt": "フランスでは5月のはじめに、白いすずのような花をおくることがある。どの花？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ひなげし",
+       "is_correct": false
+      },
+      {
+       "label": "スイセン",
+       "is_correct": false
+      },
+      {
+       "label": "すずらん",
+       "is_correct": true
+      },
+      {
+       "label": "チューリップ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "小さな白い花が、下を向いていくつもさくよ。",
+     "image": "/quiz/fr/fr04-muguet.webp"
+    },
+    {
+     "key": "FR04-B-003",
+     "type": "multiple_choice",
+     "prompt": "フランスの学校で、きゅう食を食べに行く時間はいつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "午後のおやつの時間",
+       "is_correct": false
+      },
+      {
+       "label": "朝の会の前",
+       "is_correct": false
+      },
+      {
+       "label": "昼ごはんの時間",
+       "is_correct": true
+      },
+      {
+       "label": "夕ごはんの時間",
+       "is_correct": false
+      }
+     ],
+     "explanation": "学校で昼ごはんを食べられるしくみがあるよ。"
+    },
+    {
+     "key": "FR04-B-004",
+     "type": "multiple_choice",
+     "prompt": "パリの町で、階だんを下りて駅に入ったよ。町の下を走るこの電車は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "路面電車",
+       "is_correct": false
+      },
+      {
+       "label": "モノレール",
+       "is_correct": false
+      },
+      {
+       "label": "ロープウェー",
+       "is_correct": false
+      },
+      {
+       "label": "地下鉄",
+       "is_correct": true
+      }
+     ],
+     "explanation": "パリには、地下のトンネルを通る電車の道がたくさんあるよ。"
+    },
+    {
+     "key": "FR04-B-005",
+     "type": "multiple_choice",
+     "prompt": "フランスのペタンクで、大きい玉を投げるよ。ねらう目じるしはどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸いおさら",
+       "is_correct": false
+      },
+      {
+       "label": "石のわ",
+       "is_correct": false
+      },
+      {
+       "label": "小さな玉",
+       "is_correct": true
+      },
+      {
+       "label": "木のぼう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "大きい玉を小さな玉の近くに止める遊びだよ。",
+     "image": "/quiz/fr/fr04-petanque.webp"
+    },
+    {
+     "key": "FR04-B-006",
+     "type": "multiple_choice",
+     "prompt": "フランスのいろいろな町を通って走る「ツール・ド・フランス」。何に乗ってきそう？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "オートバイ",
+       "is_correct": false
+      },
+      {
+       "label": "自転車",
+       "is_correct": true
+      },
+      {
+       "label": "カート",
+       "is_correct": false
+      },
+      {
+       "label": "ローラースケート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "町から町へ、自転車で長い道のりを走るよ。"
+    },
+    {
+     "key": "FR04-B-007",
+     "type": "multiple_choice",
+     "prompt": "フランスで2月2日に食べるならわしがある、フライパンでうすく丸くやくものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ビスケット",
+       "is_correct": false
+      },
+      {
+       "label": "ワッフル",
+       "is_correct": false
+      },
+      {
+       "label": "クレープ",
+       "is_correct": true
+      },
+      {
+       "label": "ドーナツ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "この日には、家でクレープをやく人もいるよ。"
+    },
+    {
+     "key": "FR04-B-008",
+     "type": "multiple_choice",
+     "prompt": "フランス本土の学校で、一年でいちばん長い休みがあるのは、どのきせつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "秋",
+       "is_correct": false
+      },
+      {
+       "label": "冬",
+       "is_correct": false
+      },
+      {
+       "label": "春",
+       "is_correct": false
+      },
+      {
+       "label": "夏",
+       "is_correct": true
+      }
+     ],
+     "explanation": "夏の長い休みには、家族で出かけることもあるよ。"
+    },
+    {
+     "key": "FR04-B-009",
+     "type": "multiple_choice",
+     "prompt": "フランスのテニス大会「全ふつオープン」。ボールを打つとき、手に持つ道具は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ラケット",
+       "is_correct": true
+      },
+      {
+       "label": "ゴルフクラブ",
+       "is_correct": false
+      },
+      {
+       "label": "ホッケースティック",
+       "is_correct": false
+      },
+      {
+       "label": "バット",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ラケットで打ち、ネットの向こうへボールを返すよ。"
+    },
+    {
+     "key": "FR04-B-010",
+     "type": "multiple_choice",
+     "prompt": "年がかわったよ。フランスでも、新しい年のはじめをいわうしゅく日はどの日？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "1月1日",
+       "is_correct": true
+      },
+      {
+       "label": "12月30日",
+       "is_correct": false
+      },
+      {
+       "label": "12月31日",
+       "is_correct": false
+      },
+      {
+       "label": "1月2日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "12月の次は1月。1月1日はフランスでもしゅく日だよ。"
+    },
+    {
+     "key": "FR04-B-011",
+     "type": "true_false",
+     "prompt": "フランスのようちえんでは、遊びながら数や形を学ぶことがある。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "物を数えたり、いろいろな形を組み合わせたりするよ。"
+    },
+    {
+     "key": "FR04-B-012",
+     "type": "multiple_choice",
+     "prompt": "パリの青空市場で、リンゴやにんじんを買いたい。お店ではどんなものに品物をならべているかな？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "売り台",
+       "is_correct": true
+      },
+      {
+       "label": "本だな",
+       "is_correct": false
+      },
+      {
+       "label": "木の高いえだ",
+       "is_correct": false
+      },
+      {
+       "label": "遊び場のすべり台",
+       "is_correct": false
+      }
+     ],
+     "explanation": "道や広場に売り台がならび、食べ物を買うことができるよ。"
+    },
+    {
+     "key": "FR04-B-013",
+     "type": "multiple_choice",
+     "prompt": "1998年にフランスで行われたワールドカップ。ゴールにボールをけり入れて点を取るきょうぎは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ハンドボール",
+       "is_correct": false
+      },
+      {
+       "label": "ラグビー",
+       "is_correct": false
+      },
+      {
+       "label": "バスケットボール",
+       "is_correct": false
+      },
+      {
+       "label": "サッカー",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスは、このサッカーの大会ではじめてゆうしょうしたよ。"
+    },
+    {
+     "key": "FR04-B-014",
+     "type": "multiple_choice",
+     "prompt": "年が明けると、ガレット・デ・ロワというおかしを切り分けるよ。当たりの分には何がかくれている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "小さな丸いシール",
+       "is_correct": false
+      },
+      {
+       "label": "小さな人形などのかざり",
+       "is_correct": true
+      },
+      {
+       "label": "小さな紙の花",
+       "is_correct": false
+      },
+      {
+       "label": "小さな光るリボン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "当たりの小さなかざりは、フェーヴとよばれるよ。",
+     "image": "/quiz/fr/fr04-galette.webp"
+    },
+    {
+     "key": "FR04-B-015",
+     "type": "multiple_choice",
+     "prompt": "パリ近くの町を走る路面電車。タイヤで道を走るバスとちがって、ふつうは何にそって進む？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "道路などにあるレール",
+       "is_correct": true
+      },
+      {
+       "label": "歩道にある手すり",
+       "is_correct": false
+      },
+      {
+       "label": "上にはったロープ",
+       "is_correct": false
+      },
+      {
+       "label": "道路の白い点線",
+       "is_correct": false
+      }
+     ],
+     "explanation": "路面電車は、道の中にもレールが通っているよ。"
+    },
+    {
+     "key": "FR04-B-016",
+     "type": "multiple_choice",
+     "prompt": "フランスの山で、雪のある時期の休みに体を動かすよ。雪の上を板ですべる遊びは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スキー",
+       "is_correct": true
+      },
+      {
+       "label": "スケート",
+       "is_correct": false
+      },
+      {
+       "label": "山のぼり",
+       "is_correct": false
+      },
+      {
+       "label": "ローラースケート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "雪のある山では、スキーを楽しめる場所があるよ。"
+    },
+    {
+     "key": "FR04-B-017",
+     "type": "multiple_choice",
+     "prompt": "フランスのじゅう道教室。上着とズボンのほかに、こしにしっかりむすぶものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひざ当て",
+       "is_correct": false
+      },
+      {
+       "label": "おび",
+       "is_correct": true
+      },
+      {
+       "label": "長いくつ下",
+       "is_correct": false
+      },
+      {
+       "label": "はちまき",
+       "is_correct": false
+      }
+     ],
+     "explanation": "上着の上からおびをむすんで、れんしゅうするよ。"
+    },
+    {
+     "key": "FR04-B-018",
+     "type": "multiple_choice",
+     "prompt": "6月の「音楽の日」。屋外に出かけると、広場や道でどんな出し物に出会える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "歌や楽きのえんそう",
+       "is_correct": true
+      },
+      {
+       "label": "おかし作りの教室",
+       "is_correct": false
+      },
+      {
+       "label": "スポーツのし合い",
+       "is_correct": false
+      },
+      {
+       "label": "絵のてんらん会",
+       "is_correct": false
+      }
+     ],
+     "explanation": "広場などで町の人や音楽家のえんそうを楽しめるよ。"
+    },
+    {
+     "key": "FR04-B-019",
+     "type": "multiple_choice",
+     "prompt": "7月14日の夜、フランスの町の空を色とりどりに明るくする出し物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "紙ふぶき",
+       "is_correct": false
+      },
+      {
+       "label": "ろうそくの列",
+       "is_correct": false
+      },
+      {
+       "label": "花火",
+       "is_correct": true
+      },
+      {
+       "label": "かざりつけた車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国をあげていわう日に、フランスのいろいろな町で花火が上がるよ。"
+    },
+    {
+     "key": "FR04-B-020",
+     "type": "true_false",
+     "prompt": "パリ近くの町で、決まった場所の自転車をかりたよ。べつのかし出し場所に空きがあれば、そこへ返せる。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "かりる場所と返す場所をえらべるしくみがあるよ。"
+    },
+    {
+     "key": "FR04-B-021",
+     "type": "multiple_choice",
+     "prompt": "フランスも出るラグビーの大会。し合いで使うボールは、どんな形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "うすい円ばんの形",
+       "is_correct": false
+      },
+      {
+       "label": "まん丸い形",
+       "is_correct": false
+      },
+      {
+       "label": "長くのびた丸い形",
+       "is_correct": true
+      },
+      {
+       "label": "四角い箱の形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ラグビーのボールは、たまごのように長い形だよ。"
+    },
+    {
+     "key": "FR04-B-022",
+     "type": "multiple_choice",
+     "prompt": "フランスのようちえんで、年上の子がいる組まで進んだよ。その次に入る学校は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "中学校",
+       "is_correct": false
+      },
+      {
+       "label": "大学",
+       "is_correct": false
+      },
+      {
+       "label": "高校",
+       "is_correct": false
+      },
+      {
+       "label": "小学校",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ようちえんのあとに、小学校で学ぶよ。"
+    },
+    {
+     "key": "FR04-B-023",
+     "type": "multiple_choice",
+     "prompt": "フランスの町の図書館で気に入った本があったよ。家でも数日読みたいときに使うしくみは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "本の交かん会",
+       "is_correct": false
+      },
+      {
+       "label": "本の読み聞かせ",
+       "is_correct": false
+      },
+      {
+       "label": "本のかし出し",
+       "is_correct": true
+      },
+      {
+       "label": "本のてんじ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "図書館でかりた本は、きまった日までに返すよ。"
+    },
+    {
+     "key": "FR04-B-024",
+     "type": "multiple_choice",
+     "prompt": "ツール・ド・フランスで、全体のトップだと分かるシャツがあるよ。何色？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "黄色",
+       "is_correct": true
+      },
+      {
+       "label": "緑色",
+       "is_correct": false
+      },
+      {
+       "label": "赤色",
+       "is_correct": false
+      },
+      {
+       "label": "白色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シャツの色を見れば、走っている中からトップの人を見つけられるよ。"
+    },
+    {
+     "key": "FR04-B-025",
+     "type": "true_false",
+     "prompt": "ニースのカーニバルには、色とりどりの生花で車をかざる行列がある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "花でかざった車が通る出し物は、ニースの行事の一つだよ。"
+    },
+    {
+     "key": "FR04-B-026",
+     "type": "multiple_choice",
+     "prompt": "フランスのじゅう道教室では、足の下に何がある所でれんしゅうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "板だけのゆか",
+       "is_correct": false
+      },
+      {
+       "label": "たたみ",
+       "is_correct": true
+      },
+      {
+       "label": "こおり",
+       "is_correct": false
+      },
+      {
+       "label": "しば生",
+       "is_correct": false
+      }
+     ],
+     "explanation": "道場のたたみの上で、れんしゅうするよ。"
+    },
+    {
+     "key": "FR04-B-027",
+     "type": "multiple_choice",
+     "prompt": "フランスの海べで休みをすごそう。海から風を受けて進む、ほを広げた船は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヨット",
+       "is_correct": true
+      },
+      {
+       "label": "水上バイク",
+       "is_correct": false
+      },
+      {
+       "label": "手こぎボート",
+       "is_correct": false
+      },
+      {
+       "label": "モーターボート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスの海べには、ほを使った船を楽しめる場所があるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 25,
+   "theme_key": "heritage",
+   "theme_name": "食べ物・名物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR05-B-001",
+     "type": "multiple_choice",
+     "prompt": "この細長いパンは、どれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "バゲット",
+       "is_correct": true
+      },
+      {
+       "label": "クロワッサン",
+       "is_correct": false
+      },
+      {
+       "label": "ブリオッシュ",
+       "is_correct": false
+      },
+      {
+       "label": "ブレッツェル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "外はパリッと、中はやわらかいフランスのパンだよ。",
+     "image": "/quiz/fr/fr05-baguette.webp"
+    },
+    {
+     "key": "FR05-B-002",
+     "type": "multiple_choice",
+     "prompt": "三日月みたいに曲がった、このパンは何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クロワッサン",
+       "is_correct": true
+      },
+      {
+       "label": "ブリオッシュ",
+       "is_correct": false
+      },
+      {
+       "label": "バゲット",
+       "is_correct": false
+      },
+      {
+       "label": "パン・オ・ショコラ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "うすい生地が何まいも重なっているよ。",
+     "image": "/quiz/fr/fr05-croissant.webp"
+    },
+    {
+     "key": "FR05-B-003",
+     "type": "multiple_choice",
+     "prompt": "フライパンにうすく広げて作る、このおやつの名前は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クレープ",
+       "is_correct": true
+      },
+      {
+       "label": "パウンドケーキ",
+       "is_correct": false
+      },
+      {
+       "label": "ドーナツ",
+       "is_correct": false
+      },
+      {
+       "label": "ワッフル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ブルターニュで親しまれているよ。",
+     "image": "/quiz/fr/fr05-crepe.webp"
+    },
+    {
+     "key": "FR05-B-004",
+     "type": "multiple_choice",
+     "prompt": "このマドレーヌは、何ににた形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ハート",
+       "is_correct": false
+      },
+      {
+       "label": "木の葉",
+       "is_correct": false
+      },
+      {
+       "label": "星",
+       "is_correct": false
+      },
+      {
+       "label": "貝がら",
+       "is_correct": true
+      }
+     ],
+     "explanation": "すじのある面は、貝がらにそっくりだよ。",
+     "image": "/quiz/fr/fr05-madeleine.webp"
+    },
+    {
+     "key": "FR05-B-005",
+     "type": "multiple_choice",
+     "prompt": "絵のように、生地でチョコレートをつつんでやくパンを見つけよう。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "パン・ヴィエノワ",
+       "is_correct": false
+      },
+      {
+       "label": "パン・ド・カンパーニュ",
+       "is_correct": false
+      },
+      {
+       "label": "パン・オ・ショコラ",
+       "is_correct": true
+      },
+      {
+       "label": "パン・オ・レザン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "四角い生地からチョコレートがのぞくことがあるよ。",
+     "image": "/quiz/fr/fr05-pain-au-chocolat.webp"
+    },
+    {
+     "key": "FR05-B-006",
+     "type": "multiple_choice",
+     "prompt": "この細長いおかしには、クリームが入っていて、上にチョコレートがかかっているよ。何かな？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "エクレア",
+       "is_correct": true
+      },
+      {
+       "label": "クイニー・アマン",
+       "is_correct": false
+      },
+      {
+       "label": "マドレーヌ",
+       "is_correct": false
+      },
+      {
+       "label": "マカロン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シュー生地を細長くやいて作るよ。",
+     "image": "/quiz/fr/fr05-eclair.webp"
+    },
+    {
+     "key": "FR05-B-007",
+     "type": "multiple_choice",
+     "prompt": "パンとジュースのフランスの朝ごはん。ミカンににたくだものをしぼったジュースはどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ぶどうジュース",
+       "is_correct": false
+      },
+      {
+       "label": "りんごジュース",
+       "is_correct": false
+      },
+      {
+       "label": "ももジュース",
+       "is_correct": false
+      },
+      {
+       "label": "オレンジジュース",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フランスの朝ごはんには、パンやあたたかい飲み物もよく出るよ。"
+    },
+    {
+     "key": "FR05-B-008",
+     "type": "multiple_choice",
+     "prompt": "グラタン・ドフィノワを作るよ。うすく切って重ねるのは、どのやさい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "さつまいも",
+       "is_correct": false
+      },
+      {
+       "label": "だいこん",
+       "is_correct": false
+      },
+      {
+       "label": "じゃがいも",
+       "is_correct": true
+      },
+      {
+       "label": "にんじん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "じゃがいもに牛にゅうやクリームを合わせてやくよ。"
+    },
+    {
+     "key": "FR05-B-009",
+     "type": "true_false",
+     "prompt": "ラタトゥイユは、なすやトマトなどのやさいをにて作る。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランス南部の、やさいを使ったりょうりだよ。"
+    },
+    {
+     "key": "FR05-B-010",
+     "type": "multiple_choice",
+     "prompt": "ノルマンディーで作るりんごジュース。くだものからしるを取り出すには、どうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おしてしぼる",
+       "is_correct": true
+      },
+      {
+       "label": "あぶってこがす",
+       "is_correct": false
+      },
+      {
+       "label": "細かくけずる",
+       "is_correct": false
+      },
+      {
+       "label": "そのままほす",
+       "is_correct": false
+      }
+     ],
+     "explanation": "りんごを細かくくだいてから、しぼるんだ。"
+    },
+    {
+     "key": "FR05-B-011",
+     "type": "multiple_choice",
+     "prompt": "フランスのおいわいの食事で、主なりょうりより前に出す一皿はどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "食後の飲み物",
+       "is_correct": false
+      },
+      {
+       "label": "前さい",
+       "is_correct": true
+      },
+      {
+       "label": "チーズの皿",
+       "is_correct": false
+      },
+      {
+       "label": "デザート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "前さいのあとに、魚や肉などのりょうりが出るよ。"
+    },
+    {
+     "key": "FR05-B-012",
+     "type": "multiple_choice",
+     "prompt": "ノルマンディーのカマンベールの外がわは、何色に見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "黄",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": false
+      },
+      {
+       "label": "白",
+       "is_correct": true
+      },
+      {
+       "label": "緑",
+       "is_correct": false
+      }
+     ],
+     "explanation": "外がわは白いかびでおおわれるよ。"
+    },
+    {
+     "key": "FR05-B-013",
+     "type": "multiple_choice",
+     "prompt": "ブルターニュでは、あまいクレープに何をのせることがある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "さとうとバター",
+       "is_correct": true
+      },
+      {
+       "label": "しょうゆとごま",
+       "is_correct": false
+      },
+      {
+       "label": "こしょうとチーズ",
+       "is_correct": false
+      },
+      {
+       "label": "からしとマヨネーズ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バターとさとうは、地元で親しまれる組み合わせだよ。"
+    },
+    {
+     "key": "FR05-B-014",
+     "type": "multiple_choice",
+     "prompt": "おいわいのコースりょうり。さいごの方で出る、あまい一皿は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "つけ合わせ",
+       "is_correct": false
+      },
+      {
+       "label": "デザート",
+       "is_correct": true
+      },
+      {
+       "label": "主なりょうり",
+       "is_correct": false
+      },
+      {
+       "label": "前さい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フランスのおかしには、タルトやエクレアがあるよ。"
+    },
+    {
+     "key": "FR05-B-015",
+     "type": "multiple_choice",
+     "prompt": "アルザスで見かけるブレッツェル。どんな形をしている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "四角い箱の形",
+       "is_correct": false
+      },
+      {
+       "label": "半月の形",
+       "is_correct": false
+      },
+      {
+       "label": "葉っぱの形",
+       "is_correct": false
+      },
+      {
+       "label": "ひもをむすんだ形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "細くのばした生地をまげて形を作るよ。"
+    },
+    {
+     "key": "FR05-B-016",
+     "type": "multiple_choice",
+     "prompt": "魚を使うブイヤベースは、どの港町の名物？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ナント",
+       "is_correct": false
+      },
+      {
+       "label": "ボルドー",
+       "is_correct": false
+      },
+      {
+       "label": "マルセイユ",
+       "is_correct": true
+      },
+      {
+       "label": "ニース",
+       "is_correct": false
+      }
+     ],
+     "explanation": "地中海に面したマルセイユの名物だよ。"
+    },
+    {
+     "key": "FR05-B-017",
+     "type": "true_false",
+     "prompt": "タルト・タタンを作るときは、バナナを使うのが昔からの作り方だ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "昔からの作り方では、りんごを使うよ。"
+    },
+    {
+     "key": "FR05-B-018",
+     "type": "multiple_choice",
+     "prompt": "アジャンのプルーンは、何をかわかして作る？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "すもも",
+       "is_correct": true
+      },
+      {
+       "label": "なし",
+       "is_correct": false
+      },
+      {
+       "label": "あんず",
+       "is_correct": false
+      },
+      {
+       "label": "いちじく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アジャンのプルーンには、アントというすももを使うよ。"
+    },
+    {
+     "key": "FR05-B-019",
+     "type": "multiple_choice",
+     "prompt": "キッシュ・ロレーヌを作るよ。クリームとときまぜて、台に流しこむのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "かぼちゃ",
+       "is_correct": false
+      },
+      {
+       "label": "パンのこな",
+       "is_correct": false
+      },
+      {
+       "label": "チーズ",
+       "is_correct": false
+      },
+      {
+       "label": "たまご",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ロレーヌ地方のりょうりで、小さく切ったベーコンも入るよ。"
+    },
+    {
+     "key": "FR05-B-020",
+     "type": "multiple_choice",
+     "prompt": "青っぽいもようのあるチーズは、この中のどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ブリー",
+       "is_correct": false
+      },
+      {
+       "label": "コンテ",
+       "is_correct": false
+      },
+      {
+       "label": "ロックフォール",
+       "is_correct": true
+      },
+      {
+       "label": "カマンベール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "中に広がった青かびが、もように見えるよ。"
+    },
+    {
+     "key": "FR05-B-021",
+     "type": "multiple_choice",
+     "prompt": "マカロンの生地にまぜる木の実をえらぼう。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カシューナッツ",
+       "is_correct": false
+      },
+      {
+       "label": "ピスタチオ",
+       "is_correct": false
+      },
+      {
+       "label": "アーモンド",
+       "is_correct": true
+      },
+      {
+       "label": "くるみ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "きほんの生地は、くだいたアーモンドにたまごの白身やさとうを合わせるよ。"
+    },
+    {
+     "key": "FR05-B-022",
+     "type": "multiple_choice",
+     "prompt": "アルザスのシュークルートに使うやさいはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "キャベツ",
+       "is_correct": true
+      },
+      {
+       "label": "ほうれん草",
+       "is_correct": false
+      },
+      {
+       "label": "レタス",
+       "is_correct": false
+      },
+      {
+       "label": "セロリ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "キャベツを細く切り、発こうさせるとすっぱい味になるよ。"
+    },
+    {
+     "key": "FR05-B-023",
+     "type": "multiple_choice",
+     "prompt": "パリで親しまれるオニオンスープ。上にパンと何をのせてやく？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ハム",
+       "is_correct": false
+      },
+      {
+       "label": "ゆでたまご",
+       "is_correct": false
+      },
+      {
+       "label": "チーズ",
+       "is_correct": true
+      },
+      {
+       "label": "とうもろこし",
+       "is_correct": false
+      }
+     ],
+     "explanation": "表面がこんがりするまでやくと、こうばしくなるよ。"
+    },
+    {
+     "key": "FR05-B-024",
+     "type": "multiple_choice",
+     "prompt": "ロレーヌのミラベルは、小さな黄色いくだもの。どのなかまかな？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "あんず",
+       "is_correct": false
+      },
+      {
+       "label": "すもも",
+       "is_correct": true
+      },
+      {
+       "label": "さくらんぼ",
+       "is_correct": false
+      },
+      {
+       "label": "ぶどう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "丸い実で、ロレーヌではタルトにも使うよ。"
+    },
+    {
+     "key": "FR05-B-025",
+     "type": "multiple_choice",
+     "prompt": "フランスで朝のパンにそえることがある、カカオを使ったあたたかい飲み物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ミルクティー",
+       "is_correct": false
+      },
+      {
+       "label": "ハーブティー",
+       "is_correct": false
+      },
+      {
+       "label": "ホットチョコレート",
+       "is_correct": true
+      },
+      {
+       "label": "カフェオレ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パンやおかしといっしょに楽しむ朝ごはんもあるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 26,
+   "theme_key": "heritage",
+   "theme_name": "観光地・都市・文化",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR06-B-001",
+     "type": "multiple_choice",
+     "prompt": "パリのエッフェルとうを下から見上げよう。地面にとどく大きな足は何本？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "2本",
+       "is_correct": false
+      },
+      {
+       "label": "4本",
+       "is_correct": true
+      },
+      {
+       "label": "6本",
+       "is_correct": false
+      },
+      {
+       "label": "3本",
+       "is_correct": false
+      }
+     ],
+     "explanation": "四すみからのびた足が、上の方で一つにまとまるよ。",
+     "image": "/quiz/fr/fr06-eiffel-legs.webp"
+    },
+    {
+     "key": "FR06-B-002",
+     "type": "multiple_choice",
+     "prompt": "オルセー美じゅつ館には大きな時計がある。むかし、ここで列車を待った人がいたよ。何に使われたたてもの？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "野さいの市場",
+       "is_correct": false
+      },
+      {
+       "label": "町の図書館",
+       "is_correct": false
+      },
+      {
+       "label": "鉄道の駅",
+       "is_correct": true
+      },
+      {
+       "label": "大きな学校",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パリのむかしの駅を、絵やぞうをかざる場所にしたよ。"
+    },
+    {
+     "key": "FR06-B-003",
+     "type": "multiple_choice",
+     "prompt": "ヴェルサイユ宮でんに、まどの光をうつして部屋を明るく見せる広間がある。まどの向かいに何がならぶ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "色つきのガラス",
+       "is_correct": false
+      },
+      {
+       "label": "かがみ",
+       "is_correct": true
+      },
+      {
+       "label": "木のかざりだな",
+       "is_correct": false
+      },
+      {
+       "label": "色つきのカーテン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "光をはね返すかがみがならぶので、かがみの間とよばれるよ。",
+     "image": "/quiz/fr/fr06-versailles-gallery.webp"
+    },
+    {
+     "key": "FR06-B-004",
+     "type": "multiple_choice",
+     "prompt": "モン・サン＝ミシェルのまわりで海の水が引いたよ。さっきまで水の下だった広いところに何が見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "石だたみの地面",
+       "is_correct": false
+      },
+      {
+       "label": "しばふの地面",
+       "is_correct": false
+      },
+      {
+       "label": "白い雪の地面",
+       "is_correct": false
+      },
+      {
+       "label": "すなやどろの地面",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海の水が引くと、ふだんは水の下の地面が広がって見えるよ。",
+     "image": "/quiz/fr/fr06-mont-tidal-flats.webp"
+    },
+    {
+     "key": "FR06-B-005",
+     "type": "multiple_choice",
+     "prompt": "サン＝サーンスの曲『動物のしゃ肉祭』。ピアノの音が短くはずむ曲の題名は、ジャンプで進むどの動物？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ライオン",
+       "is_correct": false
+      },
+      {
+       "label": "カンガルー",
+       "is_correct": true
+      },
+      {
+       "label": "カメ",
+       "is_correct": false
+      },
+      {
+       "label": "ゾウ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピアノの音で、足でけってはねるようすを表しているよ。"
+    },
+    {
+     "key": "FR06-B-006",
+     "type": "multiple_choice",
+     "prompt": "ロダンの『考える人』は、すわって考えこむ人のぞうだよ。手を近づけているのは顔のどのあたり？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おでこ",
+       "is_correct": false
+      },
+      {
+       "label": "耳",
+       "is_correct": false
+      },
+      {
+       "label": "右のほお",
+       "is_correct": false
+      },
+      {
+       "label": "あご",
+       "is_correct": true
+      }
+     ],
+     "explanation": "体を前にかがめて、あごを手でささえるようにしているよ。"
+    },
+    {
+     "key": "FR06-B-007",
+     "type": "multiple_choice",
+     "prompt": "シュノンソーじょうの長い広間の下を見よう。大きなアーチの間を流れているのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "海岸に来る波",
+       "is_correct": false
+      },
+      {
+       "label": "川の水",
+       "is_correct": true
+      },
+      {
+       "label": "小さなたきの水",
+       "is_correct": false
+      },
+      {
+       "label": "ほりにためた雨水",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しろの長い広間は、シェール川をわたる橋の上にあるよ。",
+     "image": "/quiz/fr/fr06-chenonceau-river.webp"
+    },
+    {
+     "key": "FR06-B-008",
+     "type": "multiple_choice",
+     "prompt": "リュミエール兄弟の時代、うつしたえい画を何人ものお客さんが見たよ。みんなが同じ絵を見るには、何にうつした？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "一人用の小さな紙",
+       "is_correct": false
+      },
+      {
+       "label": "手のひらサイズのライト",
+       "is_correct": false
+      },
+      {
+       "label": "大きなスクリーン",
+       "is_correct": true
+      },
+      {
+       "label": "まっ黒な板",
+       "is_correct": false
+      }
+     ],
+     "explanation": "大きな白い面に動く絵をうつして、みんなで見たんだ。"
+    },
+    {
+     "key": "FR06-B-009",
+     "type": "multiple_choice",
+     "prompt": "モネはジヴェルニーの庭の池を見ながら、花や葉を絵にかいた。池の水にうかぶ葉を広げる植物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "チューリップ",
+       "is_correct": false
+      },
+      {
+       "label": "アジサイ",
+       "is_correct": false
+      },
+      {
+       "label": "ヒマワリ",
+       "is_correct": false
+      },
+      {
+       "label": "スイレン",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スイレンは水の上に葉を広げるよ。モネは何まいもその池をかいたよ。"
+    },
+    {
+     "key": "FR06-B-010",
+     "type": "multiple_choice",
+     "prompt": "古い石の橋、ポン・デュ・ガール。アーチがならんだだんが、下から上へいくつかさなっている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "2だん",
+       "is_correct": false
+      },
+      {
+       "label": "4だん",
+       "is_correct": false
+      },
+      {
+       "label": "3だん",
+       "is_correct": true
+      },
+      {
+       "label": "1だん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "下に大きなアーチ、いちばん上に小さなアーチがならぶよ。",
+     "image": "/quiz/fr/fr06-pont-du-gard-arches.webp"
+    },
+    {
+     "key": "FR06-B-011",
+     "type": "multiple_choice",
+     "prompt": "パリのガルニエきゅうでは、音楽に合わせて足やうでを動かすぶたいが見られるよ。どの出し物？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "紙しばい",
+       "is_correct": false
+      },
+      {
+       "label": "バレエ",
+       "is_correct": true
+      },
+      {
+       "label": "ピアノのどくそう",
+       "is_correct": false
+      },
+      {
+       "label": "合しょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "音楽に合わせたおどりを、ぶたいで見ることができるよ。"
+    },
+    {
+     "key": "FR06-B-012",
+     "type": "multiple_choice",
+     "prompt": "ノートルダム大せいどうの入り口の上に「バラまど」とよばれるガラスのまどがある。外がわの形は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "三角",
+       "is_correct": false
+      },
+      {
+       "label": "丸",
+       "is_correct": true
+      },
+      {
+       "label": "四角",
+       "is_correct": false
+      },
+      {
+       "label": "長方形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "丸いわくの中で、色ガラスが花びらのように広がるよ。",
+     "image": "/quiz/fr/fr06-notre-dame-rose.webp"
+    },
+    {
+     "key": "FR06-B-013",
+     "type": "multiple_choice",
+     "prompt": "ラ・フォンテーヌのお話で、カメとウサギが速さをくらべた。さいごに先にゴールへついたのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "二ひき同時",
+       "is_correct": false
+      },
+      {
+       "label": "どちらもとどかなかった",
+       "is_correct": false
+      },
+      {
+       "label": "カメ",
+       "is_correct": true
+      },
+      {
+       "label": "ウサギ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カメはゆっくりでも、着くまで歩きつづけるよ。"
+    },
+    {
+     "key": "FR06-B-014",
+     "type": "true_false",
+     "prompt": "ルーヴル美じゅつ館の中庭では、ガラスでできたピラミッドの外から中の明かりが見える。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガラスごしに、中の空間が見えるように作られたよ。"
+    },
+    {
+     "key": "FR06-B-015",
+     "type": "multiple_choice",
+     "prompt": "日本のうきよ絵には、板を使って同じ絵を紙に何まいもすったものがある。ふつう何の板を使う？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "鉄の板",
+       "is_correct": false
+      },
+      {
+       "label": "ガラスの板",
+       "is_correct": false
+      },
+      {
+       "label": "木の板",
+       "is_correct": true
+      },
+      {
+       "label": "ゴムの板",
+       "is_correct": false
+      }
+     ],
+     "explanation": "絵を板にほり、色をつけて、紙におしうつすよ。"
+    },
+    {
+     "key": "FR06-B-016",
+     "type": "multiple_choice",
+     "prompt": "パリのリュクサンブール公園の池で、小さな船をうかべて遊ぶよ。風を受けるために、船についているものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "オール",
+       "is_correct": false
+      },
+      {
+       "label": "ペダル",
+       "is_correct": false
+      },
+      {
+       "label": "プロペラ",
+       "is_correct": false
+      },
+      {
+       "label": "ほ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "池では、ほを立てた小さな船が風で進むよ。"
+    },
+    {
+     "key": "FR06-B-017",
+     "type": "multiple_choice",
+     "prompt": "フランスのマンガも、出てくる人が話すことばを絵の中に書くことがある。話すことばを入れるわくを何とよぶ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ページ番号",
+       "is_correct": false
+      },
+      {
+       "label": "題名",
+       "is_correct": false
+      },
+      {
+       "label": "あとがき",
+       "is_correct": false
+      },
+      {
+       "label": "ふき出し",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ふき出しのとがった先を見れば、だれが話したか分かるよ。"
+    },
+    {
+     "key": "FR06-B-018",
+     "type": "multiple_choice",
+     "prompt": "フォンテーヌブローじょうの正面には、左右に分かれて曲がる外の階だんがある。何ににているとよばれる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "魚のしっぽ",
+       "is_correct": false
+      },
+      {
+       "label": "馬のひづめにつける金具",
+       "is_correct": true
+      },
+      {
+       "label": "船のいかり",
+       "is_correct": false
+      },
+      {
+       "label": "鳥のつばさ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "馬のひづめにつける金具のように、半分開いた丸に見えるよ。"
+    },
+    {
+     "key": "FR06-B-019",
+     "type": "multiple_choice",
+     "prompt": "フランスの作曲家ドビュッシーの曲『海』。『風と海とのたい話』という部分では、風ともう一つの何が音楽のもと？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海の動き",
+       "is_correct": true
+      },
+      {
+       "label": "森の木の形",
+       "is_correct": false
+      },
+      {
+       "label": "山の高さ",
+       "is_correct": false
+      },
+      {
+       "label": "雲の色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "強くなったり弱くなったりする音で、風や波のようすが感じられるよ。"
+    },
+    {
+     "key": "FR06-B-020",
+     "type": "multiple_choice",
+     "prompt": "アゼー＝ル＝リドーじょうを見たら、水べにさかさまのおしろが見えたよ。どうして？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "地面にしろの形の岩がある",
+       "is_correct": false
+      },
+      {
+       "label": "すなにしろの絵がかいてある",
+       "is_correct": false
+      },
+      {
+       "label": "水がしろをうつしている",
+       "is_correct": true
+      },
+      {
+       "label": "川の中にもう一つしろがある",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しろのそばの水が、かがみのようにたてものをうつすよ。"
+    },
+    {
+     "key": "FR06-B-021",
+     "type": "multiple_choice",
+     "prompt": "モネの絵『いんしょう・日の出』では、赤い太陽が出るころ、手前の水の上に何が見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "大きな白い橋",
+       "is_correct": false
+      },
+      {
+       "label": "長くのびた鉄道",
+       "is_correct": false
+      },
+      {
+       "label": "高い岩のがけ",
+       "is_correct": false
+      },
+      {
+       "label": "小さな船",
+       "is_correct": true
+      }
+     ],
+     "explanation": "小さな船のむこうに、朝の港のけしきがかすんで見えるよ。"
+    },
+    {
+     "key": "FR06-B-022",
+     "type": "true_false",
+     "prompt": "『星の王子さま』のさいしょの本には、話を書いた人が自分でかいた絵がのっていた。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "作者のサン＝テグジュペリが、文と絵の両方を手がけたよ。"
+    },
+    {
+     "key": "FR06-B-023",
+     "type": "multiple_choice",
+     "prompt": "モネのジヴェルニーの庭には、日本の絵を思わせる橋がある。水の上でどういう形をしている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "とちゅうで二つに分かれている",
+       "is_correct": false
+      },
+      {
+       "label": "まっすぐな板で水平にのびている",
+       "is_correct": false
+      },
+      {
+       "label": "上に向かって丸くそっている",
+       "is_correct": true
+      },
+      {
+       "label": "水に向かって下へ大きくそっている",
+       "is_correct": false
+      }
+     ],
+     "explanation": "橋の下には、庭の池の水が広がっているよ。"
+    },
+    {
+     "key": "FR06-B-024",
+     "type": "multiple_choice",
+     "prompt": "カルカソンヌの古い町では、石のかべから高く出たとうをいくつも見る。とうの上には、どんな形の屋ねが見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "平らな四角い形",
+       "is_correct": false
+      },
+      {
+       "label": "横にそり返った形",
+       "is_correct": false
+      },
+      {
+       "label": "上にとがった形",
+       "is_correct": true
+      },
+      {
+       "label": "下にへこんだ形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まるいとうの上に、とがった屋ねがついた所が見えるよ。"
+    },
+    {
+     "key": "FR06-B-025",
+     "type": "multiple_choice",
+     "prompt": "パリのがいせん門のまわりを上から見る。門のある広場から、大通りはどちらへものびている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "同じ方向へ二本だけ",
+       "is_correct": false
+      },
+      {
+       "label": "同じ方向に平行",
+       "is_correct": false
+      },
+      {
+       "label": "いろいろな方向",
+       "is_correct": true
+      },
+      {
+       "label": "北の方向だけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いくつもの道が星の先のように広がっているよ。"
+    },
+    {
+     "key": "FR06-B-026",
+     "type": "multiple_choice",
+     "prompt": "ラヴェルの『ボレロ』。同じリズムがつづく間、曲の音の大きさはおわりに向けてどうなる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "はじめだけ大きく、あとは小さい",
+       "is_correct": false
+      },
+      {
+       "label": "だんだん大きくなる",
+       "is_correct": true
+      },
+      {
+       "label": "ずっと同じ大きさでつづく",
+       "is_correct": false
+      },
+      {
+       "label": "だんだん小さくなる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "楽きがだんだんふえて、さいごは音が大きくなるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 27,
+   "theme_key": "geography",
+   "theme_name": "自然・動物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR07-B-001",
+     "type": "multiple_choice",
+     "prompt": "大西洋ぞいのピラでは、海べから大きな山がもり上がっている。この山を作る、足元のつぶは何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "落ち葉",
+       "is_correct": false
+      },
+      {
+       "label": "雪",
+       "is_correct": false
+      },
+      {
+       "label": "すな",
+       "is_correct": true
+      },
+      {
+       "label": "小石",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海べで風がすなを運び、大きな山になったよ。",
+     "image": "/quiz/fr/fr07-pilat-dune.webp"
+    },
+    {
+     "key": "FR07-B-002",
+     "type": "multiple_choice",
+     "prompt": "カマルグの水べのフラミンゴは、体が水につかなくても、少し深い所まで歩いていける。どんな足をしている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "太くて短い足",
+       "is_correct": false
+      },
+      {
+       "label": "ひれのように平たい足",
+       "is_correct": false
+      },
+      {
+       "label": "細くて長い足",
+       "is_correct": true
+      },
+      {
+       "label": "水の上にうく丸い足",
+       "is_correct": false
+      }
+     ],
+     "explanation": "細く長い足で、水の中をゆっくり歩くよ。",
+     "image": "/quiz/fr/fr07-flamingo-legs.webp"
+    },
+    {
+     "key": "FR07-B-003",
+     "type": "multiple_choice",
+     "prompt": "フランスのアルプスには「メール・ド・グラス」とよばれる、谷にそった白い流れがある。何がゆっくり動いている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ぶあついこおり",
+       "is_correct": true
+      },
+      {
+       "label": "やわらかい土",
+       "is_correct": false
+      },
+      {
+       "label": "火山から出たとけた石",
+       "is_correct": false
+      },
+      {
+       "label": "池にうく木",
+       "is_correct": false
+      }
+     ],
+     "explanation": "こおりの大きなかたまりが、谷にそって少しずつ動くよ。"
+    },
+    {
+     "key": "FR07-B-004",
+     "type": "multiple_choice",
+     "prompt": "フランスのひまわり畑。花がさいたあと、花のまん中にたくさんできるものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "根",
+       "is_correct": false
+      },
+      {
+       "label": "たね",
+       "is_correct": true
+      },
+      {
+       "label": "とげ",
+       "is_correct": false
+      },
+      {
+       "label": "くき",
+       "is_correct": false
+      }
+     ],
+     "explanation": "花のまん中には、たねがぎっしりできるよ。"
+    },
+    {
+     "key": "FR07-B-005",
+     "type": "multiple_choice",
+     "prompt": "エトルタの海べでは、白い岩のかべの一部が海に向かって出ている。波が通りぬけるところは、どんな形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "とうのような出っぱり",
+       "is_correct": false
+      },
+      {
+       "label": "階だんのようなだん",
+       "is_correct": false
+      },
+      {
+       "label": "かべのような平らな面",
+       "is_correct": false
+      },
+      {
+       "label": "門のようなアーチ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海の水が、岩のアーチの下を通っていくよ。",
+     "image": "/quiz/fr/fr07-etretat-arch.webp"
+    },
+    {
+     "key": "FR07-B-006",
+     "type": "multiple_choice",
+     "prompt": "フランスの地中海ぞい。夏の天気をおおまかに表すと、どれが近い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すずしく、雨が少なめ",
+       "is_correct": false
+      },
+      {
+       "label": "暑く、雨が多め",
+       "is_correct": false
+      },
+      {
+       "label": "暑く、雨が少なめ",
+       "is_correct": true
+      },
+      {
+       "label": "すずしく、雨が多め",
+       "is_correct": false
+      }
+     ],
+     "explanation": "夏は晴れてかわいた日がつづきやすいよ。"
+    },
+    {
+     "key": "FR07-B-007",
+     "type": "multiple_choice",
+     "prompt": "ロワール川の水がへって、川のまん中に出てくる明るい色の場所がある。地面にたまっているのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すなや小石",
+       "is_correct": true
+      },
+      {
+       "label": "土に深く根をはった高い木",
+       "is_correct": false
+      },
+      {
+       "label": "石をやいて作ったれんが",
+       "is_correct": false
+      },
+      {
+       "label": "山から落ちた大きな岩ばかり",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川が運んだすなや小石が、川の中にたまるよ。"
+    },
+    {
+     "key": "FR07-B-008",
+     "type": "multiple_choice",
+     "prompt": "コルシカ島の「マキ」とよばれる場所。歩くと、せがあまり高くない木がどう生えている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "一本ずつ遠くはなれている",
+       "is_correct": false
+      },
+      {
+       "label": "木の上に何本も重なっている",
+       "is_correct": false
+      },
+      {
+       "label": "すき間が少ないほどしげる",
+       "is_correct": true
+      },
+      {
+       "label": "まっすぐな一列だけに立つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "せのひくい木や草が、同じ場所に集まって広がるよ。"
+    },
+    {
+     "key": "FR07-B-009",
+     "type": "multiple_choice",
+     "prompt": "アルプスの草地にすむマーモット。かくれたり休んだりするとき、どんな所に入る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "木のみのから",
+       "is_correct": false
+      },
+      {
+       "label": "地面にほったあな",
+       "is_correct": true
+      },
+      {
+       "label": "木の上のす",
+       "is_correct": false
+      },
+      {
+       "label": "水の中の草むら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "地面の下に、休む場所や通り道をほるよ。"
+    },
+    {
+     "key": "FR07-B-010",
+     "type": "multiple_choice",
+     "prompt": "プロヴァンスのラベンダー畑。一本のくきを近くで見ると、小さな花はどうついている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸い葉のまん中をうめる",
+       "is_correct": false
+      },
+      {
+       "label": "一本のくきに一つだけつく",
+       "is_correct": false
+      },
+      {
+       "label": "根に近い地面の下に集まる",
+       "is_correct": false
+      },
+      {
+       "label": "くきの先に集まる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "くきの先に、小さな花がいくつもならぶよ。",
+     "image": "/quiz/fr/fr07-lavender-spike.webp"
+    },
+    {
+     "key": "FR07-B-011",
+     "type": "multiple_choice",
+     "prompt": "大西洋ぞいのすな地に生える「フランスカイガンショウ」。このマツの葉は、何ににている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸いおさら",
+       "is_correct": false
+      },
+      {
+       "label": "細長いはり",
+       "is_correct": true
+      },
+      {
+       "label": "大きなうちわ",
+       "is_correct": false
+      },
+      {
+       "label": "切ったハート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マツの葉は、細長くて先がとがっているよ。"
+    },
+    {
+     "key": "FR07-B-012",
+     "type": "multiple_choice",
+     "prompt": "ブルターニュの岩の海岸。海の水が引いたあとも、岩のくぼみに何がのこることがある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "風で集まったすなの山",
+       "is_correct": false
+      },
+      {
+       "label": "地面の下からわく真水",
+       "is_correct": false
+      },
+      {
+       "label": "小さな海水のたまり",
+       "is_correct": true
+      },
+      {
+       "label": "雨だけでできた真水の池",
+       "is_correct": false
+      }
+     ],
+     "explanation": "岩のくぼみに水がとりのこされ、小さな水たまりになるよ。"
+    },
+    {
+     "key": "FR07-B-013",
+     "type": "multiple_choice",
+     "prompt": "フランスのアルプスの岩山にすむアイベックス。頭から後ろへ大きく曲がっているのは何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "つの",
+       "is_correct": true
+      },
+      {
+       "label": "しっぽ",
+       "is_correct": false
+      },
+      {
+       "label": "前足",
+       "is_correct": false
+      },
+      {
+       "label": "耳",
+       "is_correct": false
+      }
+     ],
+     "explanation": "とくにおすは、後ろへそった大きなつのが目じるしだよ。",
+     "image": "/quiz/fr/fr07-ibex-horns.webp"
+    },
+    {
+     "key": "FR07-B-014",
+     "type": "multiple_choice",
+     "prompt": "ピレネー山地のガヴァルニーでは、高い岩のかべが谷のおくを広くとりかこむ。上から見ると、どんな形に近い？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "正方形",
+       "is_correct": false
+      },
+      {
+       "label": "三角形",
+       "is_correct": false
+      },
+      {
+       "label": "十字形",
+       "is_correct": false
+      },
+      {
+       "label": "半円",
+       "is_correct": true
+      }
+     ],
+     "explanation": "岩のかべが弓のように曲がって谷をかこむ場所だよ。",
+     "image": "/quiz/fr/fr07-gavarnie-cirque.webp"
+    },
+    {
+     "key": "FR07-B-015",
+     "type": "true_false",
+     "prompt": "フランス西がわの海に近い土地では、海のえいきょうで冬のひえこみがやわらぐことが多い。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海の近くは、夏と冬の気温のちがいも小さめだよ。"
+    },
+    {
+     "key": "FR07-B-016",
+     "type": "multiple_choice",
+     "prompt": "コート＝ドールで、地面から水がわくところを見つけたよ。そこはセーヌ川の「水げん」の一つ。川でいうとどこ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "川が大きく曲がる場所",
+       "is_correct": false
+      },
+      {
+       "label": "川の海への出口",
+       "is_correct": false
+      },
+      {
+       "label": "二つの川の出会う場所",
+       "is_correct": false
+      },
+      {
+       "label": "川のはじまり",
+       "is_correct": true
+      }
+     ],
+     "explanation": "わき出た水が集まって、川の流れがはじまるよ。"
+    },
+    {
+     "key": "FR07-B-017",
+     "type": "multiple_choice",
+     "prompt": "フランスの山の森のブナ。寒い冬が来る前、葉にどんなかわり方が見られる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "まるい葉がはりの形にかわる",
+       "is_correct": false
+      },
+      {
+       "label": "大きな葉に白い花がさく",
+       "is_correct": false
+      },
+      {
+       "label": "緑のまま春までみんなのこる",
+       "is_correct": false
+      },
+      {
+       "label": "色がかわって木から落ちる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "秋に色がかわり、寒いきせつになる前に葉を落とす木だよ。"
+    },
+    {
+     "key": "FR07-B-018",
+     "type": "multiple_choice",
+     "prompt": "フランスの山の森にもすむ、ネコのなかまのオオヤマネコ。とがった耳の先には何がある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "白い羽の列",
+       "is_correct": false
+      },
+      {
+       "label": "小さなつの",
+       "is_correct": false
+      },
+      {
+       "label": "黒い毛のふさ",
+       "is_correct": true
+      },
+      {
+       "label": "丸い石のようなつぶ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "耳の先に黒く長い毛がのびているよ。"
+    },
+    {
+     "key": "FR07-B-019",
+     "type": "multiple_choice",
+     "prompt": "カマルグの馬の大人は白っぽいことが多い。生まれたばかりの子馬の毛は、どんな色のことが多い？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "うすいはいいろ",
+       "is_correct": false
+      },
+      {
+       "label": "白と黒のまだら",
+       "is_correct": false
+      },
+      {
+       "label": "黒や茶色など、こい色",
+       "is_correct": true
+      },
+      {
+       "label": "真っ白な色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "大きくなるにつれて、毛の色が白っぽくなるよ。"
+    },
+    {
+     "key": "FR07-B-020",
+     "type": "multiple_choice",
+     "prompt": "ソンムの入りえでは、しおが引くと海べにすなの場所が出てくる。アザラシはそこで何をすることがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "木にのぼって休む",
+       "is_correct": false
+      },
+      {
+       "label": "体をのばして休む",
+       "is_correct": true
+      },
+      {
+       "label": "小石で家を作る",
+       "is_correct": false
+      },
+      {
+       "label": "立ったまま魚をとる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しおが引いたとき、アザラシが地面の上で休むよ。"
+    },
+    {
+     "key": "FR07-B-021",
+     "type": "multiple_choice",
+     "prompt": "フランスのアルプスの上の方で、空から白いこおりのかけらが、ゆっくりまうように落ちてきた。何がふっている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひょう",
+       "is_correct": false
+      },
+      {
+       "label": "あられ",
+       "is_correct": false
+      },
+      {
+       "label": "雨",
+       "is_correct": false
+      },
+      {
+       "label": "雪",
+       "is_correct": true
+      }
+     ],
+     "explanation": "気温がひくい高さでは、雪のまま地面にとどくことがあるよ。"
+    },
+    {
+     "key": "FR07-B-022",
+     "type": "multiple_choice",
+     "prompt": "アルプスのヴァノワーズで木がしげる高さをこえて上ると、大きな木の森がとぎれる。もっと上で見えるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海べのすなはま",
+       "is_correct": false
+      },
+      {
+       "label": "海に面したしっ地",
+       "is_correct": false
+      },
+      {
+       "label": "川ぞいに広がる田んぼ",
+       "is_correct": false
+      },
+      {
+       "label": "草の原や岩場",
+       "is_correct": true
+      }
+     ],
+     "explanation": "高い山では、草が広がる所や岩が出た所が見られるよ。"
+    },
+    {
+     "key": "FR07-B-023",
+     "type": "multiple_choice",
+     "prompt": "ロワール川は山の方から流れ始める。細い流れに横からべつの小さな川がいくつも合わさると、下を流れる水のりょうは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "もとの川だけより少なくなる",
+       "is_correct": false
+      },
+      {
+       "label": "もとの川と同じりょうになる",
+       "is_correct": false
+      },
+      {
+       "label": "もとの川だけより多くなる",
+       "is_correct": true
+      },
+      {
+       "label": "水がなくなり、川がかれる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "小さな川の水が集まって、大きな流れになるよ。"
+    },
+    {
+     "key": "FR07-B-024",
+     "type": "multiple_choice",
+     "prompt": "南フランスのヴェルドンでは、川が高い岩のかべの間を流れている。高い所から川を見るには、どちらへ目を向ける？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "岩のかべのずっと上",
+       "is_correct": false
+      },
+      {
+       "label": "谷の下の方",
+       "is_correct": true
+      },
+      {
+       "label": "山の向こうがわ",
+       "is_correct": false
+      },
+      {
+       "label": "空の高い方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "深い谷のいちばん下を川が流れているよ。"
+    },
+    {
+     "key": "FR07-B-025",
+     "type": "multiple_choice",
+     "prompt": "アルザスのコウノトリは、木のえだを集めて大きなすを作る。町の中では、どんな場所を使うことがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "道の下のトンネル",
+       "is_correct": false
+      },
+      {
+       "label": "家の下の土の中",
+       "is_correct": false
+      },
+      {
+       "label": "小川のそこの石の間",
+       "is_correct": false
+      },
+      {
+       "label": "屋ねやえんとつの上",
+       "is_correct": true
+      }
+     ],
+     "explanation": "高く開けた所に、えだを重ねてすを作るよ。"
+    },
+    {
+     "key": "FR07-B-026",
+     "type": "multiple_choice",
+     "prompt": "南フランスのコルクガシから、びんのせんなどに使うコルクがとれる。木のどの部分をつかう？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "みきの外の皮",
+       "is_correct": true
+      },
+      {
+       "label": "花がさき終わった部分",
+       "is_correct": false
+      },
+      {
+       "label": "とがった葉の先",
+       "is_correct": false
+      },
+      {
+       "label": "土に入っている根の先",
+       "is_correct": false
+      }
+     ],
+     "explanation": "木のみきの外をおおう、あつい皮を使うよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 28,
+   "theme_key": "heritage",
+   "theme_name": "歴史・産業・科学",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "FR08-B-001",
+     "type": "multiple_choice",
+     "prompt": "1783年、フランスで大きな気球が空にうかんだ。ふくらんだふくろの中に入っていたのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "つめたい雨水",
+       "is_correct": false
+      },
+      {
+       "label": "小さな石",
+       "is_correct": false
+      },
+      {
+       "label": "あたたまった空気",
+       "is_correct": true
+      },
+      {
+       "label": "こまかいすな",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ふくろの中の空気をあたためると、気球がうかぶよ。",
+     "image": "/quiz/fr/fr08-hot-air-balloon.webp"
+    },
+    {
+     "key": "FR08-B-002",
+     "type": "multiple_choice",
+     "prompt": "フランスで生まれたメートルほう。つくえのはしからはしまでをはかるとき、どんなたんいが使える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "キログラム",
+       "is_correct": false
+      },
+      {
+       "label": "リットル",
+       "is_correct": false
+      },
+      {
+       "label": "分",
+       "is_correct": false
+      },
+      {
+       "label": "メートル",
+       "is_correct": true
+      }
+     ],
+     "explanation": "メートルは、ものの長さを表すたんいだよ。"
+    },
+    {
+     "key": "FR08-B-003",
+     "type": "multiple_choice",
+     "prompt": "フランスのルイ・ブライユが考えた点字。紙に小さく出っぱった点を、ふつう体のどこでさわって読む？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "手のこう",
+       "is_correct": false
+      },
+      {
+       "label": "指先",
+       "is_correct": true
+      },
+      {
+       "label": "足のうら",
+       "is_correct": false
+      },
+      {
+       "label": "ひじ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "指先を紙の上で動かして、点のならびを読み取るよ。",
+     "image": "/quiz/fr/fr08-braille-reading.webp"
+    },
+    {
+     "key": "FR08-B-004",
+     "type": "multiple_choice",
+     "prompt": "フランスの王ルイ14世は、まわりを明るくする空のものを自分のしるしにした。どれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "月",
+       "is_correct": false
+      },
+      {
+       "label": "雲",
+       "is_correct": false
+      },
+      {
+       "label": "太陽",
+       "is_correct": true
+      },
+      {
+       "label": "にじ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェルサイユのたてものなどに、太陽のもようがのこるよ。",
+     "image": "/quiz/fr/fr08-sun-emblem.webp"
+    },
+    {
+     "key": "FR08-B-005",
+     "type": "multiple_choice",
+     "prompt": "リモージュで昔から作られる白いやきもの。茶わんなどの形を作ったあと、火でかたくするために何を使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "風を受けて回る風車",
+       "is_correct": false
+      },
+      {
+       "label": "紙を作る大きなふね",
+       "is_correct": false
+      },
+      {
+       "label": "水をくむ深いいど",
+       "is_correct": false
+      },
+      {
+       "label": "火を使う大きなかま",
+       "is_correct": true
+      }
+     ],
+     "explanation": "形を作ったものを、火を使うかまでやくと、かたくなるよ。"
+    },
+    {
+     "key": "FR08-B-006",
+     "type": "multiple_choice",
+     "prompt": "むかしフランスのトゥールーズでは、町どうしの知らせを早くとどけるため、ひこうきが使われた。運んでいたのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "工場で作ったガラス",
+       "is_correct": false
+      },
+      {
+       "label": "畑でとれた野さい",
+       "is_correct": false
+      },
+      {
+       "label": "ゆうびん物",
+       "is_correct": true
+      },
+      {
+       "label": "しぼったばかりの牛にゅう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海の向こうの町へ手紙を運ぶひこうきもあったよ。"
+    },
+    {
+     "key": "FR08-B-007",
+     "type": "multiple_choice",
+     "prompt": "フランスの北の方で育てる「てんさい」。白っぽい根から作る、あまいものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "白こしょう",
+       "is_correct": false
+      },
+      {
+       "label": "さとう",
+       "is_correct": true
+      },
+      {
+       "label": "かたくりこ",
+       "is_correct": false
+      },
+      {
+       "label": "しお",
+       "is_correct": false
+      }
+     ],
+     "explanation": "土の中で育つ根に、さとうのもとが入っているよ。"
+    },
+    {
+     "key": "FR08-B-008",
+     "type": "multiple_choice",
+     "prompt": "1789年、フランスで国のきまりやくらしを大きくかえる動きが始まった。このできごとを何とよぶ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フランスのルネサンス",
+       "is_correct": false
+      },
+      {
+       "label": "さんぎょうかくめい",
+       "is_correct": false
+      },
+      {
+       "label": "パリ万国はくらん会",
+       "is_correct": false
+      },
+      {
+       "label": "フランスかくめい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "王の力や人たちの立場について、考え方が大きく動いたよ。"
+    },
+    {
+     "key": "FR08-B-009",
+     "type": "multiple_choice",
+     "prompt": "フランスの科学者ラヴォアジエは、ものがかわる前と後をくらべた。重さをくらべるために使った道具は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すなどけい",
+       "is_correct": false
+      },
+      {
+       "label": "虫めがね",
+       "is_correct": false
+      },
+      {
+       "label": "てんびん",
+       "is_correct": true
+      },
+      {
+       "label": "ものさし",
+       "is_correct": false
+      }
+     ],
+     "explanation": "左右のおさらを使うてんびんで、重さがくらべられるよ。",
+     "image": "/quiz/fr/fr08-lavoisier-balance.webp"
+    },
+    {
+     "key": "FR08-B-010",
+     "type": "multiple_choice",
+     "prompt": "南フランスのグラースでは、花や草のよいにおいを使って、身につけるものを作ってきた。何を作る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "くつ下",
+       "is_correct": false
+      },
+      {
+       "label": "こう水",
+       "is_correct": true
+      },
+      {
+       "label": "えのぐ",
+       "is_correct": false
+      },
+      {
+       "label": "おさら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "花などからとれるにおいを組み合わせる仕事があるよ。"
+    },
+    {
+     "key": "FR08-B-011",
+     "type": "multiple_choice",
+     "prompt": "ラスコーのどうくつで、大むかしの人が動物の絵をかいた所は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "紙をつないだ本",
+       "is_correct": false
+      },
+      {
+       "label": "ガラスでできたまど",
+       "is_correct": false
+      },
+      {
+       "label": "岩のかべや天じょう",
+       "is_correct": true
+      },
+      {
+       "label": "木のつくえの上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "どうくつの中の岩に、人がかいた絵がのこっているよ。"
+    },
+    {
+     "key": "FR08-B-012",
+     "type": "multiple_choice",
+     "prompt": "1900年のパリ万国はくらん会。会場にあった「動く歩道」では、人が上に立ったまま、足元の何が進んだ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "頭の上の屋ね",
+       "is_correct": false
+      },
+      {
+       "label": "手にもったかさ",
+       "is_correct": false
+      },
+      {
+       "label": "外に立つ電ちゅう",
+       "is_correct": false
+      },
+      {
+       "label": "細長いゆか",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ゆかに乗ると、ゆかといっしょにいどうできたんだ。",
+     "image": "/quiz/fr/fr08-expo-moving-walkway.webp"
+    },
+    {
+     "key": "FR08-B-013",
+     "type": "multiple_choice",
+     "prompt": "フランスで生まれたメートルほうを使って、かばんの重さをはかる。何で表せる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "キロメートル",
+       "is_correct": false
+      },
+      {
+       "label": "秒",
+       "is_correct": false
+      },
+      {
+       "label": "リットル",
+       "is_correct": false
+      },
+      {
+       "label": "キログラム",
+       "is_correct": true
+      }
+     ],
+     "explanation": "重さには、キログラムやグラムを使うよ。"
+    },
+    {
+     "key": "FR08-B-014",
+     "type": "multiple_choice",
+     "prompt": "フランスの図書館には、いんさつが広まる前に作られた本がある。同じ本をもう一さつ作るには、どうした？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カメラで文字をとった",
+       "is_correct": false
+      },
+      {
+       "label": "人が手で書き写した",
+       "is_correct": true
+      },
+      {
+       "label": "テープに声をとった",
+       "is_correct": false
+      },
+      {
+       "label": "電気のがめんに出した",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いくつものページを、人の手で書き写したよ。"
+    },
+    {
+     "key": "FR08-B-015",
+     "type": "multiple_choice",
+     "prompt": "フランスから来た人も仕事を教えた、めいじのとみおかの工場。カイコが作ったまゆから、何を取り出した？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "細いきぬ糸",
+       "is_correct": true
+      },
+      {
+       "label": "うすい紙",
+       "is_correct": false
+      },
+      {
+       "label": "太い木のえだ",
+       "is_correct": false
+      },
+      {
+       "label": "やわらかいゴム",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まゆから糸をとり、きぬのぬのを作るもとにしたよ。"
+    },
+    {
+     "key": "FR08-B-016",
+     "type": "multiple_choice",
+     "prompt": "メートルほうの1メートルのものさしを、1センチメートルずつに分けると、いくつ分になる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "10こ分",
+       "is_correct": false
+      },
+      {
+       "label": "50こ分",
+       "is_correct": false
+      },
+      {
+       "label": "100こ分",
+       "is_correct": true
+      },
+      {
+       "label": "1000こ分",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1メートルは100センチメートルと同じ長さだよ。"
+    },
+    {
+     "key": "FR08-B-017",
+     "type": "multiple_choice",
+     "prompt": "1909年、ブレリオはフランスから海をわたった。空を進んだ乗り物には左右につばさがあった。何に乗った？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひこう船",
+       "is_correct": false
+      },
+      {
+       "label": "パラシュート",
+       "is_correct": false
+      },
+      {
+       "label": "ひこうき",
+       "is_correct": true
+      },
+      {
+       "label": "ねつ気球",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ブレリオは、つばさのあるひこうきで海をこえたよ。"
+    },
+    {
+     "key": "FR08-B-018",
+     "type": "multiple_choice",
+     "prompt": "1789年のフランスで、人が自由に生きることや、同じように大切にされることを書いた文書は、何についての文書？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "町で使うお金",
+       "is_correct": false
+      },
+      {
+       "label": "本のいんさつのしかた",
+       "is_correct": false
+      },
+      {
+       "label": "川の水の分け方",
+       "is_correct": false
+      },
+      {
+       "label": "人のけんり",
+       "is_correct": true
+      }
+     ],
+     "explanation": "人の自由や平等について書かれた、人けんせん言だよ。"
+    },
+    {
+     "key": "FR08-B-019",
+     "type": "multiple_choice",
+     "prompt": "リヨンには、きぬの糸でぬのを作る仕事が広がった。糸をたてと横に交わらせる作業を何という？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ぬのをたたむ",
+       "is_correct": false
+      },
+      {
+       "label": "ぬのをおる",
+       "is_correct": true
+      },
+      {
+       "label": "ぬのをそめる",
+       "is_correct": false
+      },
+      {
+       "label": "ぬのを切る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "たて糸の間に横糸を通して、ぬのの形にするよ。",
+     "image": "/quiz/fr/fr08-lyon-loom.webp"
+    },
+    {
+     "key": "FR08-B-020",
+     "type": "multiple_choice",
+     "prompt": "フランスの人が仕事を教えた横すかの工場には、水をぬくと船のそこが見える場所があった。何のために使った？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "船を直すため",
+       "is_correct": true
+      },
+      {
+       "label": "船に乗る人を待たせるため",
+       "is_correct": false
+      },
+      {
+       "label": "船に魚をつむため",
+       "is_correct": false
+      },
+      {
+       "label": "船で手紙を運ぶため",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水をぬいて、ふだん海の中にある船のそこを調べられたよ。"
+    },
+    {
+     "key": "FR08-B-021",
+     "type": "multiple_choice",
+     "prompt": "フランスで研究したマリー・キュリーは、ワルシャワで生まれた。この町は、今のどの国にある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スペイン",
+       "is_correct": false
+      },
+      {
+       "label": "フランス",
+       "is_correct": false
+      },
+      {
+       "label": "ポーランド",
+       "is_correct": true
+      },
+      {
+       "label": "イタリア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "今のポーランドに生まれ、のちにパリで研究したよ。"
+    },
+    {
+     "key": "FR08-B-022",
+     "type": "multiple_choice",
+     "prompt": "ナポレオン1世のえらいくらいを表す服には、小さな虫のもようがぬいとられている。花にもやって来る、どの虫？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アリ",
+       "is_correct": false
+      },
+      {
+       "label": "ハチ",
+       "is_correct": true
+      },
+      {
+       "label": "トンボ",
+       "is_correct": false
+      },
+      {
+       "label": "セミ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "金色のハチが、ぬいとりのもように使われたよ。"
+    },
+    {
+     "key": "FR08-B-023",
+     "type": "multiple_choice",
+     "prompt": "1900年のパリ万国はくらん会に合わせて作られたグラン・パレ。大きな広間の屋ねには、何が広く使われている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "木の板",
+       "is_correct": false
+      },
+      {
+       "label": "ぬの",
+       "is_correct": false
+      },
+      {
+       "label": "かわら",
+       "is_correct": false
+      },
+      {
+       "label": "ガラス",
+       "is_correct": true
+      }
+     ],
+     "explanation": "上から光が入る、大きなガラスの屋ねがあるよ。"
+    },
+    {
+     "key": "FR08-B-024",
+     "type": "multiple_choice",
+     "prompt": "ノルマンディーには、牛を育てて牛にゅうをとる農家がある。牛が草を食べながらすごす所は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "広いすな山",
+       "is_correct": false
+      },
+      {
+       "label": "広い草地",
+       "is_correct": true
+      },
+      {
+       "label": "木がみっしり生える森",
+       "is_correct": false
+      },
+      {
+       "label": "米の田んぼ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ノルマンディーには、牛を草地で育てる農家があるよ。"
+    },
+    {
+     "key": "FR08-B-025",
+     "type": "true_false",
+     "prompt": "ナポレオン1世は、1804年にフランスのこうていになった。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "こうていになったことを表す式が、同じ年にパリで行われたよ。"
+    },
+    {
+     "key": "FR08-B-026",
+     "type": "multiple_choice",
+     "prompt": "フランスが開発にかかわったヨーロッパの気しょうえい星。天気のしらせを作るため、上から何をとらえる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "土の下のトンネルの長さ",
+       "is_correct": false
+      },
+      {
+       "label": "地面に落ちた小さな石",
+       "is_correct": false
+      },
+      {
+       "label": "地球をおおう雲の広がり",
+       "is_correct": true
+      },
+      {
+       "label": "山小屋のへやの中",
+       "is_correct": false
+      }
+     ],
+     "explanation": "雲がどこにあり、どう動くかを空の上から見られるよ。"
+    }
+   ]
+  }
+ ]
+}

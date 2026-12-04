@@ -1,0 +1,5149 @@
+{
+ "country_name": "インドネシア",
+ "country_code": "ID",
+ "difficulty": "初級",
+ "stages": [
+  {
+   "stage_number": 21,
+   "theme_key": "phrase",
+   "theme_name": "インドネシア語とマナー",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID01-B-001",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの友だちの家に来たよ。とびらがしまっている。来たことをどう知らせる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "まどを開ける",
+       "is_correct": false
+      },
+      {
+       "label": "へやに入る",
+       "is_correct": false
+      },
+      {
+       "label": "うら口へ回る",
+       "is_correct": false
+      },
+      {
+       "label": "とびらをノックする",
+       "is_correct": true
+      }
+     ],
+     "explanation": "とびらをノックして、家の人に来たことを知らせよう。",
+     "image": "/quiz/id/id01-door.webp"
+    },
+    {
+     "key": "ID01-B-002",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでホテルに着いたら「スラマット・ダタン」と言われたよ。むかえてくれた人は何と言った？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "また会おうね",
+       "is_correct": false
+      },
+      {
+       "label": "ようこそ",
+       "is_correct": true
+      },
+      {
+       "label": "おめでとう",
+       "is_correct": false
+      },
+      {
+       "label": "おやすみ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スラマット・ダタンは、来た人をむかえるあいさつだよ。"
+    },
+    {
+     "key": "ID01-B-003",
+     "type": "true_false",
+     "prompt": "インドネシアでえんぴつをかた手で手わたしするときは、ふつう左手を使う。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "インドネシアでは、品物をかた手でわたすときに右手を使うよ。",
+     "image": "/quiz/id/id01-hands.webp"
+    },
+    {
+     "key": "ID01-B-004",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの学校で、お昼のごはんにするよ。食べる前に、せっけんであらうところは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ひざとすね",
+       "is_correct": false
+      },
+      {
+       "label": "足とかかと",
+       "is_correct": false
+      },
+      {
+       "label": "手と指",
+       "is_correct": true
+      },
+      {
+       "label": "首と耳",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ごはんの前には、手のひらや指の間もせっけんであらおう。"
+    },
+    {
+     "key": "ID01-B-005",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの図書館で、友だちが本を読んでいる。となりで話すときの声は、どのくらい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おうえんする声",
+       "is_correct": false
+      },
+      {
+       "label": "小さい声",
+       "is_correct": true
+      },
+      {
+       "label": "歌うときの声",
+       "is_correct": false
+      },
+      {
+       "label": "外でよぶ声",
+       "is_correct": false
+      }
+     ],
+     "explanation": "図書館では、本を読む人のために声を小さくしよう。"
+    },
+    {
+     "key": "ID01-B-006",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの学校で、先生に「パッ」や「ブ」をそえて話しかけたよ。どんなよび方？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "先生の教える教科をよぶ言い方",
+       "is_correct": false
+      },
+      {
+       "label": "先生といっしょにいる友だちをよぶ言い方",
+       "is_correct": false
+      },
+      {
+       "label": "先生をていねいによぶ言い方",
+       "is_correct": true
+      },
+      {
+       "label": "先生のいる場所をよぶ言い方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "先生に話しかけるときにも、パッやブをそえることができるよ。"
+    },
+    {
+     "key": "ID01-B-007",
+     "type": "multiple_choice",
+     "prompt": "友だちの家で、家の人に「くつはここでぬいでね」と教えてもらった。どこにいるうちにぬぐ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ソファの前",
+       "is_correct": false
+      },
+      {
+       "label": "家の中に入る前",
+       "is_correct": true
+      },
+      {
+       "label": "ろうかのまん中",
+       "is_correct": false
+      },
+      {
+       "label": "食事のいすの下",
+       "is_correct": false
+      }
+     ],
+     "explanation": "家の中に入る前が、くつをぬぐところだよ。",
+     "image": "/quiz/id/id01-door.webp"
+    },
+    {
+     "key": "ID01-B-008",
+     "type": "multiple_choice",
+     "prompt": "インドネシア語の「ミンタ・マアフ」を言うのは、どんなとき？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "友だちの家に着いたとき",
+       "is_correct": false
+      },
+      {
+       "label": "友だちのたん生日をおいわいするとき",
+       "is_correct": false
+      },
+      {
+       "label": "友だちのえんぴつをこわしたとき",
+       "is_correct": true
+      },
+      {
+       "label": "友だちにかさをかりたいとき",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ミンタ・マアフは、自分がしたことをあやまうときに使えるよ。"
+    },
+    {
+     "key": "ID01-B-009",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、友だちからおみやげをもらったよ。まず友だちに何をつたえるとよい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "次にほしい物",
+       "is_correct": false
+      },
+      {
+       "label": "ねだんの予そう",
+       "is_correct": false
+      },
+      {
+       "label": "おれい",
+       "is_correct": true
+      },
+      {
+       "label": "中身のくらべっこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "もらったときは、自分のうれしい気もちを言葉にできるといいね。"
+    },
+    {
+     "key": "ID01-B-010",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの家で、ごはんにさそわれたよ。食べはじめる前に、家の人の何を待つ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ごみを出すしたく",
+       "is_correct": false
+      },
+      {
+       "label": "外へ出るしたく",
+       "is_correct": false
+      },
+      {
+       "label": "「食べていいよ」の声",
+       "is_correct": true
+      },
+      {
+       "label": "へやの明かりを消す合図",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ごはんを出してもらったら、家の人にすすめられてから食べよう。"
+    },
+    {
+     "key": "ID01-B-011",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、はじめて会った人にあいさつしたい。手が荷物でふさがっているとき、どうすると気もちがつたわる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うしろに下がって顔をかくす",
+       "is_correct": false
+      },
+      {
+       "label": "遠くへ行ってから名前をさけぶ",
+       "is_correct": false
+      },
+      {
+       "label": "顔を下げてだまる",
+       "is_correct": false
+      },
+      {
+       "label": "にこっとして声をかける",
+       "is_correct": true
+      }
+     ],
+     "explanation": "手がふさがっていても、えがおや言葉であいさつできるよ。"
+    },
+    {
+     "key": "ID01-B-012",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのはく物館で、さわらないやくそくのかざりを見つけた。どうやって見る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "手をのばさずに見る",
+       "is_correct": true
+      },
+      {
+       "label": "手に取ってうらを見る",
+       "is_correct": false
+      },
+      {
+       "label": "近くに引きよせて見る",
+       "is_correct": false
+      },
+      {
+       "label": "台から下ろして見る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "さわらないやくそくの場所では、目で見て楽しもう。",
+     "image": "/quiz/id/id01-display.webp"
+    },
+    {
+     "key": "ID01-B-013",
+     "type": "true_false",
+     "prompt": "インドネシアで、はじめて会う友だちの頭をなでる。あいさつとしてふつうにしてよいことだ。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "人の頭には、自分からむやみにさわらないようにしよう。"
+    },
+    {
+     "key": "ID01-B-014",
+     "type": "multiple_choice",
+     "prompt": "夜、いっしょに家にいる友だちに「スラマット・ティドゥル」と声をかけたよ。どんな時のあいさつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "これからねる時",
+       "is_correct": true
+      },
+      {
+       "label": "おやつを分ける時",
+       "is_correct": false
+      },
+      {
+       "label": "あそびに出る時",
+       "is_correct": false
+      },
+      {
+       "label": "朝おきた時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スラマット・ティドゥルは、ねる前のあいさつだよ。"
+    },
+    {
+     "key": "ID01-B-015",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、おうちにまねかれた。家の人が「このへやで待ってね」とあん内したよ。どこで待つ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "家の人が使うだいどころ",
+       "is_correct": false
+      },
+      {
+       "label": "教えてもらったへや",
+       "is_correct": true
+      },
+      {
+       "label": "とびらの外の道路",
+       "is_correct": false
+      },
+      {
+       "label": "べつの人のねるへや",
+       "is_correct": false
+      }
+     ],
+     "explanation": "あん内されたへやで待つと、家の人も自分がどこにいるか分かるよ。"
+    },
+    {
+     "key": "ID01-B-016",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、家に来た人におかしを出してむかえることがある。おかしといっしょに出すことがあるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "持ち帰るふくろ",
+       "is_correct": false
+      },
+      {
+       "label": "のみもの",
+       "is_correct": true
+      },
+      {
+       "label": "手紙",
+       "is_correct": false
+      },
+      {
+       "label": "ふでばこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "来た人に、のみものやおかしを出してむかえることがあるよ。"
+    },
+    {
+     "key": "ID01-B-017",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで電車を待っているよ。とびらが開いたら、乗る前にだれを通すのがよい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "後ろで待つ人",
+       "is_correct": false
+      },
+      {
+       "label": "ホームを歩く人",
+       "is_correct": false
+      },
+      {
+       "label": "あとから来た人",
+       "is_correct": false
+      },
+      {
+       "label": "電車からおりる人",
+       "is_correct": true
+      }
+     ],
+     "explanation": "先におりる人を通すと、出入り口が通りやすくなるよ。"
+    },
+    {
+     "key": "ID01-B-018",
+     "type": "multiple_choice",
+     "prompt": "インドネシア語で、ちょうどの時こくには数の前に「ジャム」をつけられるよ。絵のような時計の話なら、何を聞くときに使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "何人か",
+       "is_correct": false
+      },
+      {
+       "label": "何日か",
+       "is_correct": false
+      },
+      {
+       "label": "何本か",
+       "is_correct": false
+      },
+      {
+       "label": "何時か",
+       "is_correct": true
+      }
+     ],
+     "explanation": "会話で時こくをたずねるときに、ジャムを使えるよ。",
+     "image": "/quiz/id/id01-clock.webp"
+    },
+    {
+     "key": "ID01-B-019",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの友だちと食事中に話したくなった。口に食べ物が入っているときは、いつ話す？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "食べ物を口に入れたしゅんかん",
+       "is_correct": false
+      },
+      {
+       "label": "のみこんでから",
+       "is_correct": true
+      },
+      {
+       "label": "口の中を見せながら",
+       "is_correct": false
+      },
+      {
+       "label": "かみながら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "口の中が空になってから話すと、言葉も聞きやすいね。"
+    },
+    {
+     "key": "ID01-B-020",
+     "type": "true_false",
+     "prompt": "友だちを見送るときの「スラマット・ジャラン」は、出かける人に向けて言う。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "出かける人を見送るときに、スラマット・ジャランと声をかけられるよ。"
+    },
+    {
+     "key": "ID01-B-021",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの学校で、先生の前を通るときに「プルミシ」と声をかけた。何をしようとしていた？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "先生のかわりにみんなをよぶ",
+       "is_correct": false
+      },
+      {
+       "label": "先生に気づいてもらって前を通る",
+       "is_correct": true
+      },
+      {
+       "label": "先生とおなじ道をずっと歩く",
+       "is_correct": false
+      },
+      {
+       "label": "先生が通りおわるまで見ている",
+       "is_correct": false
+      }
+     ],
+     "explanation": "人の前を通るとき、ひと声かけてから通る言い方があるよ。"
+    },
+    {
+     "key": "ID01-B-022",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで人と向かい合ってすわる。足のうらはどこに向けるとよい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "向かいのいすの上",
+       "is_correct": false
+      },
+      {
+       "label": "正面の人",
+       "is_correct": false
+      },
+      {
+       "label": "となりの人",
+       "is_correct": false
+      },
+      {
+       "label": "ゆか",
+       "is_correct": true
+      }
+     ],
+     "explanation": "足のうらを人に向けず、ゆかに向けておくとよいよ。"
+    },
+    {
+     "key": "ID01-B-023",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの友だちを家にさそうよ。相手が行けるか考えやすいように、どんなこともつたえる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "家のゆかの色",
+       "is_correct": false
+      },
+      {
+       "label": "使っているえんぴつ",
+       "is_correct": false
+      },
+      {
+       "label": "来てほしい日",
+       "is_correct": true
+      },
+      {
+       "label": "くつの大きさ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "家にさそうときは、いつ来てほしいかもつたえると分かりやすいよ。"
+    },
+    {
+     "key": "ID01-B-024",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの知り合いの家で、ノックしても何回かへんじがない。どうしよう？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "日にちや時間をかえて来る",
+       "is_correct": true
+      },
+      {
+       "label": "とびらを自分で開けて入る",
+       "is_correct": false
+      },
+      {
+       "label": "家の中をまどから見て回る",
+       "is_correct": false
+      },
+      {
+       "label": "まどから中に入る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "へんじがなければ、中に入らず、またべつのときにうかがおう。"
+    },
+    {
+     "key": "ID01-B-025",
+     "type": "multiple_choice",
+     "prompt": "「スラマット・パギ」と声をかけられた。インドネシア語で、同じあいさつを返すなら？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スラマット・ティドゥル",
+       "is_correct": false
+      },
+      {
+       "label": "スラマット・ジャラン",
+       "is_correct": false
+      },
+      {
+       "label": "スラマット・ダタン",
+       "is_correct": false
+      },
+      {
+       "label": "スラマット・パギ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "朝のあいさつは、相手と同じスラマット・パギでも返せるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 22,
+   "theme_key": "geography",
+   "theme_name": "インドネシアの基本情報",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID02-B-001",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの地図を、大きなパズルにするよ。国の土地はどんなふうに広がっている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おもにたいりくの土地がつづく",
+       "is_correct": false
+      },
+      {
+       "label": "島が一つもなく海から遠い",
+       "is_correct": false
+      },
+      {
+       "label": "一つの大きな島にまとまる",
+       "is_correct": false
+      },
+      {
+       "label": "海の中に島がたくさんある",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大きな島も小さな島も、海の中に広がっている国だよ。"
+    },
+    {
+     "key": "ID02-B-002",
+     "type": "multiple_choice",
+     "prompt": "地図でインドネシアの南に目をうつすよ。海をこえたところにある大きな国は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フィリピン",
+       "is_correct": false
+      },
+      {
+       "label": "シンガポール",
+       "is_correct": false
+      },
+      {
+       "label": "オーストラリア",
+       "is_correct": true
+      },
+      {
+       "label": "マレーシア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オーストラリアは、インドネシアから海をはさんで南にあるよ。"
+    },
+    {
+     "key": "ID02-B-003",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの国のはたを、赤と白の二つの色で作るよ。どんなならべ方？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "上が白、下が赤",
+       "is_correct": false
+      },
+      {
+       "label": "上が赤、下が白",
+       "is_correct": true
+      },
+      {
+       "label": "左が白、右が赤",
+       "is_correct": false
+      },
+      {
+       "label": "左が赤、右が白",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアの国のはたは、上半分が赤で、下半分が白だよ。"
+    },
+    {
+     "key": "ID02-B-004",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの店で、ねだんのすう字にそえるお金の名前をさがそう。何が合う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ルピア",
+       "is_correct": true
+      },
+      {
+       "label": "バーツ",
+       "is_correct": false
+      },
+      {
+       "label": "リンギット",
+       "is_correct": false
+      },
+      {
+       "label": "ペソ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアのお金はルピアだよ。国によってお金の名前がちがうね。"
+    },
+    {
+     "key": "ID02-B-005",
+     "type": "multiple_choice",
+     "prompt": "国の首都をしょうかいするカードをならべるよ。日本は東京。2026年現在、インドネシアはどの町？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スラバヤ",
+       "is_correct": false
+      },
+      {
+       "label": "バンドン",
+       "is_correct": false
+      },
+      {
+       "label": "ジャカルタ",
+       "is_correct": true
+      },
+      {
+       "label": "デンパサール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "東京と同じように、国の首都として書くのはジャカルタだよ。"
+    },
+    {
+     "key": "ID02-B-006",
+     "type": "multiple_choice",
+     "prompt": "インドネシアを表す国のしるし、ガルーダ。どんな生き物ににたすがたかな？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "大きな角のシカ",
+       "is_correct": false
+      },
+      {
+       "label": "長いはなのゾウ",
+       "is_correct": false
+      },
+      {
+       "label": "大きな口のワニ",
+       "is_correct": false
+      },
+      {
+       "label": "つばさのある鳥",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ガルーダは、つばさを広げた鳥のすがたをした国のしるしだよ。"
+    },
+    {
+     "key": "ID02-B-007",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのいくつかの島から、子どもたちが集まったよ。みんなに話すとき、国のきょう通語として使うのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ベトナム語",
+       "is_correct": false
+      },
+      {
+       "label": "日本語",
+       "is_correct": false
+      },
+      {
+       "label": "タイ語",
+       "is_correct": false
+      },
+      {
+       "label": "インドネシア語",
+       "is_correct": true
+      }
+     ],
+     "explanation": "家で話すことばがちがう人どうしも、インドネシア語で話せるよ。"
+    },
+    {
+     "key": "ID02-B-008",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの空港に、国内の時間の区分ごとに時計を一つずつおくよ。いくつになる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "5つ",
+       "is_correct": false
+      },
+      {
+       "label": "4つ",
+       "is_correct": false
+      },
+      {
+       "label": "2つ",
+       "is_correct": false
+      },
+      {
+       "label": "3つ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "インドネシアの時こくは、西部、中央部、東部の三つに分かれるよ。"
+    },
+    {
+     "key": "ID02-B-009",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、スマトラ島からジャワ島へ海をわたるよ。海の上を進む乗り物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "バス",
+       "is_correct": false
+      },
+      {
+       "label": "船",
+       "is_correct": true
+      },
+      {
+       "label": "自転車",
+       "is_correct": false
+      },
+      {
+       "label": "汽車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "島の間に海があるね。船でわたる道があるよ。"
+    },
+    {
+     "key": "ID02-B-010",
+     "type": "multiple_choice",
+     "prompt": "2016年に出たインドネシアのこうかと、2022年のおさつをならべるよ。どの金がくがこうか？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "2,000ルピア",
+       "is_correct": false
+      },
+      {
+       "label": "5,000ルピア",
+       "is_correct": false
+      },
+      {
+       "label": "10,000ルピア",
+       "is_correct": false
+      },
+      {
+       "label": "500ルピア",
+       "is_correct": true
+      }
+     ],
+     "explanation": "2016年に出たこうかに500ルピアがあるよ。"
+    },
+    {
+     "key": "ID02-B-011",
+     "type": "true_false",
+     "prompt": "インドネシアの国の正式な名まえは「インドネシアきょうわ国」だ。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国の名前には「きょうわ国」がつくよ。"
+    },
+    {
+     "key": "ID02-B-012",
+     "type": "multiple_choice",
+     "prompt": "地図でインドネシアの北がわの海をこえると、たくさんの島が集まった国が見える。どの国？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フィリピン",
+       "is_correct": true
+      },
+      {
+       "label": "ニュージーランド",
+       "is_correct": false
+      },
+      {
+       "label": "東ティモール",
+       "is_correct": false
+      },
+      {
+       "label": "スリランカ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フィリピンは、インドネシアから見ると海をこえた北のほうにあるよ。"
+    },
+    {
+     "key": "ID02-B-013",
+     "type": "multiple_choice",
+     "prompt": "いろいろな島でくらす人がいるインドネシア。国の合いことばが表している考えに近いのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ことばを一つにそろえる",
+       "is_correct": false
+      },
+      {
+       "label": "ちがいがあってもまとまる",
+       "is_correct": true
+      },
+      {
+       "label": "同じ島の人だけで集まる",
+       "is_correct": false
+      },
+      {
+       "label": "ちがう人は一人ずつくらす",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ビネカ・トゥンガル・イカ」は、いろいろな人が一つにまとまるという考えだよ。"
+    },
+    {
+     "key": "ID02-B-014",
+     "type": "multiple_choice",
+     "prompt": "2022年に出た10万ルピアのおさつ。全体を見分ける目じるしになる主な色は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "緑",
+       "is_correct": false
+      },
+      {
+       "label": "青",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": true
+      },
+      {
+       "label": "むらさき",
+       "is_correct": false
+      }
+     ],
+     "explanation": "10万ルピアのおさつは赤を多く使ったデザインだよ。"
+    },
+    {
+     "key": "ID02-B-015",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの東部へ電話をかけるよ。日本で朝10時のとき、東部の時計は何時？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "朝10時",
+       "is_correct": true
+      },
+      {
+       "label": "朝8時",
+       "is_correct": false
+      },
+      {
+       "label": "朝11時",
+       "is_correct": false
+      },
+      {
+       "label": "朝9時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアの東部と日本は同じ時こくだよ。"
+    },
+    {
+     "key": "ID02-B-016",
+     "type": "true_false",
+     "prompt": "インドネシアでは、国のきょう通語のほかに、家や地元で使うことばもある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "家や地元で話すことばと、国のきょう通語を使い分ける人もいるよ。"
+    },
+    {
+     "key": "ID02-B-017",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、せいふの仕事をまとめる人は、何とよばれる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "さいばん長",
+       "is_correct": false
+      },
+      {
+       "label": "大とうりょう",
+       "is_correct": true
+      },
+      {
+       "label": "国会のぎ長",
+       "is_correct": false
+      },
+      {
+       "label": "州の知事",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国のせいふの仕事をするのは、大とうりょうの役目だよ。"
+    },
+    {
+     "key": "ID02-B-018",
+     "type": "multiple_choice",
+     "prompt": "赤道は、地球を北と南に分ける線だよ。赤道が通るインドネシアでは、土地がどこに広がっている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ぜんぶ南がわ",
+       "is_correct": false
+      },
+      {
+       "label": "線の上だけ",
+       "is_correct": false
+      },
+      {
+       "label": "ぜんぶ北がわ",
+       "is_correct": false
+      },
+      {
+       "label": "北と南の両がわ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "インドネシアには、赤道より北の土地も、南の土地もあるよ。"
+    },
+    {
+     "key": "ID02-B-019",
+     "type": "multiple_choice",
+     "prompt": "お店で「2,000ルピア」のねだん表を作る。ルピアを表す記号はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "Rp",
+       "is_correct": true
+      },
+      {
+       "label": "¥",
+       "is_correct": false
+      },
+      {
+       "label": "$",
+       "is_correct": false
+      },
+      {
+       "label": "€",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ルピアを二つの文字で表すときは「Rp」と書くよ。"
+    },
+    {
+     "key": "ID02-B-020",
+     "type": "multiple_choice",
+     "prompt": "バリ島のホテルで、そこの時間に時計を合わせる。どの時こくを使う？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "インドネシアの東部",
+       "is_correct": false
+      },
+      {
+       "label": "インドネシアの西部",
+       "is_correct": false
+      },
+      {
+       "label": "日本の時間",
+       "is_correct": false
+      },
+      {
+       "label": "インドネシアの中央部",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バリ島は、インドネシアの中央部の時こくを使うよ。"
+    },
+    {
+     "key": "ID02-B-021",
+     "type": "true_false",
+     "prompt": "インドネシアのジャワ島とバリ島は、海をはさんでいるから、たがいにべつの国に入っている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海で分かれていても、二つともインドネシアの島だよ。"
+    },
+    {
+     "key": "ID02-B-022",
+     "type": "multiple_choice",
+     "prompt": "2020年の人口のとう計で、インドネシアにくらす人は、どのくらいだった？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "およそ2700万人",
+       "is_correct": false
+      },
+      {
+       "label": "およそ27万人",
+       "is_correct": false
+      },
+      {
+       "label": "およそ2おく7000万人",
+       "is_correct": true
+      },
+      {
+       "label": "およそ270万人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "2020年の調べでは、インドネシアには2おく人より多い人がくらしていたよ。"
+    },
+    {
+     "key": "ID02-B-023",
+     "type": "multiple_choice",
+     "prompt": "2000ルピアのおさつと同じ金がくを、1000ルピアこうかだけでそろえる。何まい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1まい",
+       "is_correct": false
+      },
+      {
+       "label": "3まい",
+       "is_correct": false
+      },
+      {
+       "label": "2まい",
+       "is_correct": true
+      },
+      {
+       "label": "4まい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1000ルピアのこうかが2つなら、2000ルピアになるね。"
+    },
+    {
+     "key": "ID02-B-024",
+     "type": "multiple_choice",
+     "prompt": "インドネシアには、パンチャシラという国のもとになる考え方がある。その中の原そくはいくつ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "5つ",
+       "is_correct": true
+      },
+      {
+       "label": "4つ",
+       "is_correct": false
+      },
+      {
+       "label": "7つ",
+       "is_correct": false
+      },
+      {
+       "label": "6つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パンチャシラは、五つの原そくからなる、国のもとになる考え方だよ。"
+    },
+    {
+     "key": "ID02-B-025",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの旅行で、朝8時の西部の町から、同じ国の中央部の町へ電話をした。同じとき、中央部は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "朝7時",
+       "is_correct": false
+      },
+      {
+       "label": "朝9時",
+       "is_correct": true
+      },
+      {
+       "label": "朝8時",
+       "is_correct": false
+      },
+      {
+       "label": "朝10時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "中央部の時計は、西部より1時間進んでいるよ。"
+    },
+    {
+     "key": "ID02-B-026",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、国の一番もとになるきまりを読むよ。国がどう仕事をするかも書いてある文書は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "国のお金のしゅるいの表",
+       "is_correct": false
+      },
+      {
+       "label": "国会の日にちの表",
+       "is_correct": false
+      },
+      {
+       "label": "国のけんぽう",
+       "is_correct": true
+      },
+      {
+       "label": "国のよさん表",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアのけんぽうには、国のしくみのもとが書いてあるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 23,
+   "theme_key": "geography",
+   "theme_name": "島・州・州都",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID03-B-001",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島を、横に長い紙にかくよ。島が長くのびているのは、どちらの向き？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北西から南東",
+       "is_correct": false
+      },
+      {
+       "label": "北から南",
+       "is_correct": false
+      },
+      {
+       "label": "東から西",
+       "is_correct": true
+      },
+      {
+       "label": "北東から南西",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワ島は東と西に長くのびる島だよ。"
+    },
+    {
+     "key": "ID03-B-002",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島の東のはしから、すぐとなりの小さな島へ船でわたるよ。どの島に着く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ニューギニア島",
+       "is_correct": false
+      },
+      {
+       "label": "スラウェシ島",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": false
+      },
+      {
+       "label": "バリ島",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ジャワ島のすぐ東にバリ島があり、海をはさんで向かい合うよ。"
+    },
+    {
+     "key": "ID03-B-003",
+     "type": "multiple_choice",
+     "prompt": "メダンとパレンバンの町へ行くよ。二つの町は、同じ大きな島にある。その島は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ボルネオ島（カリマンタン島）",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": true
+      },
+      {
+       "label": "スラウェシ島",
+       "is_correct": false
+      },
+      {
+       "label": "ジャワ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "メダンは島の北の方、パレンバンは南の方にあるよ。"
+    },
+    {
+     "key": "ID03-B-004",
+     "type": "multiple_choice",
+     "prompt": "スラウェシ島の海べの形を紙にうつすよ。どんな形に見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "手足のように何本ものびている",
+       "is_correct": true
+      },
+      {
+       "label": "一本のまっすぐなぼうになっている",
+       "is_correct": false
+      },
+      {
+       "label": "ほぼ四角い箱のようになっている",
+       "is_correct": false
+      },
+      {
+       "label": "一つのまるいわのようになっている",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スラウェシ島には、細長く海へ出た土地がいくつもあるよ。"
+    },
+    {
+     "key": "ID03-B-005",
+     "type": "multiple_choice",
+     "prompt": "ニューギニア島の北がわの海へ出るよ。北に広がる大きな海はどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "大西洋",
+       "is_correct": false
+      },
+      {
+       "label": "太平洋",
+       "is_correct": true
+      },
+      {
+       "label": "南きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "インド洋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ニューギニア島の北には太平洋が広がるよ。"
+    },
+    {
+     "key": "ID03-B-006",
+     "type": "multiple_choice",
+     "prompt": "バリ州の役所がある町をしょうかいするよ。バリ州の州都はどの町？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クタ",
+       "is_correct": false
+      },
+      {
+       "label": "デンパサール",
+       "is_correct": true
+      },
+      {
+       "label": "シンガラジャ",
+       "is_correct": false
+      },
+      {
+       "label": "ウブド",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バリ州の州都はデンパサールだよ。"
+    },
+    {
+     "key": "ID03-B-007",
+     "type": "multiple_choice",
+     "prompt": "ジャカルタからスラバヤへ向かうよ。同じジャワ島の中を、おもにどちらへ進む？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北",
+       "is_correct": false
+      },
+      {
+       "label": "南",
+       "is_correct": false
+      },
+      {
+       "label": "東",
+       "is_correct": true
+      },
+      {
+       "label": "西",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スラバヤはジャカルタよりずっと東にあるよ。"
+    },
+    {
+     "key": "ID03-B-008",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島のスラバヤから、海にかかるスラマドゥ橋を車でわたるよ。どんな場所に着く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "海にうかぶ船の上",
+       "is_correct": false
+      },
+      {
+       "label": "同じ島の山の中",
+       "is_correct": false
+      },
+      {
+       "label": "すぐとなりの島",
+       "is_correct": true
+      },
+      {
+       "label": "同じ島の川のそば",
+       "is_correct": false
+      }
+     ],
+     "explanation": "橋をわたると、ジャワ島のすぐとなりのマドゥラ島に着くよ。"
+    },
+    {
+     "key": "ID03-B-009",
+     "type": "multiple_choice",
+     "prompt": "ボルネオ島（カリマンタン島）とニューギニア島の間を、西から東へ旅する。間にある大きな島はどれ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スラウェシ島",
+       "is_correct": true
+      },
+      {
+       "label": "バリ島",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": false
+      },
+      {
+       "label": "ジャワ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボルネオ島（カリマンタン島）の東にスラウェシ島があるよ。"
+    },
+    {
+     "key": "ID03-B-010",
+     "type": "multiple_choice",
+     "prompt": "クタの海べとデンパサールの町へ行くよ。二つともあるのは、どの島？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ジャワ島",
+       "is_correct": false
+      },
+      {
+       "label": "スラウェシ島",
+       "is_correct": false
+      },
+      {
+       "label": "バリ島",
+       "is_correct": true
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "クタの海べもデンパサールの町も、バリ島の南の方にあるよ。"
+    },
+    {
+     "key": "ID03-B-011",
+     "type": "multiple_choice",
+     "prompt": "ニューギニア島で、海がんから島のまん中へ進む。まん中を長くつらなっているものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "海にうかぶ島の集まり",
+       "is_correct": false
+      },
+      {
+       "label": "深く入りこんだ海",
+       "is_correct": false
+      },
+      {
+       "label": "高い山のならび",
+       "is_correct": true
+      },
+      {
+       "label": "長くつづくすなはま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ニューギニア島の内がわには、山が長くつづいているよ。"
+    },
+    {
+     "key": "ID03-B-012",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島の南の海べから、海を遠くまで見わたす。南に広がる大きな海は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "大西洋",
+       "is_correct": false
+      },
+      {
+       "label": "インド洋",
+       "is_correct": true
+      },
+      {
+       "label": "太平洋",
+       "is_correct": false
+      },
+      {
+       "label": "北きょく海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワ島の南にはインド洋が広がっているよ。"
+    },
+    {
+     "key": "ID03-B-013",
+     "type": "true_false",
+     "prompt": "ジャカルタの州には、大きな町のほかに、海にうかぶ小さな島の集まりもふくまれる。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海にあるスリブしょ島も、ジャカルタの州の一部だよ。"
+    },
+    {
+     "key": "ID03-B-014",
+     "type": "multiple_choice",
+     "prompt": "ボルネオ島（カリマンタン島）の北の方には、マレーシアの土地がある。インドネシアの土地が広がるのは、島のおもにどちらの方？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北のはしだけ",
+       "is_correct": false
+      },
+      {
+       "label": "南の方",
+       "is_correct": true
+      },
+      {
+       "label": "北の方",
+       "is_correct": false
+      },
+      {
+       "label": "中央だけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "島の南の方に、インドネシアの土地が大きく広がるよ。"
+    },
+    {
+     "key": "ID03-B-015",
+     "type": "multiple_choice",
+     "prompt": "バリ島の北がわの港から船を出すよ。すぐ北の海には、島と同じ名前がついている。この海は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "バンダ海",
+       "is_correct": false
+      },
+      {
+       "label": "フローレス海",
+       "is_correct": false
+      },
+      {
+       "label": "バリ海",
+       "is_correct": true
+      },
+      {
+       "label": "ジャワ海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バリ島のすぐ北では、島と同じ名前のバリ海に出るよ。"
+    },
+    {
+     "key": "ID03-B-016",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島を長い向きに進もう。島はどの向きに長くのびている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "北から真南",
+       "is_correct": false
+      },
+      {
+       "label": "北西から南東",
+       "is_correct": true
+      },
+      {
+       "label": "東から真西",
+       "is_correct": false
+      },
+      {
+       "label": "北東から南西",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スマトラ島は、北西から南東へななめに長い島だよ。"
+    },
+    {
+     "key": "ID03-B-017",
+     "type": "multiple_choice",
+     "prompt": "ロンボク島の西がわの港から出発して、海をわたる。すぐ西にある島は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スンバワ島",
+       "is_correct": false
+      },
+      {
+       "label": "ティモール島",
+       "is_correct": false
+      },
+      {
+       "label": "バリ島",
+       "is_correct": true
+      },
+      {
+       "label": "フローレス島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "西のバリ島と東のロンボク島の間には、細長い海があるよ。"
+    },
+    {
+     "key": "ID03-B-018",
+     "type": "multiple_choice",
+     "prompt": "ニューギニア島の西のはし近くに、細い土地でつながる出っぱりがある。何の頭ににているとよばれる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "鳥の頭",
+       "is_correct": true
+      },
+      {
+       "label": "ウマの頭",
+       "is_correct": false
+      },
+      {
+       "label": "魚の頭",
+       "is_correct": false
+      },
+      {
+       "label": "カメの頭",
+       "is_correct": false
+      }
+     ],
+     "explanation": "島の西の方の出っぱりは、鳥の頭の形にたとえられるよ。"
+    },
+    {
+     "key": "ID03-B-019",
+     "type": "multiple_choice",
+     "prompt": "バンドンとスラバヤの二つの町は、海をわたらなくても行き来できる。同じどの島にある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ジャワ島",
+       "is_correct": true
+      },
+      {
+       "label": "スラウェシ島",
+       "is_correct": false
+      },
+      {
+       "label": "バリ島",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "二つの町はどちらもジャワ島の中にあるよ。"
+    },
+    {
+     "key": "ID03-B-020",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島と、北にあるボルネオ島（カリマンタン島）の間に広がる海には、南がわの島の名前がついている。どの海？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スラウェシ海",
+       "is_correct": false
+      },
+      {
+       "label": "ジャワ海",
+       "is_correct": true
+      },
+      {
+       "label": "バリ海",
+       "is_correct": false
+      },
+      {
+       "label": "バンダ海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワ海は、北の広い島と南のジャワ島の間にあるよ。"
+    },
+    {
+     "key": "ID03-B-021",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの北西のはしにあるアチェをたずねるよ。アチェの大きな土地が広がっている島は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ニューギニア島",
+       "is_correct": false
+      },
+      {
+       "label": "ボルネオ島（カリマンタン島）",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": true
+      },
+      {
+       "label": "ジャワ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アチェはスマトラ島の北のはしの方にあるよ。"
+    },
+    {
+     "key": "ID03-B-022",
+     "type": "true_false",
+     "prompt": "バリ州の島は、バリ島一つだけだ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バリ州には、近くのヌサ・プニダ島なども入っているよ。"
+    },
+    {
+     "key": "ID03-B-023",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島とスマトラ島のはしが向かい合う場所には、細長い海がある。この海の名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スンダ海きょう",
+       "is_correct": true
+      },
+      {
+       "label": "マカッサル海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "ロンボク海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "カリマタ海きょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワ島とスマトラ島の間をスンダ海きょうというよ。"
+    },
+    {
+     "key": "ID03-B-024",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島の中に、大きなトバ湖があるよ。湖のまん中あたりから、大きく水の上に出ている土地は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海",
+       "is_correct": false
+      },
+      {
+       "label": "港",
+       "is_correct": false
+      },
+      {
+       "label": "橋",
+       "is_correct": false
+      },
+      {
+       "label": "島",
+       "is_correct": true
+      }
+     ],
+     "explanation": "トバ湖の中には、サモシール島という大きな島があるよ。"
+    },
+    {
+     "key": "ID03-B-025",
+     "type": "multiple_choice",
+     "prompt": "ニューギニア島の南西がわとオーストラリアの北がわの間に広がる海は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ジャワ海",
+       "is_correct": false
+      },
+      {
+       "label": "バンダ海",
+       "is_correct": false
+      },
+      {
+       "label": "アラフラ海",
+       "is_correct": true
+      },
+      {
+       "label": "バリ海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ニューギニア島の南の方には、アラフラ海が広がっているよ。"
+    },
+    {
+     "key": "ID03-B-026",
+     "type": "multiple_choice",
+     "prompt": "マナドとマカッサルを、同じ島の旅のカードに書いたよ。島の名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スラウェシ島",
+       "is_correct": true
+      },
+      {
+       "label": "ニューギニア島",
+       "is_correct": false
+      },
+      {
+       "label": "ティモール島",
+       "is_correct": false
+      },
+      {
+       "label": "スマトラ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マナドは島の北の方、マカッサルは南の方にあるよ。"
+    },
+    {
+     "key": "ID03-B-027",
+     "type": "true_false",
+     "prompt": "スラウェシ島の北にある海の名前には、島と同じ「スラウェシ」が入っている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "島の北にある海はスラウェシ海。セレベス海ともよばれるよ。"
+    },
+    {
+     "key": "ID03-B-028",
+     "type": "multiple_choice",
+     "prompt": "ボルネオ島（カリマンタン島）の西がわから海へ出る。西の海のブリトゥン島との間にある細長い海は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カリマタ海きょう",
+       "is_correct": true
+      },
+      {
+       "label": "バリ海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "ロンボク海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "マカッサル海きょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボルネオ島（カリマンタン島）の西にカリマタ海きょうがあるよ。"
+    },
+    {
+     "key": "ID03-B-029",
+     "type": "multiple_choice",
+     "prompt": "ボルネオ島（カリマンタン島）の西の方のポンティアナック。町の近くを流れるカプアス川は、おもにどちらへ海に出る？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "南",
+       "is_correct": false
+      },
+      {
+       "label": "東",
+       "is_correct": false
+      },
+      {
+       "label": "西",
+       "is_correct": true
+      },
+      {
+       "label": "北",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カプアス川は島の西がわの海へ流れ出るよ。"
+    },
+    {
+     "key": "ID03-B-030",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島の西の海べに近いところを、島の長い向きにそって旅する。長くつづく地形はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "山がならぶ地形",
+       "is_correct": true
+      },
+      {
+       "label": "すなだけの土地",
+       "is_correct": false
+      },
+      {
+       "label": "大きな池が一つ",
+       "is_correct": false
+      },
+      {
+       "label": "海にうく小さな島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "島の西がわには、バリサン山みゃくという山のならびがつづくよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 24,
+   "theme_key": "heritage",
+   "theme_name": "祝日・行事・くらし・スポーツ",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID04-B-001",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのどくりつきねん日に、町のおまつりへ行くよ。おまつりの日はいつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "7月23日",
+       "is_correct": false
+      },
+      {
+       "label": "5月2日",
+       "is_correct": false
+      },
+      {
+       "label": "10月2日",
+       "is_correct": false
+      },
+      {
+       "label": "8月17日",
+       "is_correct": true
+      }
+     ],
+     "explanation": "毎年8月17日がインドネシアのどくりつきねん日だよ。"
+    },
+    {
+     "key": "ID04-B-002",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの子どもが、絵のようなチョンクラックの板を持ってきたよ。いっしょに用意するものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小さな貝がら",
+       "is_correct": true
+      },
+      {
+       "label": "短い木のぼう",
+       "is_correct": false
+      },
+      {
+       "label": "短いゴムのひも",
+       "is_correct": false
+      },
+      {
+       "label": "小さな紙切れ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "チョンクラックでは、貝がらや木のたねを小さなこまにするよ。",
+     "image": "/quiz/id/id04-congklak.webp"
+    },
+    {
+     "key": "ID04-B-003",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで人気のバドミントンを見に行くよ。ラケットで打つ、羽がついたものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "テニスボール",
+       "is_correct": false
+      },
+      {
+       "label": "ピンポン玉",
+       "is_correct": false
+      },
+      {
+       "label": "シャトル",
+       "is_correct": true
+      },
+      {
+       "label": "ゴルフボール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バドミントンでは、シャトルを打ち合うよ。羽のついたものがあるよ。"
+    },
+    {
+     "key": "ID04-B-004",
+     "type": "multiple_choice",
+     "prompt": "バリ島では、ニュピの日をどんなふうにすごす？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "広場でがっきをならす",
+       "is_correct": false
+      },
+      {
+       "label": "海べで花火を楽しむ",
+       "is_correct": false
+      },
+      {
+       "label": "家などでしずかにすごす",
+       "is_correct": true
+      },
+      {
+       "label": "道でにぎやかにおどる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ニュピはバリ島がしずかになる日。家などの中でしずかにすごすよ。"
+    },
+    {
+     "key": "ID04-B-005",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの町で、ベチャという車に乗るよ。ふつうの人力のベチャは、どうやって進む？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "車のエンジンで走る",
+       "is_correct": false
+      },
+      {
+       "label": "人がペダルをこぐ",
+       "is_correct": true
+      },
+      {
+       "label": "後ろから風を受ける",
+       "is_correct": false
+      },
+      {
+       "label": "馬が車を引く",
+       "is_correct": false
+      }
+     ],
+     "explanation": "人力のベチャは、運転する人がペダルをこいで進むよ。"
+    },
+    {
+     "key": "ID04-B-006",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの小学校に入った子が、学校をそつ業するまで進むよ。小学校はふつう何年ある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "6年",
+       "is_correct": true
+      },
+      {
+       "label": "4年",
+       "is_correct": false
+      },
+      {
+       "label": "3年",
+       "is_correct": false
+      },
+      {
+       "label": "5年",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアの小学校は、1年生から6年生までだよ。"
+    },
+    {
+     "key": "ID04-B-007",
+     "type": "multiple_choice",
+     "prompt": "レバランの休みに、大きな町からふるさとへ帰る人たちがいる。ふるさとでは、だれと会うことが多い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クラスの先生たち",
+       "is_correct": false
+      },
+      {
+       "label": "乗り物の運転手",
+       "is_correct": false
+      },
+      {
+       "label": "旅先のガイド",
+       "is_correct": false
+      },
+      {
+       "label": "家族やしんせき",
+       "is_correct": true
+      }
+     ],
+     "explanation": "レバランには、ふるさとで家族やしんせきと会う人が多いよ。"
+    },
+    {
+     "key": "ID04-B-008",
+     "type": "multiple_choice",
+     "prompt": "南カリマンタンの川にある水上の市場で、買い物を見てみよう。売る人は、お店のかわりに何に乗っている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "自転車",
+       "is_correct": false
+      },
+      {
+       "label": "小さな船",
+       "is_correct": true
+      },
+      {
+       "label": "小さなトラック",
+       "is_correct": false
+      },
+      {
+       "label": "三りん車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川の水上の市場では、売る人が船に品物をのせて売るよ。"
+    },
+    {
+     "key": "ID04-B-009",
+     "type": "multiple_choice",
+     "prompt": "どくりつきねん日の「ふくろとび」の絵を見よう。ふくろに入れるのは体のどこ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うで",
+       "is_correct": false
+      },
+      {
+       "label": "両手",
+       "is_correct": false
+      },
+      {
+       "label": "頭",
+       "is_correct": false
+      },
+      {
+       "label": "両足",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ふくろに両足を入れ、ふくろを持ってぴょんぴょん進むよ。",
+     "image": "/quiz/id/id04-sack-race.webp"
+    },
+    {
+     "key": "ID04-B-010",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでも、クリスマスは国の休みの日だよ。何月何日？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "12月25日",
+       "is_correct": true
+      },
+      {
+       "label": "1月1日",
+       "is_correct": false
+      },
+      {
+       "label": "1月7日",
+       "is_correct": false
+      },
+      {
+       "label": "12月31日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアでも、12月25日がクリスマスだよ。"
+    },
+    {
+     "key": "ID04-B-011",
+     "type": "multiple_choice",
+     "prompt": "地面に四角いマスをかいて、かた足でとぶインドネシアの遊びがある。日本の遊びで動きが近いのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "けんけんぱ",
+       "is_correct": true
+      },
+      {
+       "label": "かくれんぼ",
+       "is_correct": false
+      },
+      {
+       "label": "なわとび",
+       "is_correct": false
+      },
+      {
+       "label": "おにごっこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エンクレックでは、けんけんぱのようにマスをとんで進むよ。"
+    },
+    {
+     "key": "ID04-B-012",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの学校で、週のはじめに国のはたをあげる式をする。ふつう何曜日の朝？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "火曜日",
+       "is_correct": false
+      },
+      {
+       "label": "水曜日",
+       "is_correct": false
+      },
+      {
+       "label": "月曜日",
+       "is_correct": true
+      },
+      {
+       "label": "金曜日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "学校では、月曜日の朝に国のはたをあげる式をするよ。"
+    },
+    {
+     "key": "ID04-B-013",
+     "type": "multiple_choice",
+     "prompt": "ジョグジャカルタの町には、アンドンという乗り物があるよ。アンドンの車を引く動物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ロバ",
+       "is_correct": false
+      },
+      {
+       "label": "牛",
+       "is_correct": false
+      },
+      {
+       "label": "ゾウ",
+       "is_correct": false
+      },
+      {
+       "label": "馬",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アンドンは、馬が引く車に人が乗る乗り物だよ。"
+    },
+    {
+     "key": "ID04-B-014",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでもよく遊ぶサッカー。ボールを足でけって、点を入れるためにねらうのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "コートの外",
+       "is_correct": false
+      },
+      {
+       "label": "コーナーのはた",
+       "is_correct": false
+      },
+      {
+       "label": "ゴールの中",
+       "is_correct": true
+      },
+      {
+       "label": "コートの中心",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボールが相手のゴールに入ると、点になるよ。"
+    },
+    {
+     "key": "ID04-B-015",
+     "type": "multiple_choice",
+     "prompt": "どくりつきねん日に、インドネシアのせんべい「クルプック」をひもにつるしたよ。きょうそうでは、手のかわりに何を使って取る？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひじ",
+       "is_correct": false
+      },
+      {
+       "label": "口",
+       "is_correct": true
+      },
+      {
+       "label": "足のうら",
+       "is_correct": false
+      },
+      {
+       "label": "ひざ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ひもにつるしたクルプックを、手を使わずに口で食べるよ。"
+    },
+    {
+     "key": "ID04-B-016",
+     "type": "multiple_choice",
+     "prompt": "近所の人が集まり、家の前の道をいっしょにそうじする。どんな作業？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "家で一人でする作業",
+       "is_correct": false
+      },
+      {
+       "label": "みんなで分け合う作業",
+       "is_correct": true
+      },
+      {
+       "label": "子どもだけの宿題",
+       "is_correct": false
+      },
+      {
+       "label": "役所だけで行う作業",
+       "is_correct": false
+      }
+     ],
+     "explanation": "近所の人が力を合わせてそうじする取り組みがあるよ。"
+    },
+    {
+     "key": "ID04-B-017",
+     "type": "multiple_choice",
+     "prompt": "車に乗って、ジャワ島からスマトラ島へ海をわたるよ。車ごと乗れる船はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヨット",
+       "is_correct": false
+      },
+      {
+       "label": "小さなつり船",
+       "is_correct": false
+      },
+      {
+       "label": "カーフェリー",
+       "is_correct": true
+      },
+      {
+       "label": "手こぎボート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カーフェリーなら、人だけでなく車もいっしょに海をわたれるよ。"
+    },
+    {
+     "key": "ID04-B-018",
+     "type": "true_false",
+     "prompt": "セパタクローはネットをはさんでボールを返すきょうぎだよ。ボールをけって返していい。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "セパタクローでは、足でボールをけって相手がわへ返すよ。"
+    },
+    {
+     "key": "ID04-B-019",
+     "type": "multiple_choice",
+     "prompt": "レバランの少し前。ラマダン中の日に、昼に食べるのをひかえていた人が食事を始めるのは、どんなとき？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "朝の市が開いたとき",
+       "is_correct": false
+      },
+      {
+       "label": "お昼の合図がしたとき",
+       "is_correct": false
+      },
+      {
+       "label": "日がのぼったとき",
+       "is_correct": false
+      },
+      {
+       "label": "日がしずんだとき",
+       "is_correct": true
+      }
+     ],
+     "explanation": "日がしずむと、その日の食事をひかえていた時間が終わるよ。"
+    },
+    {
+     "key": "ID04-B-020",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの小学校の全国きょう通のせい服では、上は白だよ。下のスカートやズボンは何色？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "緑",
+       "is_correct": false
+      },
+      {
+       "label": "こん色",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": true
+      },
+      {
+       "label": "はい色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "全国きょう通の小学校のせい服は、上が白で下が赤だよ。"
+    },
+    {
+     "key": "ID04-B-021",
+     "type": "multiple_choice",
+     "prompt": "中部ジャワのワイサックの夜の行事で、火の明かりを入れた物が空にのぼっていくよ。何を使っている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "風船",
+       "is_correct": false
+      },
+      {
+       "label": "かざ車",
+       "is_correct": false
+      },
+      {
+       "label": "ランタン",
+       "is_correct": true
+      },
+      {
+       "label": "たこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボロブドゥールでのワイサックには、火を入れたランタンを空に上げる行事もあるよ。"
+    },
+    {
+     "key": "ID04-B-022",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、ひもを引くと地面の上でくるくる回る、ガシンで遊ぶよ。日本のおもちゃで近いものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "たこ",
+       "is_correct": false
+      },
+      {
+       "label": "けん玉",
+       "is_correct": false
+      },
+      {
+       "label": "こま",
+       "is_correct": true
+      },
+      {
+       "label": "お手玉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガシンは、ひもを使って回すこまのなかまだよ。"
+    },
+    {
+     "key": "ID04-B-023",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの町で、運転手の後ろに人を乗せて走るバイクがある。乗る人の頭を守るために使う物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "雨がっぱ",
+       "is_correct": false
+      },
+      {
+       "label": "ひざあて",
+       "is_correct": false
+      },
+      {
+       "label": "手ぶくろ",
+       "is_correct": false
+      },
+      {
+       "label": "ヘルメット",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バイクでは、後ろに乗る人も頭を守るヘルメットをかぶるよ。"
+    },
+    {
+     "key": "ID04-B-024",
+     "type": "true_false",
+     "prompt": "インドネシアのカレンダーでは、1月1日は西れきの新しい年をむかえる日で、国の休みの日だ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1月1日は、西れきの新しい年のはじまりで、国の休みの日だよ。"
+    },
+    {
+     "key": "ID04-B-025",
+     "type": "multiple_choice",
+     "prompt": "町のバンク・サンパという場所へ持っていくごみを分けるよ。リサイクルに回せるものはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "食べのこしのスープ",
+       "is_correct": false
+      },
+      {
+       "label": "使い終えたティッシュ",
+       "is_correct": false
+      },
+      {
+       "label": "空のペットボトル",
+       "is_correct": true
+      },
+      {
+       "label": "ぬれた生ごみ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ごみを分ける場所で、ペットボトルなどをリサイクルに回せるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 25,
+   "theme_key": "heritage",
+   "theme_name": "食べ物・名物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID05-B-001",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでナシゴレンを作るよ。何をたまごなどといためる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "しょくパン",
+       "is_correct": false
+      },
+      {
+       "label": "ごはん",
+       "is_correct": true
+      },
+      {
+       "label": "そうめん",
+       "is_correct": false
+      },
+      {
+       "label": "うどん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ごはんを、たまごややさいなどといためたものがナシゴレンだよ。",
+     "image": "/quiz/id/id05-nasi-goreng.webp"
+    },
+    {
+     "key": "ID05-B-002",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのサテ。小さく切った肉を一本ずつまとめてやくために使う物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "細長い葉",
+       "is_correct": false
+      },
+      {
+       "label": "竹のくし",
+       "is_correct": true
+      },
+      {
+       "label": "小さなあみ",
+       "is_correct": false
+      },
+      {
+       "label": "細いひも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サテは、肉などをくしにさしてやいた食べ物だよ。",
+     "image": "/quiz/id/id05-sate.webp"
+    },
+    {
+     "key": "ID05-B-003",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのくだもの、ドリアン。手に取る前に、どんな皮か見てみよう。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "かたいとげがある",
+       "is_correct": true
+      },
+      {
+       "label": "小さなくぼみがある",
+       "is_correct": false
+      },
+      {
+       "label": "うすいうろこがある",
+       "is_correct": false
+      },
+      {
+       "label": "やわらかい毛がある",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ドリアンの皮には、かたいとげがたくさんあるよ。"
+    },
+    {
+     "key": "ID05-B-004",
+     "type": "multiple_choice",
+     "prompt": "ゆでたやさいなどを使うガドガド。よく使われるとろりとしたたれは、何をすりつぶして作る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "アーモンド",
+       "is_correct": false
+      },
+      {
+       "label": "くるみ",
+       "is_correct": false
+      },
+      {
+       "label": "ピーナッツ",
+       "is_correct": true
+      },
+      {
+       "label": "ごま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピーナッツで作るたれをやさいなどにかけて食べるよ。",
+     "image": "/quiz/id/id05-gado-gado.webp"
+    },
+    {
+     "key": "ID05-B-005",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで食べるバクソ。スープに入れる肉は、よくどんな形にする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸いだんご",
+       "is_correct": true
+      },
+      {
+       "label": "四角い板",
+       "is_correct": false
+      },
+      {
+       "label": "細いぼう",
+       "is_correct": false
+      },
+      {
+       "label": "うすいひも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "肉で作った、丸いだんごが入ったスープがあるよ。",
+     "image": "/quiz/id/id05-bakso.webp"
+    },
+    {
+     "key": "ID05-B-006",
+     "type": "multiple_choice",
+     "prompt": "みんなでおいわいするよ。トゥンペンでは、ごはんをどんな形にもり上げる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "まん中にあながあるわ",
+       "is_correct": false
+      },
+      {
+       "label": "横に長くのびたぼう",
+       "is_correct": false
+      },
+      {
+       "label": "てっぺんがとがった山",
+       "is_correct": true
+      },
+      {
+       "label": "上が平らな四角い箱",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トゥンペンは、山のようにとがらせたごはんに、おかずをそえるよ。",
+     "image": "/quiz/id/id05-tumpeng.webp"
+    },
+    {
+     "key": "ID05-B-007",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのミーゴレンを作るよ。めんは、どんなふうに仕上げる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おさらに出して水でひやす",
+       "is_correct": false
+      },
+      {
+       "label": "うつわに入れてしるをかける",
+       "is_correct": false
+      },
+      {
+       "label": "こしきに入れてゆげでむす",
+       "is_correct": false
+      },
+      {
+       "label": "フライパンでいためる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ミーゴレンは、めんをやさいなどといためて作るよ。"
+    },
+    {
+     "key": "ID05-B-008",
+     "type": "multiple_choice",
+     "prompt": "サラクというくだものを見つけたよ。茶色い皮は、どんなもように見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "トラのしまのよう",
+       "is_correct": false
+      },
+      {
+       "label": "ヘビのうろこのよう",
+       "is_correct": true
+      },
+      {
+       "label": "ヒョウの点のよう",
+       "is_correct": false
+      },
+      {
+       "label": "カメのこうらのよう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "皮がうろこのように見えるので、ヘビにたとえられるくだものだよ。",
+     "image": "/quiz/id/id05-salak.webp"
+    },
+    {
+     "key": "ID05-B-009",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのおやつ、ピサンゴレン。バナナにころもをつけたあと、どうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "油であげる",
+       "is_correct": true
+      },
+      {
+       "label": "お湯でゆでる",
+       "is_correct": false
+      },
+      {
+       "label": "ゆげでむす",
+       "is_correct": false
+      },
+      {
+       "label": "こおりでひやす",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バナナにころもをつけてあげると、外がサクッとするよ。"
+    },
+    {
+     "key": "ID05-B-010",
+     "type": "multiple_choice",
+     "prompt": "テンペを切ったら、小さな豆のつぶがたくさん見えたよ。よく使う豆は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "いんげん豆",
+       "is_correct": false
+      },
+      {
+       "label": "あずき",
+       "is_correct": false
+      },
+      {
+       "label": "そら豆",
+       "is_correct": false
+      },
+      {
+       "label": "大豆",
+       "is_correct": true
+      }
+     ],
+     "explanation": "テンペは、大豆のつぶがくっついた食べ物だよ。"
+    },
+    {
+     "key": "ID05-B-011",
+     "type": "true_false",
+     "prompt": "インドネシアのエス・チェンドルは、ゆげが出るほどあつくして出す飲み物だ。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "こまかくしたこおりが入る、あまくてつめたい飲み物だよ。"
+    },
+    {
+     "key": "ID05-B-012",
+     "type": "multiple_choice",
+     "prompt": "むらさき色のマンゴスチンをむいたよ。食べられる中の実は、何色？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "白色",
+       "is_correct": true
+      },
+      {
+       "label": "赤色",
+       "is_correct": false
+      },
+      {
+       "label": "黄色",
+       "is_correct": false
+      },
+      {
+       "label": "茶色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "むらさき色の皮の中には、白い実がいくつかのかたまりに分かれているよ。"
+    },
+    {
+     "key": "ID05-B-013",
+     "type": "multiple_choice",
+     "prompt": "ソト・アヤムは、インドネシアで食べられているスープだよ。どの肉でだしを取る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "魚の身",
+       "is_correct": false
+      },
+      {
+       "label": "とり肉",
+       "is_correct": true
+      },
+      {
+       "label": "牛肉",
+       "is_correct": false
+      },
+      {
+       "label": "羊の肉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "とり肉でスープを作り、その肉もさいて入れるよ。"
+    },
+    {
+     "key": "ID05-B-014",
+     "type": "multiple_choice",
+     "prompt": "インドネシアで、おかずにそえるララパン。よく使うきゅうりは、どんなふうに出すことがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "切って生のまま出す",
+       "is_correct": true
+      },
+      {
+       "label": "丸ごとやいて出す",
+       "is_correct": false
+      },
+      {
+       "label": "すりおろして出す",
+       "is_correct": false
+      },
+      {
+       "label": "ゆでてつぶして出す",
+       "is_correct": false
+      }
+     ],
+     "explanation": "きゅうりを生のままそえると、歯ごたえを楽しめるね。"
+    },
+    {
+     "key": "ID05-B-015",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのおやつ、クエ・ラピス。緑や白などの色を何回も重ねると、切った面はどう見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ならんだ丸い点",
+       "is_correct": false
+      },
+      {
+       "label": "一つの大きな星",
+       "is_correct": false
+      },
+      {
+       "label": "何本ものななめ線",
+       "is_correct": false
+      },
+      {
+       "label": "何本ものよこじま",
+       "is_correct": true
+      }
+     ],
+     "explanation": "色を何回も重ねて作るので、切った面にしまが見えるよ。"
+    },
+    {
+     "key": "ID05-B-016",
+     "type": "true_false",
+     "prompt": "インドネシアには、ごはんを手で食べるとき、右手を使うしゅうかんがある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "右手の指でごはんをまとめて口に運ぶ食べ方があるよ。"
+    },
+    {
+     "key": "ID05-B-017",
+     "type": "multiple_choice",
+     "prompt": "ロンボク島で食べられているアヤム・タリワン。どの肉をやくりょうり？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "にわとりの肉",
+       "is_correct": true
+      },
+      {
+       "label": "ひつじの肉",
+       "is_correct": false
+      },
+      {
+       "label": "やぎの肉",
+       "is_correct": false
+      },
+      {
+       "label": "うしの肉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "にわとりの肉にかおりのあるたれをぬってやくよ。"
+    },
+    {
+     "key": "ID05-B-018",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのシナモンをかおりづけに使うよ。くるっと丸まったぼうは、木のどこをかんそうさせたもの？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "みきの皮",
+       "is_correct": true
+      },
+      {
+       "label": "実のたね",
+       "is_correct": false
+      },
+      {
+       "label": "花びら",
+       "is_correct": false
+      },
+      {
+       "label": "木の葉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シナモンは、木の皮をかんそうさせたかおりのあるざいりょうだよ。"
+    },
+    {
+     "key": "ID05-B-019",
+     "type": "multiple_choice",
+     "prompt": "ランブータンの赤い皮には、とげのようなものがたくさんある。どんな手ざわりかな？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "木のえだのようにかたい",
+       "is_correct": false
+      },
+      {
+       "label": "毛のようにやわらかい",
+       "is_correct": true
+      },
+      {
+       "label": "石のようにつるつるしている",
+       "is_correct": false
+      },
+      {
+       "label": "魚のうろこのように平たい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ランブータンの皮には、やわらかい毛のようなものがたくさんあるよ。"
+    },
+    {
+     "key": "ID05-B-020",
+     "type": "multiple_choice",
+     "prompt": "ウラップでは、ゆでたやさいに白い細かなものをまぜるよ。どの実をけずったもの？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "なし",
+       "is_correct": false
+      },
+      {
+       "label": "マンゴスチン",
+       "is_correct": false
+      },
+      {
+       "label": "ココナッツ",
+       "is_correct": true
+      },
+      {
+       "label": "りんご",
+       "is_correct": false
+      }
+     ],
+     "explanation": "白いココナッツの実をけずり、味をつけてやさいとまぜるよ。"
+    },
+    {
+     "key": "ID05-B-021",
+     "type": "multiple_choice",
+     "prompt": "クトゥパッを作るよ。葉をあんだふくろに入れて、ゆでるものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "じゃがいものこな",
+       "is_correct": false
+      },
+      {
+       "label": "小麦",
+       "is_correct": false
+      },
+      {
+       "label": "お米",
+       "is_correct": true
+      },
+      {
+       "label": "大豆のこな",
+       "is_correct": false
+      }
+     ],
+     "explanation": "あんだ葉の中でお米をゆでて、かたまりにした食べ物だよ。"
+    },
+    {
+     "key": "ID05-B-022",
+     "type": "multiple_choice",
+     "prompt": "ジョグジャカルタのグデッグは、まだわかいくだものをにて作る。何のくだもの？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "マンゴー",
+       "is_correct": false
+      },
+      {
+       "label": "ジャックフルーツ",
+       "is_correct": true
+      },
+      {
+       "label": "パイナップル",
+       "is_correct": false
+      },
+      {
+       "label": "ココナッツ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャックフルーツは、わかいうちなら、やわらかくにておかずにできるよ。"
+    },
+    {
+     "key": "ID05-B-023",
+     "type": "multiple_choice",
+     "prompt": "手でごはんを食べる店で、小さなうつわに入った水がそえてあるよ。何に使う？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "おかずを水でうすめる",
+       "is_correct": false
+      },
+      {
+       "label": "ごはんを水でさます",
+       "is_correct": false
+      },
+      {
+       "label": "おさらを先にあらう",
+       "is_correct": false
+      },
+      {
+       "label": "食べる手をすすぐ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "手で食べるとき、食べる手をすすぐために、水を出してくれる店があるよ。"
+    },
+    {
+     "key": "ID05-B-024",
+     "type": "multiple_choice",
+     "prompt": "ナシ・クニンのごはんは、明るい黄色だよ。色をつけるのに使うのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "しょうが",
+       "is_correct": false
+      },
+      {
+       "label": "ウコン",
+       "is_correct": true
+      },
+      {
+       "label": "こしょう",
+       "is_correct": false
+      },
+      {
+       "label": "シナモン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "黄色いウコンを入れて、お米に色とかおりをつけるよ。"
+    },
+    {
+     "key": "ID05-B-025",
+     "type": "multiple_choice",
+     "prompt": "エス・トゥレルは、くだものを入れたインドネシアのつめたいおやつ。具の一つになる、黄みがかった緑のやわらかい実は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "青りんご",
+       "is_correct": false
+      },
+      {
+       "label": "キウイ",
+       "is_correct": false
+      },
+      {
+       "label": "メロン",
+       "is_correct": false
+      },
+      {
+       "label": "アボカド",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アボカドの実やほかのくだものを、こおりなどと合わせるよ。"
+    },
+    {
+     "key": "ID05-B-026",
+     "type": "true_false",
+     "prompt": "アヤム・ゴレンは、味をつけたとり肉を油であげたりょうりだ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアには、味をつけたとり肉を油であげるりょうりがあるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 26,
+   "theme_key": "heritage",
+   "theme_name": "観光地・文化",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID06-B-001",
+     "type": "multiple_choice",
+     "prompt": "ボロブドゥール寺いんを下から見たよ。絵のように上へ行くほど、たて物のはばはどうなる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "せまくなる",
+       "is_correct": true
+      },
+      {
+       "label": "広くなる",
+       "is_correct": false
+      },
+      {
+       "label": "同じまま",
+       "is_correct": false
+      },
+      {
+       "label": "広くなったりせまくなったりする",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボロブドゥール寺いんは、上へ行くほどせまくなる形だよ。",
+     "image": "/quiz/id/id06-borobudur.webp"
+    },
+    {
+     "key": "ID06-B-002",
+     "type": "multiple_choice",
+     "prompt": "バリ島のケチャの絵を見よう。みんなは、どんな形ですわっている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "四角い箱",
+       "is_correct": false
+      },
+      {
+       "label": "丸いわ",
+       "is_correct": true
+      },
+      {
+       "label": "二本の直線",
+       "is_correct": false
+      },
+      {
+       "label": "長い一列",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ケチャでは、丸いわになってすわる人たちが、声を合わせるよ。",
+     "image": "/quiz/id/id06-kecak.webp"
+    },
+    {
+     "key": "ID06-B-003",
+     "type": "multiple_choice",
+     "prompt": "絵は、バティックのもようを手でかいているところ。ぬのに細い線をかく、小さな入れ物がついた道具は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ものさし",
+       "is_correct": false
+      },
+      {
+       "label": "ふで",
+       "is_correct": false
+      },
+      {
+       "label": "はさみ",
+       "is_correct": false
+      },
+      {
+       "label": "チャンティン",
+       "is_correct": true
+      }
+     ],
+     "explanation": "チャンティンは、もようをかくためのろうを少しずつ出す道具だよ。",
+     "image": "/quiz/id/id06-batik.webp"
+    },
+    {
+     "key": "ID06-B-004",
+     "type": "multiple_choice",
+     "prompt": "ミナンカバウの人たちのルマ・ガダンを見よう。絵の屋ねの先は、どんな形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "下にたれ下がる",
+       "is_correct": false
+      },
+      {
+       "label": "横にまっすぐのびる",
+       "is_correct": false
+      },
+      {
+       "label": "上にそり上がる",
+       "is_correct": true
+      },
+      {
+       "label": "丸く内がわへまがる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ルマ・ガダンでは、屋ねの先が上へそり上がっているよ。",
+     "image": "/quiz/id/id06-gadang.webp"
+    },
+    {
+     "key": "ID06-B-005",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのアンクルンを手に持ったよ。音を出すには、がっきをどうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ボタンをおす",
+       "is_correct": false
+      },
+      {
+       "label": "糸をつまびく",
+       "is_correct": false
+      },
+      {
+       "label": "横にふる",
+       "is_correct": true
+      },
+      {
+       "label": "口でふく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アンクルンは、ふると、竹が音を出すよ。"
+    },
+    {
+     "key": "ID06-B-006",
+     "type": "multiple_choice",
+     "prompt": "パレンバンのアンペラ橋を見よう。車が走る道は、絵では何の上をわたっている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "しずかな湖",
+       "is_correct": false
+      },
+      {
+       "label": "広い海",
+       "is_correct": false
+      },
+      {
+       "label": "深い山の谷",
+       "is_correct": false
+      },
+      {
+       "label": "大きな川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アンペラ橋は、パレンバンのムシ川にかかっているよ。",
+     "image": "/quiz/id/id06-ampera.webp"
+    },
+    {
+     "key": "ID06-B-007",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのワヤン・クリを見ているよ。白いぬのにうつる人形の何を楽しむ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "におい",
+       "is_correct": false
+      },
+      {
+       "label": "かげ",
+       "is_correct": true
+      },
+      {
+       "label": "手ざわり",
+       "is_correct": false
+      },
+      {
+       "label": "重さ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "光を当てると、人形のかげが白いぬのにうつるよ。"
+    },
+    {
+     "key": "ID06-B-008",
+     "type": "multiple_choice",
+     "prompt": "バリ島のジャティルウィの田んぼを、遠くから見るよ。山の土地に、どんな形で田んぼがならぶ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "まっすぐな川の中にならぶ",
+       "is_correct": false
+      },
+      {
+       "label": "海べのすなに丸くならぶ",
+       "is_correct": false
+      },
+      {
+       "label": "平らな所に一列ならぶ",
+       "is_correct": false
+      },
+      {
+       "label": "かいだんのようにならぶ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "山の土地に、かいだんのような田んぼが広がるよ。"
+    },
+    {
+     "key": "ID06-B-009",
+     "type": "multiple_choice",
+     "prompt": "絵のプランバナン寺いんぐんを見よう。絵の中央と手前をくらべると、高い石のとうが目立つのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "絵の手前の方",
+       "is_correct": false
+      },
+      {
+       "label": "絵の右はしだけ",
+       "is_correct": false
+      },
+      {
+       "label": "絵の中央の方",
+       "is_correct": true
+      },
+      {
+       "label": "絵の左はしだけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "プランバナンの中心には、高さのある石のとうがならぶよ。",
+     "image": "/quiz/id/id06-prambanan.webp"
+    },
+    {
+     "key": "ID06-B-010",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのガムランで使う、大きな丸い「ゴング」を見たよ。どうすると音が出る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "手ごと横にふる",
+       "is_correct": false
+      },
+      {
+       "label": "口で空気をふく",
+       "is_correct": false
+      },
+      {
+       "label": "ばちでたたく",
+       "is_correct": true
+      },
+      {
+       "label": "指で糸をはじく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガムランでは、大きな丸いゴングをばちでたたくよ。"
+    },
+    {
+     "key": "ID06-B-011",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのパプアの人たちが作る、ノケンというあみ物を見たよ。物を入れて持ちはこぶときに、何として使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うわぎ",
+       "is_correct": false
+      },
+      {
+       "label": "ぼうし",
+       "is_correct": false
+      },
+      {
+       "label": "くつ下",
+       "is_correct": false
+      },
+      {
+       "label": "ふくろ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ノケンは、物などを持ちはこべる、あんで作ったふくろだよ。"
+    },
+    {
+     "key": "ID06-B-012",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのトラジャの人たちのトンコナン。両はしが上を向いた屋ねは、何にたとえられる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "橋",
+       "is_correct": false
+      },
+      {
+       "label": "まど",
+       "is_correct": false
+      },
+      {
+       "label": "テント",
+       "is_correct": false
+      },
+      {
+       "label": "船",
+       "is_correct": true
+      }
+     ],
+     "explanation": "トンコナンには、両はしが上に上がった、船のような屋ねがあるよ。"
+    },
+    {
+     "key": "ID06-B-013",
+     "type": "multiple_choice",
+     "prompt": "バリ島のバロン・ケットのおどりでは、人が一つの大きないしょうに入るよ。外から見ると、何のように動く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "二つの木の人形",
+       "is_correct": false
+      },
+      {
+       "label": "一台のがっき",
+       "is_correct": false
+      },
+      {
+       "label": "一頭の動物",
+       "is_correct": true
+      },
+      {
+       "label": "二人のお客さん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "おどり手が顔や体を動かし、一頭の動物のように見せるよ。"
+    },
+    {
+     "key": "ID06-B-014",
+     "type": "multiple_choice",
+     "prompt": "ジャカルタのファタヒラ広場にある、昔の市役所を見に来たよ。今ここに入ると、何がある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "音楽を聞くホール",
+       "is_correct": false
+      },
+      {
+       "label": "町のれきしのはく物館",
+       "is_correct": true
+      },
+      {
+       "label": "えい画を見るホール",
+       "is_correct": false
+      },
+      {
+       "label": "町の人が本を読む図書館",
+       "is_correct": false
+      }
+     ],
+     "explanation": "昔の市役所のたて物は、今はジャカルタれきしはく物館だよ。"
+    },
+    {
+     "key": "ID06-B-015",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのバティックを色水につけるよ。先にろうをぬった場所は、色がどうなる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "先にそまる",
+       "is_correct": false
+      },
+      {
+       "label": "そまりにくい",
+       "is_correct": true
+      },
+      {
+       "label": "まわりと同じ色にそまる",
+       "is_correct": false
+      },
+      {
+       "label": "よりこくそまる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ろうが色水をはじくので、ぬった部分はそまりにくいよ。"
+    },
+    {
+     "key": "ID06-B-016",
+     "type": "true_false",
+     "prompt": "インドネシアでは、ワヤン・ゴレックの人形を、主に木をけずって作る。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ワヤン・ゴレックは、木を使った立体の人形だよ。"
+    },
+    {
+     "key": "ID06-B-017",
+     "type": "multiple_choice",
+     "prompt": "ボロブドゥール寺いんをのぼったよ。上の方にある、あみ目のような石の小さなとうは、何ににた形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "台",
+       "is_correct": false
+      },
+      {
+       "label": "箱",
+       "is_correct": false
+      },
+      {
+       "label": "かね",
+       "is_correct": true
+      },
+      {
+       "label": "つつ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "上の丸い場所には、かねの形ににた小さなとうがならぶよ。"
+    },
+    {
+     "key": "ID06-B-018",
+     "type": "multiple_choice",
+     "prompt": "バリ島のブラタン湖のほとりのウルン・ダヌ寺いん。水が多いとき、屋ねがかさなるたて物は、どこにあるように見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "木のてっぺん",
+       "is_correct": false
+      },
+      {
+       "label": "山のがけの上",
+       "is_correct": false
+      },
+      {
+       "label": "湖の水の上",
+       "is_correct": true
+      },
+      {
+       "label": "石の橋の上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "湖の水が多いとき、たて物が水にうかぶように見えるよ。"
+    },
+    {
+     "key": "ID06-B-019",
+     "type": "multiple_choice",
+     "prompt": "アンクルンを手に取ると、わくの中に、長さのちがうつつがある。音を出すつつは何でできている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "とうき",
+       "is_correct": false
+      },
+      {
+       "label": "竹",
+       "is_correct": true
+      },
+      {
+       "label": "金ぞく",
+       "is_correct": false
+      },
+      {
+       "label": "ガラス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アンクルンの音を出すつつは、切り出した竹で作るよ。"
+    },
+    {
+     "key": "ID06-B-020",
+     "type": "multiple_choice",
+     "prompt": "バンドンの「グドゥン・サテ」を見上げよう。屋ねの上の細いかざりは、どんな食べ物の形を思わせる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "丸い米のおかし",
+       "is_correct": false
+      },
+      {
+       "label": "バナナをつつんだおかし",
+       "is_correct": false
+      },
+      {
+       "label": "葉にのせたごはん",
+       "is_correct": false
+      },
+      {
+       "label": "くしにさした肉",
+       "is_correct": true
+      }
+     ],
+     "explanation": "屋ねの上のかざりは、くしにさした肉のサテににているよ。"
+    },
+    {
+     "key": "ID06-B-021",
+     "type": "multiple_choice",
+     "prompt": "パプアの山あいに住むダニの人たちのホナイ。上から見たとき、家はどんな形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "丸い形",
+       "is_correct": true
+      },
+      {
+       "label": "三角の形",
+       "is_correct": false
+      },
+      {
+       "label": "細長い形",
+       "is_correct": false
+      },
+      {
+       "label": "四角い形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ダニの人たちのホナイは、かべが丸くつながる家だよ。"
+    },
+    {
+     "key": "ID06-B-022",
+     "type": "multiple_choice",
+     "prompt": "ワヤン・クリで、人形を手で動かしながら、ものがたりを語る人がいる。何という役？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "お客さん",
+       "is_correct": false
+      },
+      {
+       "label": "ダラン",
+       "is_correct": true
+      },
+      {
+       "label": "たいこを打つ人",
+       "is_correct": false
+      },
+      {
+       "label": "ぬのを用意する人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ダランは、人形を動かし、せりふも語る人だよ。"
+    },
+    {
+     "key": "ID06-B-023",
+     "type": "multiple_choice",
+     "prompt": "バリ島のレゴンで、手に持った物を開いたりとじたりしながらおどる。おどりに使う物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "つえ",
+       "is_correct": false
+      },
+      {
+       "label": "おうぎ",
+       "is_correct": true
+      },
+      {
+       "label": "はた",
+       "is_correct": false
+      },
+      {
+       "label": "ひも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "レゴンでは、おうぎを手に持つおどりがあるよ。"
+    },
+    {
+     "key": "ID06-B-024",
+     "type": "multiple_choice",
+     "prompt": "ボロブドゥール寺いんぐんと、バティックのぬのを作るわざ。ユネスコの世界いさんに、場所として入る方は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "バティックのわざ",
+       "is_correct": false
+      },
+      {
+       "label": "二つとも場所として入らない",
+       "is_correct": false
+      },
+      {
+       "label": "二つとも場所として入る",
+       "is_correct": false
+      },
+      {
+       "label": "寺いんぐん",
+       "is_correct": true
+      }
+     ],
+     "explanation": "寺いんぐんは世界いさん。バティックのわざはむ形文化いさんだよ。"
+    },
+    {
+     "key": "ID06-B-025",
+     "type": "multiple_choice",
+     "prompt": "バリ島のタナロット寺いんは、海べの岩の上にある。海の水が少なくなると、岩の近くへ行く道はどう見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "水の下から出てくる",
+       "is_correct": true
+      },
+      {
+       "label": "岩の下へもぐる",
+       "is_correct": false
+      },
+      {
+       "label": "水の中にしずむ",
+       "is_correct": false
+      },
+      {
+       "label": "空にうかび上がる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しおが引くと、寺いんのある岩の近くまで地面が見えるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 27,
+   "theme_key": "geography",
+   "theme_name": "自然・動物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID07-B-001",
+     "type": "multiple_choice",
+     "prompt": "コモドオオトカゲの絵を見よう。口から出たしたの先は、どんな形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "四角くなる",
+       "is_correct": false
+      },
+      {
+       "label": "二つに分かれる",
+       "is_correct": true
+      },
+      {
+       "label": "三つに分かれる",
+       "is_correct": false
+      },
+      {
+       "label": "丸いわになる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "コモドオオトカゲのしたの先は、二つに分かれているよ。",
+     "image": "/quiz/id/id07-komodo.webp"
+    },
+    {
+     "key": "ID07-B-002",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島にさく大きなラフレシア・アーノルディの絵を見よう。まん中のまわりにある花びらのような部分は、いくつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "4まい",
+       "is_correct": false
+      },
+      {
+       "label": "5まい",
+       "is_correct": true
+      },
+      {
+       "label": "3まい",
+       "is_correct": false
+      },
+      {
+       "label": "6まい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ラフレシア・アーノルディには、花びらのような大きな部分が五つあるよ。",
+     "image": "/quiz/id/id07-rafflesia.webp"
+    },
+    {
+     "key": "ID07-B-003",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島のブロモ山の絵を見よう。白っぽいけむりのようなものは、おもにどこから出ている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "山の下の道",
+       "is_correct": false
+      },
+      {
+       "label": "山の横の森",
+       "is_correct": false
+      },
+      {
+       "label": "山の前の川",
+       "is_correct": false
+      },
+      {
+       "label": "山の上の火口",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ブロモ山の火口からは、火山のガスや水のゆげが出ることがあるよ。",
+     "image": "/quiz/id/id07-bromo.webp"
+    },
+    {
+     "key": "ID07-B-004",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの海べのマングローブの絵を見よう。木の下のほうにあり、どろから出て見える部分は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "根",
+       "is_correct": true
+      },
+      {
+       "label": "えだ",
+       "is_correct": false
+      },
+      {
+       "label": "実",
+       "is_correct": false
+      },
+      {
+       "label": "花",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マングローブには、地面の上に根が見えるものがあるよ。",
+     "image": "/quiz/id/id07-mangrove.webp"
+    },
+    {
+     "key": "ID07-B-005",
+     "type": "multiple_choice",
+     "prompt": "森でくらすオランウータンの絵を見よう。木の上を動くとき、体をささえるためにつかむのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "地面の石",
+       "is_correct": false
+      },
+      {
+       "label": "水にうかぶ木",
+       "is_correct": false
+      },
+      {
+       "label": "落ちている葉",
+       "is_correct": false
+      },
+      {
+       "label": "木のえだ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "長いうでや足を使って木のえだをつかみ、木の上を動くよ。",
+     "image": "/quiz/id/id07-orangutan.webp"
+    },
+    {
+     "key": "ID07-B-006",
+     "type": "multiple_choice",
+     "prompt": "ラジャ・アンパットのサンゴの海の絵を見よう。サンゴとサンゴの間を、自分でおよいでいるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小さな石",
+       "is_correct": false
+      },
+      {
+       "label": "丸い貝がら",
+       "is_correct": false
+      },
+      {
+       "label": "しずんだサンゴのかけら",
+       "is_correct": false
+      },
+      {
+       "label": "小さな魚",
+       "is_correct": true
+      }
+     ],
+     "explanation": "サンゴの間をおよぐ魚がいて、サンゴの海は魚のすみかになるよ。",
+     "image": "/quiz/id/id07-reef.webp"
+    },
+    {
+     "key": "ID07-B-007",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのデラワン島に来るウミガメ。母ガメが海から上がって、たまごをうめる場所は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "海べの小石の上",
+       "is_correct": false
+      },
+      {
+       "label": "海にうかぶ草",
+       "is_correct": false
+      },
+      {
+       "label": "海の中の岩",
+       "is_correct": false
+      },
+      {
+       "label": "海べのすな",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ウミガメは、海べのすなにあなをほって、たまごをうめるよ。"
+    },
+    {
+     "key": "ID07-B-008",
+     "type": "multiple_choice",
+     "prompt": "バリ島のブラタン湖を見に来たよ。湖を上から見ると、水のまわりをかこんでいるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "つながった地面",
+       "is_correct": true
+      },
+      {
+       "label": "草のういた海",
+       "is_correct": false
+      },
+      {
+       "label": "小さな島だけ",
+       "is_correct": false
+      },
+      {
+       "label": "深い海の水",
+       "is_correct": false
+      }
+     ],
+     "explanation": "湖は土地にかこまれて、水がたまっている場所だよ。"
+    },
+    {
+     "key": "ID07-B-009",
+     "type": "multiple_choice",
+     "prompt": "ジャワサイの大人のオスの横顔を見たよ。鼻の上に生えているつのは、何本？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "4本",
+       "is_correct": false
+      },
+      {
+       "label": "3本",
+       "is_correct": false
+      },
+      {
+       "label": "1本",
+       "is_correct": true
+      },
+      {
+       "label": "2本",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワサイの大人のオスには、鼻の上につのが1本あるよ。"
+    },
+    {
+     "key": "ID07-B-010",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの学校の教室で、じしんが起きた。そばにじょうぶなつくえがあるなら、どうすると頭を守れる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "つくえの下で頭を守る",
+       "is_correct": true
+      },
+      {
+       "label": "たなの前に立つ",
+       "is_correct": false
+      },
+      {
+       "label": "いすに上がる",
+       "is_correct": false
+      },
+      {
+       "label": "まどのそばへ行く",
+       "is_correct": false
+      }
+     ],
+     "explanation": "近くにつくえがあれば下に入り、落ちてくるものから頭を守ろう。"
+    },
+    {
+     "key": "ID07-B-011",
+     "type": "multiple_choice",
+     "prompt": "バリ島の鳥「カンムリシロムク」の目のまわりには、羽が生えていない部分がある。何色？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "赤",
+       "is_correct": false
+      },
+      {
+       "label": "白",
+       "is_correct": false
+      },
+      {
+       "label": "青",
+       "is_correct": true
+      },
+      {
+       "label": "黄",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カンムリシロムクは、白い羽と目のまわりの青い色が目じるしだよ。"
+    },
+    {
+     "key": "ID07-B-012",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島のねったいの森を見よう。高い木の葉がかさなる場所で、森の下にとどく日の光はどうなる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "光が横に曲がる",
+       "is_correct": false
+      },
+      {
+       "label": "光が少なくなる",
+       "is_correct": true
+      },
+      {
+       "label": "光が強くなる",
+       "is_correct": false
+      },
+      {
+       "label": "光が白くなる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "高いところで葉がかさなると、森の下にとどく光がへるよ。"
+    },
+    {
+     "key": "ID07-B-013",
+     "type": "multiple_choice",
+     "prompt": "カリマンタンには、葉の先にふくろがつくウツボカズラという植物がある。ふくろで何をとらえる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "虫",
+       "is_correct": true
+      },
+      {
+       "label": "鳥",
+       "is_correct": false
+      },
+      {
+       "label": "小さな魚",
+       "is_correct": false
+      },
+      {
+       "label": "カニ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ふくろに落ちた虫などを、ウツボカズラはえいようにするよ。"
+    },
+    {
+     "key": "ID07-B-014",
+     "type": "multiple_choice",
+     "prompt": "ブナケンの海に入ると、岩にくっついたサンゴが見えるよ。サンゴは生き物の何のなかま？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小さな海草の集まり",
+       "is_correct": false
+      },
+      {
+       "label": "小さな動物",
+       "is_correct": true
+      },
+      {
+       "label": "海の石のかたまり",
+       "is_correct": false
+      },
+      {
+       "label": "岩に生えた植物",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サンゴは動物だよ。小さな体を持つサンゴが集まることもあるよ。"
+    },
+    {
+     "key": "ID07-B-015",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島のブロモ山を見に行くと、山のふもとに「すなの海」とよばれる広い場所がある。何が広がっている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海の波",
+       "is_correct": false
+      },
+      {
+       "label": "深い森",
+       "is_correct": false
+      },
+      {
+       "label": "火口の湖",
+       "is_correct": false
+      },
+      {
+       "label": "火山のすな",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ブロモ山の近くには、すなや火山ばいが広がる平らな所があるよ。"
+    },
+    {
+     "key": "ID07-B-016",
+     "type": "multiple_choice",
+     "prompt": "フローレス島のケリムトゥ山。火口を上から見ると、色のついた湖がいくつもある。いくつ見られる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "2つ",
+       "is_correct": false
+      },
+      {
+       "label": "4つ",
+       "is_correct": false
+      },
+      {
+       "label": "1つ",
+       "is_correct": false
+      },
+      {
+       "label": "3つ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ケリムトゥ山には、水がたまった三つの火口があるよ。"
+    },
+    {
+     "key": "ID07-B-017",
+     "type": "multiple_choice",
+     "prompt": "スマトラトラの体のもようを見る。木や草のかげにまぎれるときに役立つのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "丸い白い点",
+       "is_correct": false
+      },
+      {
+       "label": "黒いしま",
+       "is_correct": true
+      },
+      {
+       "label": "白い一本の線",
+       "is_correct": false
+      },
+      {
+       "label": "茶色の大きな丸",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スマトラトラの黒いしまは、木や草の間で体を見つけにくくするよ。"
+    },
+    {
+     "key": "ID07-B-018",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのマングローブでは、水の中にも木の根がのびている。水が多いとき、小さな魚は根をどう使える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "根を水の外へ運ぶ",
+       "is_correct": false
+      },
+      {
+       "label": "根にのって水上でねる",
+       "is_correct": false
+      },
+      {
+       "label": "根を切ってすを作る",
+       "is_correct": false
+      },
+      {
+       "label": "根の間にかくれる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "水が入ったとき、根の間は魚などが身をかくす場所になるよ。"
+    },
+    {
+     "key": "ID07-B-019",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの海で、ジュゴンが海のそこ近くをおよいでいる。おもに何を食べる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サンゴ",
+       "is_correct": false
+      },
+      {
+       "label": "海の貝",
+       "is_correct": false
+      },
+      {
+       "label": "海草",
+       "is_correct": true
+      },
+      {
+       "label": "小魚",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジュゴンは、海のそこに生えている海草を食べるよ。"
+    },
+    {
+     "key": "ID07-B-020",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの森で、ラフレシアの花がさいたよ。花の強いにおいに引きよせられて、花のこなを運ぶのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "トンボのなかま",
+       "is_correct": false
+      },
+      {
+       "label": "バッタのなかま",
+       "is_correct": false
+      },
+      {
+       "label": "カブトムシのなかま",
+       "is_correct": false
+      },
+      {
+       "label": "ハエのなかま",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ラフレシアのにおいにつられてハエのなかまがやってくるよ。"
+    },
+    {
+     "key": "ID07-B-021",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの海べから、高い山の上へ行った。山の上の空気のあたたかさは、海べとくらべてどうなりやすい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "朝だけかならずあつくなる",
+       "is_correct": false
+      },
+      {
+       "label": "すずしくなる",
+       "is_correct": true
+      },
+      {
+       "label": "あたたかくなる",
+       "is_correct": false
+      },
+      {
+       "label": "同じまま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "同じ島でも、高い山の上はひくい海べよりすずしくなりやすいよ。"
+    },
+    {
+     "key": "ID07-B-022",
+     "type": "multiple_choice",
+     "prompt": "海べで強いゆれがあり、つなみが来るおそれがある。海から遠ざかりながら、どんな場所へにげる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "港の中",
+       "is_correct": false
+      },
+      {
+       "label": "川の近く",
+       "is_correct": false
+      },
+      {
+       "label": "高い場所",
+       "is_correct": true
+      },
+      {
+       "label": "すなの上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "強いゆれに気づいたら、海からはなれ、高い場所へ向かおう。"
+    },
+    {
+     "key": "ID07-B-023",
+     "type": "multiple_choice",
+     "prompt": "海の中のサンゴのかたい部分を見たよ。同じサンゴが入れかわりながら生きると、かたい部分はどうなる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "すぐ海の上へうかぶ",
+       "is_correct": false
+      },
+      {
+       "label": "かさなってサンゴの土台になる",
+       "is_correct": true
+      },
+      {
+       "label": "水とまざってすぐ消える",
+       "is_correct": false
+      },
+      {
+       "label": "いつも丸い玉にかわる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サンゴが作るかたい部分が少しずつかさなって、サンゴしょうができるよ。"
+    },
+    {
+     "key": "ID07-B-024",
+     "type": "multiple_choice",
+     "prompt": "カリマンタンの川べで、テングザルの大人のオスを見たよ。顔のどの部分が大きく目立つ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "耳",
+       "is_correct": false
+      },
+      {
+       "label": "鼻",
+       "is_correct": true
+      },
+      {
+       "label": "目",
+       "is_correct": false
+      },
+      {
+       "label": "口",
+       "is_correct": false
+      }
+     ],
+     "explanation": "大人のオスのテングザルには、大きくたれ下がった鼻があるよ。"
+    },
+    {
+     "key": "ID07-B-025",
+     "type": "true_false",
+     "prompt": "ボルネオ島のマハカム川。雨が多くて川の水がふえると、水は川の両がわのひくい所へ広がることがある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川に水が多く流れこむと、ひくい土地へ広がることがあるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 28,
+   "theme_key": "heritage",
+   "theme_name": "歴史・産業",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ID08-B-001",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの田んぼで、田うえをする絵を見よう。人が水の入った田んぼにうえているのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "コーヒーのなえ",
+       "is_correct": false
+      },
+      {
+       "label": "ゴムの木のなえ",
+       "is_correct": false
+      },
+      {
+       "label": "茶の木のなえ",
+       "is_correct": false
+      },
+      {
+       "label": "イネのなえ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "小さなイネを田んぼにうえると、やがて米がとれるよ。",
+     "image": "/quiz/id/id08-rice.webp"
+    },
+    {
+     "key": "ID08-B-002",
+     "type": "multiple_choice",
+     "prompt": "インドネシアが1945年に新しい国として出発するとき、人の前で、一まいの紙に書かれた文が読まれた。どんな知らせ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "新しい田んぼのしょうかい",
+       "is_correct": false
+      },
+      {
+       "label": "港の船の出発のお知らせ",
+       "is_correct": false
+      },
+      {
+       "label": "どくりつを知らせる文",
+       "is_correct": true
+      },
+      {
+       "label": "学校の一日のよてい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアは、どくりつを知らせる文を人の前で読んだよ。"
+    },
+    {
+     "key": "ID08-B-003",
+     "type": "multiple_choice",
+     "prompt": "ゴムの木の前の絵を見よう。木の下につけた小さな入れ物には、何が落ちてくる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "みどりの木の葉",
+       "is_correct": false
+      },
+      {
+       "label": "赤い実",
+       "is_correct": false
+      },
+      {
+       "label": "木の皮のかけら",
+       "is_correct": false
+      },
+      {
+       "label": "白い木のしる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ゴムの木から出る白いしるを集め、ゴムのもとにできるよ。",
+     "image": "/quiz/id/id08-rubber.webp"
+    },
+    {
+     "key": "ID08-B-004",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島のトロウランには、マジャパヒト王国のころの門がのこる。絵の門は何を重ねて作ったもの？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "丸い木の実",
+       "is_correct": false
+      },
+      {
+       "label": "白い木の板",
+       "is_correct": false
+      },
+      {
+       "label": "黄色い竹のぼう",
+       "is_correct": false
+      },
+      {
+       "label": "赤いれんが",
+       "is_correct": true
+      }
+     ],
+     "explanation": "トロウランには、赤いれんがを使った昔の門があるよ。",
+     "image": "/quiz/id/id08-trowulan.webp"
+    },
+    {
+     "key": "ID08-B-005",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの茶ばたけを見よう。茶の木から、こう茶を作るために取るのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "わかい葉",
+       "is_correct": true
+      },
+      {
+       "label": "さいた花",
+       "is_correct": false
+      },
+      {
+       "label": "太い根",
+       "is_correct": false
+      },
+      {
+       "label": "かたい木の皮",
+       "is_correct": false
+      }
+     ],
+     "explanation": "茶の木のわかい葉などからこう茶を作るよ。"
+    },
+    {
+     "key": "ID08-B-006",
+     "type": "multiple_choice",
+     "prompt": "むかし、インドネシアの島のクローブなどが海の向こうの港へ運ばれた。海をこえて荷物を運んだのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "馬車",
+       "is_correct": false
+      },
+      {
+       "label": "自転車",
+       "is_correct": false
+      },
+      {
+       "label": "手おし車",
+       "is_correct": false
+      },
+      {
+       "label": "船",
+       "is_correct": true
+      }
+     ],
+     "explanation": "こうしんりょうなどをのせた船が、海を通って港をむすんだよ。"
+    },
+    {
+     "key": "ID08-B-007",
+     "type": "multiple_choice",
+     "prompt": "昔のインドネシアでカルティニが力を入れたのは、女の子のどんなこと？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "田で米を作って売ること",
+       "is_correct": false
+      },
+      {
+       "label": "海で船を運転すること",
+       "is_correct": false
+      },
+      {
+       "label": "学校で学ぶこと",
+       "is_correct": true
+      },
+      {
+       "label": "山でほった石を運ぶこと",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カルティニは、女の子にも学ぶ場があることを大切にしたよ。"
+    },
+    {
+     "key": "ID08-B-008",
+     "type": "multiple_choice",
+     "prompt": "マドゥラ島などの海べでしおを作る絵を見よう。海の水を入れた広くあさい池に日が当たると、しばらくして何がのこる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すなの山",
+       "is_correct": false
+      },
+      {
+       "label": "紙のきれはし",
+       "is_correct": false
+      },
+      {
+       "label": "石のかけら",
+       "is_correct": false
+      },
+      {
+       "label": "しおのつぶ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "太ようの光や風で海の水がへると、白いしおがのこるよ。",
+     "image": "/quiz/id/id08-salt.webp"
+    },
+    {
+     "key": "ID08-B-009",
+     "type": "multiple_choice",
+     "prompt": "1955年のバンドンでは、いろいろな国から人が同じ会場に集まった。主に何をするための集まり？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "船のかざりを見せる",
+       "is_correct": false
+      },
+      {
+       "label": "できた米を売り合う",
+       "is_correct": false
+      },
+      {
+       "label": "走る速さをきそう",
+       "is_correct": false
+      },
+      {
+       "label": "国どうしで話し合う",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バンドンには、アジアとアフリカの国などから話し合いに来た人がいたよ。"
+    },
+    {
+     "key": "ID08-B-010",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでオイルパームを育てる絵を見てみよう。ふさについた赤やだいだい色のものから油を作るよ。何を取る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "根",
+       "is_correct": false
+      },
+      {
+       "label": "葉",
+       "is_correct": false
+      },
+      {
+       "label": "花",
+       "is_correct": false
+      },
+      {
+       "label": "実",
+       "is_correct": true
+      }
+     ],
+     "explanation": "パーム油のもとになるのは、オイルパームの実だよ。",
+     "image": "/quiz/id/id08-palm.webp"
+    },
+    {
+     "key": "ID08-B-011",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島のカソンガンで、手で形を作ってから火でやき、つぼを作る。何をこねて使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "木の板",
+       "is_correct": false
+      },
+      {
+       "label": "ねんど",
+       "is_correct": true
+      },
+      {
+       "label": "石のかたまり",
+       "is_correct": false
+      },
+      {
+       "label": "ぬの",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カソンガンのやき物は、ねんどを形にしてやくよ。"
+    },
+    {
+     "key": "ID08-B-012",
+     "type": "multiple_choice",
+     "prompt": "タルマヌガラ王国があったころのチアルトゥンの石。表面にほってのこされた、人の体のあとに見えるしるしは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "口の形",
+       "is_correct": false
+      },
+      {
+       "label": "足あと",
+       "is_correct": true
+      },
+      {
+       "label": "耳の形",
+       "is_correct": false
+      },
+      {
+       "label": "手がた",
+       "is_correct": false
+      }
+     ],
+     "explanation": "チアルトゥンの石には、足あとの形がほられているよ。"
+    },
+    {
+     "key": "ID08-B-013",
+     "type": "multiple_choice",
+     "prompt": "インドネシアのコーヒーの木に赤い実がなった。コーヒー豆を作るために、中から取り出すものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "花びら",
+       "is_correct": false
+      },
+      {
+       "label": "木のえだ",
+       "is_correct": false
+      },
+      {
+       "label": "ねっこ",
+       "is_correct": false
+      },
+      {
+       "label": "たね",
+       "is_correct": true
+      }
+     ],
+     "explanation": "コーヒー豆は、コーヒーの赤い実の中のたねだよ。"
+    },
+    {
+     "key": "ID08-B-014",
+     "type": "multiple_choice",
+     "prompt": "スマトラ島のオンビリンでほった石たんを運ぶ絵を見よう。荷物をたくさんのせた車が進む道は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "どろの道",
+       "is_correct": false
+      },
+      {
+       "label": "石のかいだん",
+       "is_correct": false
+      },
+      {
+       "label": "川の流れ",
+       "is_correct": false
+      },
+      {
+       "label": "鉄の線路",
+       "is_correct": true
+      }
+     ],
+     "explanation": "オンビリンの石たんは、長い鉄道を使って運ばれたよ。",
+     "image": "/quiz/id/id08-ombilin.webp"
+    },
+    {
+     "key": "ID08-B-015",
+     "type": "multiple_choice",
+     "prompt": "インドネシアがどくりつをせん言した年を年表に入れるよ。8月17日のどくりつせん言は何年？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1965年",
+       "is_correct": false
+      },
+      {
+       "label": "1955年",
+       "is_correct": false
+      },
+      {
+       "label": "1945年",
+       "is_correct": true
+      },
+      {
+       "label": "1935年",
+       "is_correct": false
+      }
+     ],
+     "explanation": "インドネシアがどくりつをせん言したのは1945年だよ。"
+    },
+    {
+     "key": "ID08-B-016",
+     "type": "multiple_choice",
+     "prompt": "日本でガムランを楽しむ会が開かれた。インドネシアからつたわったガムランを、会場でどんな形で楽しんだ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "がっきの合そうを聞く",
+       "is_correct": true
+      },
+      {
+       "label": "茶の葉の色をくらべる",
+       "is_correct": false
+      },
+      {
+       "label": "ぬのの作り方を習う",
+       "is_correct": false
+      },
+      {
+       "label": "海の船のもけいを見る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "日本でも、インドネシアで生まれたガムランを聞く会が開かれたよ。"
+    },
+    {
+     "key": "ID08-B-017",
+     "type": "multiple_choice",
+     "prompt": "ジャワ島でも育てるサトウキビ。切り取ったくきをしぼって、何を作るもとになるしるを集める？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "す",
+       "is_correct": false
+      },
+      {
+       "label": "しお",
+       "is_correct": false
+      },
+      {
+       "label": "こむぎこ",
+       "is_correct": false
+      },
+      {
+       "label": "さとう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "サトウキビのくきをしぼったしるから、さとうを作れるよ。"
+    },
+    {
+     "key": "ID08-B-018",
+     "type": "multiple_choice",
+     "prompt": "昔のバンテンの港では、つぶの小さな、ぴりっとしたこうしんりょうも船につんだ。何を買いに来る人がいた？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "米",
+       "is_correct": false
+      },
+      {
+       "label": "カカオ",
+       "is_correct": false
+      },
+      {
+       "label": "茶",
+       "is_correct": false
+      },
+      {
+       "label": "こしょう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バンテンの港では、こしょうが取り引きされていたよ。"
+    },
+    {
+     "key": "ID08-B-019",
+     "type": "multiple_choice",
+     "prompt": "インドネシアの国の出発について読んだよ。スカルノを助ける、はじめのふく大とうりょうをつとめた人は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ディポヌゴロ",
+       "is_correct": false
+      },
+      {
+       "label": "カルティニ",
+       "is_correct": false
+      },
+      {
+       "label": "デウィ・サルティカ",
+       "is_correct": false
+      },
+      {
+       "label": "ハッタ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スカルノは大とうりょう、ハッタはふく大とうりょうとして国の出発をささえたよ。"
+    },
+    {
+     "key": "ID08-B-020",
+     "type": "multiple_choice",
+     "prompt": "昔、インドネシアのバンドンに、アジアと何という土地の国から人が話し合いに来た？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "南アメリカ",
+       "is_correct": false
+      },
+      {
+       "label": "北アメリカ",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカ",
+       "is_correct": true
+      },
+      {
+       "label": "ヨーロッパ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1955年に、アジアとアフリカの国などの人たちが集まったよ。"
+    },
+    {
+     "key": "ID08-B-021",
+     "type": "multiple_choice",
+     "prompt": "バンカ島では昔からある金ぞくのもとをほってきた。その仕事の道具を見せるはく物館では、どんな金ぞくをしょうかいしている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "すず",
+       "is_correct": true
+      },
+      {
+       "label": "鉄",
+       "is_correct": false
+      },
+      {
+       "label": "銀",
+       "is_correct": false
+      },
+      {
+       "label": "金",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バンカ島では、昔からすずを取り出す仕事が行われてきたよ。"
+    },
+    {
+     "key": "ID08-B-022",
+     "type": "true_false",
+     "prompt": "田んぼで取れたイネの実を、お店で売る白い米にするよ。もみがらを取ったあとは、外がわのぬかをけずり取る。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "お米の外についているぬかをけずると、白い米になるよ。"
+    },
+    {
+     "key": "ID08-B-023",
+     "type": "multiple_choice",
+     "prompt": "昔のシュリーヴィジャヤ王国がさかえたパレンバンのあたり。船が荷物をのせて町のそばを通る、大きな川の名は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ムシ川",
+       "is_correct": true
+      },
+      {
+       "label": "ブランタス川",
+       "is_correct": false
+      },
+      {
+       "label": "カプアス川",
+       "is_correct": false
+      },
+      {
+       "label": "チタルム川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パレンバンのあたりを流れるムシ川は、昔から船の通り道だったよ。"
+    },
+    {
+     "key": "ID08-B-024",
+     "type": "multiple_choice",
+     "prompt": "インドネシアでカカオの実をわると、たねが取れる。このたねを工場でか工すると、何のもとにできる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "コーヒー",
+       "is_correct": false
+      },
+      {
+       "label": "白いさとう",
+       "is_correct": false
+      },
+      {
+       "label": "チョコレート",
+       "is_correct": true
+      },
+      {
+       "label": "こう茶",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カカオのたねをか工して、チョコレートのもとを作れるよ。"
+    },
+    {
+     "key": "ID08-B-025",
+     "type": "multiple_choice",
+     "prompt": "日本のはく物館にある「ジャワさらさ」は、ジャワ島で作られたよ。もようをつけたこの品は、どんな物？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "けずった板",
+       "is_correct": false
+      },
+      {
+       "label": "そめたぬの",
+       "is_correct": true
+      },
+      {
+       "label": "書きつけた紙",
+       "is_correct": false
+      },
+      {
+       "label": "やいたつぼ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジャワさらさは、ジャワ島で作られた、もようのあるそめ物だよ。"
+    }
+   ]
+  }
+ ]
+}
