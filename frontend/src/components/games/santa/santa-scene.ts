@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { chaletTexture, festivalBlock, horizonTexture, snowTexture } from "./santa-town";
 
 import { FIELD_HALF, FINISH_Z, HOUSE_R, GOOD_R, PERFECT_R, TREE_R, type ObstacleKind, type SantaState } from "./santa-engine";
 import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./santa-assets";
@@ -10,7 +11,7 @@ import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./sa
  */
 const DECOR_STEP = 15;
 const VISIBLE_RADIUS = 150;
-const FOG_COLOR = 0x2b2466;
+const FOG_COLOR = 0xffd6c8;
 const PRESENT_FLIGHT_MS = 480;
 const TREE_Z = FINISH_Z + 28;
 
@@ -43,16 +44,18 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(FOG_COLOR);
-  scene.fog = new THREE.Fog(FOG_COLOR, 55, 160);
+  scene.fog = new THREE.Fog(FOG_COLOR, 68, 194);
   const camera = new THREE.PerspectiveCamera(58, 1, 0.1, 700);
 
-  scene.add(new THREE.AmbientLight(0x8d86d8, 1.25));
-  const moon = new THREE.DirectionalLight(0xcfd8ff, 1.5);
+  scene.add(new THREE.AmbientLight(0xffeff5, 1.6));
+  const moon = new THREE.DirectionalLight(0xffe5ce, 1.65);
   moon.position.set(-18, 30, 10);
   scene.add(moon);
 
   // 地面(カメラについてくる広い雪原)
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), mat(0xdfe8ff));
+  const snowMap = snowTexture();
+  const skyline = horizonTexture(state0.seed);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({map:snowMap}));
   ground.rotation.x = -Math.PI / 2;
   scene.add(ground);
 
@@ -63,10 +66,24 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       side: THREE.BackSide,
       fog: false,
       depthWrite: false,
-      uniforms: {},
-      vertexShader: "varying float h; void main(){ h = normalize(position).y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+      uniforms: { skyline: { value: skyline } },
+      vertexShader: "varying vec3 dir; void main(){ dir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
       fragmentShader:
-        "varying float h; void main(){ vec3 low = vec3(0.78,0.36,0.52); vec3 mid = vec3(0.30,0.20,0.62); vec3 top = vec3(0.07,0.07,0.27); float t = clamp(h,0.0,1.0); vec3 c = mix(low, mid, smoothstep(0.0,0.25,t)); c = mix(c, top, smoothstep(0.2,0.8,t)); gl_FragColor = vec4(c,1.0); }",
+        `varying vec3 dir;
+         uniform sampler2D skyline;
+         void main(){
+           vec3 d=normalize(dir);
+           float h=d.y;
+           vec3 c=mix(vec3(1.,.81,.68),vec3(.96,.64,.73),smoothstep(-.01,.14,h));
+           c=mix(c,vec3(.46,.54,.80),smoothstep(.09,.37,h));
+           c=mix(c,vec3(.13,.21,.48),smoothstep(.31,.78,h));
+           float sun=distance(d,normalize(vec3(-.39,.17,-1.)));
+           c+=vec3(.19,.14,.05)*exp(-sun*6.);
+           c=mix(c,vec3(1.,.94,.77),1.-smoothstep(.035,.038,sun));
+           vec4 ridge=texture2D(skyline,vec2(atan(d.x,-d.z)/6.283185+.5,clamp(h/.37,0.,1.)));
+           c=mix(c,pow(ridge.rgb,vec3(1./2.2)),ridge.a);
+           gl_FragColor=vec4(c,1.);
+         }`,
     }),
   );
   scene.add(sky);
@@ -74,14 +91,14 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const starPos = new Float32Array(starCount * 3);
   for (let i = 0; i < starCount; i += 1) {
     const a = hash(i) * Math.PI * 2;
-    const e = 0.25 + hash(i + 500) * 0.7;
+    const e = 0.14 + hash(i + 500) * 0.7;
     starPos[i * 3] = Math.cos(a) * Math.cos(e) * 280;
     starPos[i * 3 + 1] = Math.sin(e) * 280;
     starPos[i * 3 + 2] = Math.sin(a) * Math.cos(e) * 280;
   }
   const starGeo = new THREE.BufferGeometry();
   starGeo.setAttribute("position", new THREE.BufferAttribute(starPos, 3));
-  const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 1.6, sizeAttenuation: false, fog: false }));
+  const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 1.15, sizeAttenuation: false, fog: false }));
   scene.add(stars);
 
   const auroraMat = new THREE.ShaderMaterial({
@@ -121,33 +138,37 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const bodyGeo = new THREE.BoxGeometry(5, 3.2, 5);
   const roofGeo = new THREE.ConeGeometry(4.3, 2.2, 4);
   roofGeo.rotateY(Math.PI / 4);
-  const winGeo = new THREE.PlaneGeometry(0.9, 1.1);
-  const winMat = basic(0xffd36b);
+  const winGeo = new THREE.PlaneGeometry(.77,.86);
+  const winMat = basic(0xffebb1);
   const snowRoofMat = mat(0xf4f8ff);
   const chimneyGeo = new THREE.BoxGeometry(0.8, 1.6, 0.8);
   const chimneyMat = mat(0x8a4b3a);
-  const bodyMats = houseColors.map((c) => mat(c));
+  const facadeMaps=houseColors.map((_,i)=>chaletTexture(i));
+  const bodyMats=facadeMaps.map(map=>new THREE.MeshBasicMaterial({map}));
+  const trimMats=[mat(0xb53651),mat(0x327987),mat(0x634982)];
+  const roofEdges=new THREE.BoxGeometry(6.04,.28,6.04);
+  const roofSlope=new THREE.CylinderGeometry(.01,4.3,2.4,4);
+  roofSlope.rotateY(Math.PI/4);
 
   function makeHouse(colorIndex: number, big: boolean): THREE.Group {
     const g = new THREE.Group();
     const body = new THREE.Mesh(bodyGeo, bodyMats[colorIndex % bodyMats.length]);
     body.position.y = 1.6;
-    const roof = new THREE.Mesh(roofGeo, snowRoofMat);
-    roof.position.y = 4.3;
+    const variant=colorIndex%3;
+    const roof = new THREE.Mesh(variant===1?roofSlope:roofGeo, snowRoofMat);
+    roof.scale.y=[1,1.5,.76][variant];
+    const eave=new THREE.Mesh(roofEdges,trimMats[variant]);eave.position.y=3.2;
+    g.add(eave);
+    roof.position.y=3.25+(variant===1?1.2:1.1)*roof.scale.y;
     const chimney = new THREE.Mesh(chimneyGeo, chimneyMat);
     chimney.position.set(1.2, 4.6, 0.6);
     g.add(body, roof, chimney);
-    for (const sx of [-1.2, 1.2]) {
-      const w = new THREE.Mesh(winGeo, winMat);
-      w.position.set(sx, 1.8, 2.52);
-      g.add(w);
-    }
     if (big) g.scale.setScalar(1.15);
     return g;
   }
 
   const treeGeo = [new THREE.ConeGeometry(2.0, 3, 7), new THREE.ConeGeometry(1.6, 2.6, 7), new THREE.ConeGeometry(1.1, 2.2, 7)];
-  const treeMat = mat(0x1f6b45);
+  const treeMat = mat(0x448b91);
   const trunkGeo = new THREE.CylinderGeometry(0.3, 0.4, 1, 6);
   const trunkMat = mat(0x6b4630);
   const tipGeo = new THREE.SphereGeometry(0.28, 8, 6);
@@ -209,12 +230,17 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     roof.rotation.y = Math.PI / 4;
     const face = new THREE.Mesh(new THREE.CircleGeometry(1.0, 20), basic(0xfff1c2));
     face.position.set(0, 8.6, 1.72);
-    g.add(body, roof, face);
+    const hands=new THREE.Group();
+    for(const [length,angle] of [[.69,.23],[.5,1.95]]){
+      const hand=new THREE.Mesh(new THREE.BoxGeometry(.075,length,.05),lampPostMat);
+      hand.rotation.z=angle;hand.position.set(-Math.sin(angle)*length/2,8.6+Math.cos(angle)*length/2,1.77);hands.add(hand);
+    }
+    g.add(body, roof, face,hands);
     return g;
   }
 
   const mountainGeo = new THREE.ConeGeometry(30, 38, 5);
-  const mountainMat = new THREE.MeshLambertMaterial({ color: 0x3b3a8a });
+  const mountainMat = new THREE.MeshLambertMaterial({ color: 0xb2afcd });
 
   // 広場のはし: 雪の土手と柵の柱
   const bankLen = FINISH_Z + 500;
@@ -243,6 +269,22 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   type Decor = { obj: THREE.Object3D; z: number };
   const decors: Decor[] = [];
   const halos: THREE.Object3D[] = [];
+  const blocks: ReturnType<typeof festivalBlock>[] = [];
+  for(let z=-35;z<FINISH_Z+70;z+=78){
+    const block=festivalBlock(z,FIELD_HALF,options.lite);scene.add(block.group);blocks.push(block);
+  }
+  const ornamentGeo=new THREE.OctahedronGeometry(.24);
+  const ornamentMat=basic(0xffffff);
+  const ornamentMatrix=new THREE.Matrix4();
+  function dressTree(tree: THREE.Object3D){
+    const n=options.lite?7:15, jewels=new THREE.InstancedMesh(ornamentGeo,ornamentMat,n);
+    for(let i=0;i<n;i++){
+      const tier=i%3,t=(i+.5)/n,a=i*2.4,r=[1.64,1.3,.91][tier];
+      ornamentMatrix.makeTranslation(r*Math.cos(a),1.03+t*.22+tier*1.98,r*Math.sin(a));
+      jewels.setMatrixAt(i,ornamentMatrix);jewels.setColorAt(i,new THREE.Color([0xffbb82,0xf07690,0x9ef5e6][i%3]));
+    }
+    tree.add(jewels);
+  }
   const slots = Math.ceil((FINISH_Z + 120) / DECOR_STEP);
   for (let i = -3; i < slots; i += 1) {
     for (const side of [-1, 1]) {
@@ -255,6 +297,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
         obj.rotation.y = side > 0 ? -Math.PI / 2 : Math.PI / 2;
       } else if (h < 0.78) {
         obj = makeTree(0.9 + hash(i + 8) * 0.7);
+        dressTree(obj);
         obj.position.set(side * (FIELD_HALF + 5 + hash(i + 20) * 14), 0, -z);
       } else {
         obj = makeLamp();
@@ -303,8 +346,14 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   });
 
   // とどけ先の家(光る輪の帯と星つき)
-  const starShape = new THREE.OctahedronGeometry(0.7, 0);
-  const starMat = basic(0xfff1a0);
+  const outline=new THREE.Shape();
+  for(let i=0;i<10;i++){
+    const a=Math.PI/2+i*Math.PI/5,rad=i%2?.46:1;
+    if(i===0)outline.moveTo(Math.cos(a)*rad,Math.sin(a)*rad);else outline.lineTo(Math.cos(a)*rad,Math.sin(a)*rad);
+  }
+  outline.closePath();
+  const starShape=new THREE.ShapeGeometry(outline);
+  const starMat = basic(0xffdb64);starMat.side=THREE.DoubleSide;
   const goodBand = new THREE.RingGeometry(PERFECT_R, GOOD_R, 48);
   const perfectBand = new THREE.RingGeometry(HOUSE_R, PERFECT_R, 48);
   const outerLine = new THREE.RingGeometry(GOOD_R - 0.28, GOOD_R, 56);
@@ -315,7 +364,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const innerLineMat = new THREE.MeshBasicMaterial({ color: 0xfff3b0, transparent: true, opacity: 0.85, depthWrite: false });
   const roofPresentGeo = new THREE.BoxGeometry(0.9, 0.9, 0.9);
   const roofPresentMats = [mat(0xd8353a), mat(0x2f9a5a), mat(0x3a74d8)];
-  type TargetView = { house: THREE.Group; star: THREE.Mesh; pad: THREE.Group; outer: THREE.Mesh; roof: THREE.Mesh; top: THREE.Vector3; x: number; z: number };
+  type TargetView = { windows:THREE.Group; house: THREE.Group; star: THREE.Mesh; pad: THREE.Group; outer: THREE.Mesh; roof: THREE.Mesh; top: THREE.Vector3; x: number; z: number };
   const targetViews: TargetView[] = state0.targets.map((t, i) => {
     const house = makeHouse(i + 2, true);
     house.position.set(t.x, 0, -t.z);
@@ -342,10 +391,16 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     pad.position.set(t.x, 0, -t.z);
     scene.add(pad);
     const roof = new THREE.Mesh(roofPresentGeo, roofPresentMats[i % roofPresentMats.length]);
-    roof.position.copy(top).add(new THREE.Vector3(0.6, 0.1, 0));
+    roof.position.set(t.x+1.38,6.4,-t.z+.72);
+    const sash=new THREE.Mesh(new THREE.BoxGeometry(.21,.94,.94),starMat);roof.add(sash);
+    const windows=new THREE.Group();
+    for(const dx of [-1.24,1.15]){
+      const w=new THREE.Mesh(winGeo,winMat);w.position.set(dx,1.68,2.515);windows.add(w);
+    }
+    house.add(windows);
     roof.visible = false;
     scene.add(roof);
-    return { house, star, pad, outer, roof, top, x: t.x, z: t.z };
+    return { house, star, pad, outer, roof, top, windows, x: t.x, z: t.z };
   });
 
   // じゃまもの
@@ -423,22 +478,19 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   finish.position.set(0, 0, -TREE_Z);
   const bigStarMat = basic(0xfff1a0);
   bigStarMat.fog = false;
-  const bigStar = new THREE.Mesh(new THREE.OctahedronGeometry(1.6, 0), bigStarMat);
-  bigStar.position.set(0, 7.9 * 3.2 + 1.5, 0);
-  finish.add(bigStar);
+  const bigStar=new THREE.Mesh(new THREE.OctahedronGeometry(.64),bigStarMat);
+  bigStar.position.y=7.35;finish.add(bigStar);
   scene.add(finish);
-  const ballColors = [0xff4d4d, 0xffd45a, 0x5ab8ff, 0xff7ad6];
-  for (let i = 0; i < 18; i += 1) {
-    const ballMat = basic(ballColors[i % 4]);
-    ballMat.fog = false;
-    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.5, 8, 6), ballMat);
-    const h = 1.6 + hash(i + 40) * 6.5;
-    const r = Math.max(0.4, (8.2 - h) * 0.36) * 3.2 * 0.62;
-    const a = hash(i + 90) * Math.PI * 2;
-    ball.position.set(Math.cos(a) * r, h * 3.2 * 0.78 + 1.5, Math.sin(a) * r);
-    ball.scale.setScalar(3.2 * 0.5);
-    finish.add(ball);
+  const garlandMat=basic(0xffffff);garlandMat.fog=false;
+  const jewelCount=options.lite?36:72;
+  const jewels=new THREE.InstancedMesh(new THREE.OctahedronGeometry(.16),garlandMat,jewelCount);
+  for(let i=0;i<jewelCount;i++){
+    const tier=i%3,t=(Math.floor(i/3)+.5)/(jewelCount/3),a=t*8+2*tier;
+    const h=t*.75+.2,r=[2,1.6,1.1][tier]*(1-h/[3,2.6,2.2][tier])+.08;
+    ornamentMatrix.makeTranslation(Math.cos(a)*r,[.5,2.6,4.7][tier]+h,Math.sin(a)*r);
+    jewels.setMatrixAt(i,ornamentMatrix);jewels.setColorAt(i,new THREE.Color([0xff617d,0xffdc87,0x8afbe2,0xffaae1][i%4]));
   }
+  finish.add(jewels);
 
   // スプラ(後ろ姿の板)とソリ
   const loader = new THREE.TextureLoader();
@@ -619,10 +671,14 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
 
     // 地面・空・雪は、カメラについてくる
     ground.position.set(x, 0, -z);
+    snowMap.offset.set(x/20,z/20);
     sky.position.set(camera.position.x, 0, camera.position.z);
     stars.position.copy(camera.position);
     aurora.position.set(x, 95, -z - 230);
-    auroraMat.uniforms.t.value = nowMs / 1000;
+    auroraMat.uniforms.t.value = options.calm ? 0 : nowMs / 1000;
+    for(const b of blocks){b.group.visible=Math.abs(z+b.group.position.z-35)<165;
+      if(b.group.visible&&!options.calm)b.bulbMat.color.setScalar(.94+.06*Math.sin(nowMs/900+b.group.position.z*.17));
+    }
     for (const halo of halos) halo.quaternion.copy(camera.quaternion);
 
     // 飾り・家・じゃまものは、近いものだけ表示
@@ -633,13 +689,14 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       const open = result === null;
       const visible = near(tv.x, tv.z, x, z);
       tv.house.visible = visible;
+      tv.windows.visible = result === 'perfect' || result === 'good';
       tv.pad.visible = visible && open;
       tv.star.visible = visible && open;
       tv.roof.visible = visible && (result === "perfect" || result === "good");
       if (visible && open) {
         tv.outer.scale.setScalar(1 + Math.sin(nowMs / 220 + i) * 0.025);
         tv.star.position.set(tv.x, tv.top.y + 2.4 + Math.sin(nowMs / 300 + i) * 0.3, -tv.z);
-        tv.star.rotation.y = nowMs / 400;
+        tv.star.quaternion.copy(camera.quaternion);
       }
     });
     obstacleViews.forEach((g, i) => {
@@ -647,8 +704,10 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       g.visible = near(o.x, o.z, x, z);
       if (o.hit) g.rotation.z = Math.min(1.2, g.rotation.z + dt * 6);
     });
-    finish.rotation.y = Math.sin(nowMs / 1500) * 0.1;
-    bigStar.rotation.y = nowMs / 500;
+    const warmth=state.reachedGoal?1:THREE.MathUtils.clamp(1-(FINISH_Z-z)/240,0,.84);
+    garlandMat.color.setScalar(.53+warmth*.85);
+    finishTreeMat.emissive.setRGB(.018+warmth*.08,.05+warmth*.16,.06+warmth*.12);
+    bigStar.scale.setScalar(1+warmth*.32);
 
     // 雪(スプラのまわりで、落ちながらぐるぐる使い回す)
     const arr = snowGeo.attributes.position.array as Float32Array;
@@ -688,7 +747,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       else m?.dispose();
     });
     Object.values(textures).forEach((t) => t.dispose());
-    haloTex.dispose();
+    haloTex.dispose();snowMap.dispose();skyline.dispose();facadeMaps.forEach(t=>t.dispose());
     renderer.dispose();
     renderer.domElement.remove();
   }
