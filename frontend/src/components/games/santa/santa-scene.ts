@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { sleighEffects } from "./santa-fx";
-import { chaletTexture, festivalBlock, horizonTexture, snowTexture } from "./santa-town";
+import { chaletTexture, festivalBlock, fairyLamp, horizonTexture, snowTexture, softShadow } from "./santa-town";
 
 import { FIELD_HALF, FINISH_Z, HOUSE_R, GOOD_R, PERFECT_R, TREE_R, type ObstacleKind, type SantaState } from "./santa-engine";
 import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./santa-assets";
@@ -39,7 +39,11 @@ const mat = (color: number, emissive = 0) => new THREE.MeshLambertMaterial({ col
 const basic = (color: number, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: opacity < 1, opacity });
 
 export function createSantaScene(container: HTMLElement, state0: SantaState, options: SceneOptions): SantaScene {
-  const renderer = new THREE.WebGLRenderer({ antialias: !options.lite, alpha: false, powerPreference: "high-performance" });
+  const renderer = new THREE.WebGLRenderer({
+    antialias: !options.lite,
+    alpha: false,
+    powerPreference: "high-performance",
+  });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, options.lite ? 1.25 : 1.5));
   renderer.domElement.style.cssText = "position:absolute;inset:0;width:100%;height:100%;display:block;";
   container.appendChild(renderer.domElement);
@@ -57,7 +61,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   // 地面(カメラについてくる広い雪原)
   const snowMap = snowTexture();
   const skyline = horizonTexture(state0.seed);
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({map:snowMap}));
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), new THREE.MeshBasicMaterial({ map: snowMap }));
   ground.rotation.x = -Math.PI / 2;
   scene.add(ground);
 
@@ -69,9 +73,9 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       fog: false,
       depthWrite: false,
       uniforms: { skyline: { value: skyline } },
-      vertexShader: "varying vec3 dir; void main(){ dir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
-      fragmentShader:
-        `varying vec3 dir;
+      vertexShader:
+        "varying vec3 dir; void main(){ dir = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+      fragmentShader: `varying vec3 dir;
          uniform sampler2D skyline;
          void main(){
            vec3 d=normalize(dir);
@@ -82,7 +86,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
            float sun=distance(d,normalize(vec3(-.39,.17,-1.)));
            c+=vec3(.19,.14,.05)*exp(-sun*6.);
            c=mix(c,vec3(1.,.94,.77),1.-smoothstep(.035,.038,sun));
-           vec4 ridge=texture2D(skyline,vec2(atan(d.x,-d.z)/6.283185+.5,clamp(h/.37,0.,1.)));
+           vec4 ridge=texture2D(skyline,vec2(atan(d.x,-d.z)/6.283185+.5,clamp(h/.24,0.,1.)));
            c=mix(c,pow(ridge.rgb,vec3(1./2.2)),ridge.a);
            gl_FragColor=vec4(c,1.);
          }`,
@@ -100,7 +104,15 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
   const starGeo = new THREE.BufferGeometry();
   starGeo.setAttribute("position", new THREE.BufferAttribute(starPos, 3));
-  const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 1.15, sizeAttenuation: false, fog: false }));
+  const stars = new THREE.Points(
+    starGeo,
+    new THREE.PointsMaterial({
+      color: 0xffffff,
+      size: 1.15,
+      sizeAttenuation: false,
+      fog: false,
+    }),
+  );
   scene.add(stars);
 
   const auroraMat = new THREE.ShaderMaterial({
@@ -131,7 +143,16 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
   const snowGeo = new THREE.BufferGeometry();
   snowGeo.setAttribute("position", new THREE.BufferAttribute(snowPos, 3));
-  const snow = new THREE.Points(snowGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.18, transparent: true, opacity: 0.9, depthWrite: false }));
+  const snow = new THREE.Points(
+    snowGeo,
+    new THREE.PointsMaterial({
+      color: 0xffffff,
+      size: 0.18,
+      transparent: true,
+      opacity: 0.9,
+      depthWrite: false,
+    }),
+  );
   snow.frustumCulled = false;
   scene.add(snow);
 
@@ -140,30 +161,47 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const bodyGeo = new THREE.BoxGeometry(5, 3.2, 5);
   const roofGeo = new THREE.ConeGeometry(4.3, 2.2, 4);
   roofGeo.rotateY(Math.PI / 4);
-  const winGeo = new THREE.PlaneGeometry(.77,.86);
+  const winGeo = new THREE.PlaneGeometry(0.77, 0.86);
   const winMat = basic(0xffebb1);
   const snowRoofMat = mat(0xf4f8ff);
   const chimneyGeo = new THREE.BoxGeometry(0.8, 1.6, 0.8);
   const chimneyMat = mat(0x8a4b3a);
-  const facadeMaps=houseColors.map((_,i)=>chaletTexture(i));
-  const bodyMats=facadeMaps.map(map=>new THREE.MeshBasicMaterial({map}));
-  const trimMats=[mat(0xb53651),mat(0x327987),mat(0x634982)];
-  const roofEdges=new THREE.BoxGeometry(6.04,.28,6.04);
-  const roofSlope=new THREE.CylinderGeometry(.01,4.3,2.4,4);
-  roofSlope.rotateY(Math.PI/4);
+  const facadeMaps = houseColors.map((_, i) => chaletTexture(i));
+  const bodyMats = facadeMaps.map((map) => new THREE.MeshBasicMaterial({ map }));
+  const trimMats = [mat(0xb53651), mat(0x327987), mat(0x634982)];
+  const roofEdges = new THREE.BoxGeometry(6.04, 0.28, 6.04);
+  const gable = new THREE.Shape();
+  gable.moveTo(-3, -1.2);
+  gable.lineTo(0, 1.2);
+  gable.lineTo(3, -1.2);
+  gable.closePath();
+  const roofSlope = new THREE.ExtrudeGeometry(gable, {
+    depth: 5.9,
+    bevelEnabled: false,
+  });
+  roofSlope.translate(0, 0, -2.95);
+  const cornice = [mat(0xb74a60), mat(0x497e94), mat(0xb66c4d)];
 
   function makeHouse(colorIndex: number, big: boolean): THREE.Group {
     const g = new THREE.Group();
     const body = new THREE.Mesh(bodyGeo, bodyMats[colorIndex % bodyMats.length]);
     body.position.y = 1.6;
-    const variant=colorIndex%3;
-    const roof = new THREE.Mesh(variant===1?roofSlope:roofGeo, snowRoofMat);
-    roof.scale.y=[1,1.5,.76][variant];
-    const eave=new THREE.Mesh(roofEdges,trimMats[variant]);eave.position.y=3.2;
+    const variant = colorIndex % 3;
+    const roof = new THREE.Mesh(variant === 1 ? roofSlope : roofGeo, snowRoofMat);
+    roof.scale.y = [1, 1.5, 0.76][variant];
+    const eave = new THREE.Mesh(roofEdges, trimMats[variant]);
+    eave.position.y = 3.2;
     g.add(eave);
-    roof.position.y=3.25+(variant===1?1.2:1.1)*roof.scale.y;
+    roof.position.y = 3.25 + (variant === 1 ? 1.2 : 1.1) * roof.scale.y;
+    const skirt = new THREE.Mesh(roof.geometry, cornice[variant]);
+    skirt.scale.copy(roof.scale);
+    skirt.scale.x *= 1.028;
+    skirt.scale.z *= 1.028;
+    skirt.position.copy(roof.position);
+    skirt.position.y -= 0.22;
+    g.add(skirt);
     const chimney = new THREE.Mesh(chimneyGeo, chimneyMat);
-    chimney.position.set(1.2, 4.6, 0.6);
+    chimney.position.set(1.2, variant === 1 ? 5.25 : 4.6, 0.6);
     g.add(body, roof, chimney);
     if (big) g.scale.setScalar(1.15);
     return g;
@@ -209,7 +247,16 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     haloCtx.fillRect(0, 0, 64, 64);
   }
   const haloTex = new THREE.CanvasTexture(haloCanvas);
-  const haloMat = new THREE.MeshBasicMaterial({ map: haloTex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false });
+  snow.material.map = haloTex;
+  snow.material.size = 0.25;
+  const haloMat = new THREE.MeshBasicMaterial({
+    map: haloTex,
+    transparent: true,
+    blending: THREE.AdditiveBlending,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+    fog: false,
+  });
   function makeLamp(): THREE.Group {
     const g = new THREE.Group();
     const post = new THREE.Mesh(lampPostGeo, lampPostMat);
@@ -232,12 +279,17 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     roof.rotation.y = Math.PI / 4;
     const face = new THREE.Mesh(new THREE.CircleGeometry(1.0, 20), basic(0xfff1c2));
     face.position.set(0, 8.6, 1.72);
-    const hands=new THREE.Group();
-    for(const [length,angle] of [[.69,.23],[.5,1.95]]){
-      const hand=new THREE.Mesh(new THREE.BoxGeometry(.075,length,.05),lampPostMat);
-      hand.rotation.z=angle;hand.position.set(-Math.sin(angle)*length/2,8.6+Math.cos(angle)*length/2,1.77);hands.add(hand);
+    const hands = new THREE.Group();
+    for (const [length, angle] of [
+      [0.69, 0.23],
+      [0.5, 1.95],
+    ]) {
+      const hand = new THREE.Mesh(new THREE.BoxGeometry(0.075, length, 0.05), lampPostMat);
+      hand.rotation.z = angle;
+      hand.position.set((-Math.sin(angle) * length) / 2, 8.6 + (Math.cos(angle) * length) / 2, 1.77);
+      hands.add(hand);
     }
-    g.add(body, roof, face,hands);
+    g.add(body, roof, face, hands);
     return g;
   }
 
@@ -253,7 +305,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     bank.position.set(side * (FIELD_HALF + 1.5), 0.55, -(FINISH_Z / 2 + 100));
     scene.add(bank);
   }
-  const postGeo = new THREE.CylinderGeometry(0.16, 0.2, 1.6, 6);
+  const postGeo = new THREE.CylinderGeometry(0.16, 0.2, 1.6, 4, 1, true);
   const postStep = 10;
   const postCount = Math.ceil((FINISH_Z + 60) / postStep);
   const posts = new THREE.InstancedMesh(postGeo, mat(0x8a5a36), postCount * 2);
@@ -271,19 +323,27 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   type Decor = { obj: THREE.Object3D; z: number };
   const decors: Decor[] = [];
   const halos: THREE.Object3D[] = [];
+  const lampMap = fairyLamp();
   const blocks: ReturnType<typeof festivalBlock>[] = [];
-  for(let z=-35;z<FINISH_Z+70;z+=78){
-    const block=festivalBlock(z,FIELD_HALF,options.lite);scene.add(block.group);blocks.push(block);
+  for (let z = -35; z < FINISH_Z + 70; z += 78) {
+    const block = festivalBlock(z, FIELD_HALF, options.lite, lampMap);
+    scene.add(block.group);
+    blocks.push(block);
   }
-  const ornamentGeo=new THREE.OctahedronGeometry(.24);
-  const ornamentMat=basic(0xffffff);
-  const ornamentMatrix=new THREE.Matrix4();
-  function dressTree(tree: THREE.Object3D){
-    const n=options.lite?7:15, jewels=new THREE.InstancedMesh(ornamentGeo,ornamentMat,n);
-    for(let i=0;i<n;i++){
-      const tier=i%3,t=(i+.5)/n,a=i*2.4,r=[1.64,1.3,.91][tier];
-      ornamentMatrix.makeTranslation(r*Math.cos(a),1.03+t*.22+tier*1.98,r*Math.sin(a));
-      jewels.setMatrixAt(i,ornamentMatrix);jewels.setColorAt(i,new THREE.Color([0xffbb82,0xf07690,0x9ef5e6][i%3]));
+  const ornamentGeo = new THREE.OctahedronGeometry(0.24);
+  const ornamentMat = basic(0xffffff);
+  const ornamentMatrix = new THREE.Matrix4();
+  function dressTree(tree: THREE.Object3D) {
+    const n = options.lite ? 7 : 15,
+      jewels = new THREE.InstancedMesh(ornamentGeo, ornamentMat, n);
+    for (let i = 0; i < n; i++) {
+      const tier = i % 3,
+        t = (i + 0.5) / n,
+        a = i * 2.4,
+        r = [1.64, 1.3, 0.91][tier];
+      ornamentMatrix.makeTranslation(r * Math.cos(a), 1.03 + t * 0.22 + tier * 1.98, r * Math.sin(a));
+      jewels.setMatrixAt(i, ornamentMatrix);
+      jewels.setColorAt(i, new THREE.Color([0xffbb82, 0xf07690, 0x9ef5e6][i % 3]));
     }
     tree.add(jewels);
   }
@@ -348,25 +408,58 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   });
 
   // とどけ先の家(光る輪の帯と星つき)
-  const outline=new THREE.Shape();
-  for(let i=0;i<10;i++){
-    const a=Math.PI/2+i*Math.PI/5,rad=i%2?.46:1;
-    if(i===0)outline.moveTo(Math.cos(a)*rad,Math.sin(a)*rad);else outline.lineTo(Math.cos(a)*rad,Math.sin(a)*rad);
+  const outline = new THREE.Shape();
+  for (let i = 0; i < 10; i++) {
+    const a = Math.PI / 2 + (i * Math.PI) / 5,
+      rad = i % 2 ? 0.46 : 1;
+    if (i === 0) outline.moveTo(Math.cos(a) * rad, Math.sin(a) * rad);
+    else outline.lineTo(Math.cos(a) * rad, Math.sin(a) * rad);
   }
   outline.closePath();
-  const starShape=new THREE.ShapeGeometry(outline);
-  const starMat = basic(0xffdb64);starMat.side=THREE.DoubleSide;
+  const starShape = new THREE.ShapeGeometry(outline);
+  const starMat = basic(0xffdb64);
+  starMat.side = THREE.DoubleSide;
   const goodBand = new THREE.RingGeometry(PERFECT_R, GOOD_R, 48);
   const perfectBand = new THREE.RingGeometry(HOUSE_R, PERFECT_R, 48);
   const outerLine = new THREE.RingGeometry(GOOD_R - 0.28, GOOD_R, 56);
   const innerLine = new THREE.RingGeometry(PERFECT_R - 0.28, PERFECT_R, 56);
-  const goodBandMat = new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.14, depthWrite: false });
-  const perfectBandMat = new THREE.MeshBasicMaterial({ color: 0xffe9a0, transparent: true, opacity: 0.34, depthWrite: false });
-  const outerLineMat = new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.55, depthWrite: false });
-  const innerLineMat = new THREE.MeshBasicMaterial({ color: 0xfff3b0, transparent: true, opacity: 0.85, depthWrite: false });
+  const goodBandMat = new THREE.MeshBasicMaterial({
+    color: 0xf2ab41,
+    transparent: true,
+    opacity: 0.19,
+    depthWrite: false,
+  });
+  const perfectBandMat = new THREE.MeshBasicMaterial({
+    color: 0xffce63,
+    transparent: true,
+    opacity: 0.39,
+    depthWrite: false,
+  });
+  const outerLineMat = new THREE.MeshBasicMaterial({
+    color: 0xffba40,
+    transparent: true,
+    opacity: 0.88,
+    depthWrite: false,
+  });
+  const innerLineMat = new THREE.MeshBasicMaterial({
+    color: 0xffb83c,
+    transparent: true,
+    opacity: 0.95,
+    depthWrite: false,
+  });
   const roofPresentGeo = new THREE.BoxGeometry(0.9, 0.9, 0.9);
   const roofPresentMats = [mat(0xd8353a), mat(0x2f9a5a), mat(0x3a74d8)];
-  type TargetView = { windows:THREE.Group; house: THREE.Group; star: THREE.Mesh; pad: THREE.Group; outer: THREE.Mesh; roof: THREE.Mesh; top: THREE.Vector3; x: number; z: number };
+  type TargetView = {
+    windows: THREE.Group;
+    house: THREE.Group;
+    star: THREE.Mesh;
+    pad: THREE.Group;
+    outer: THREE.Mesh;
+    roof: THREE.Mesh;
+    top: THREE.Vector3;
+    x: number;
+    z: number;
+  };
   const targetViews: TargetView[] = state0.targets.map((t, i) => {
     const house = makeHouse(i + 2, true);
     house.position.set(t.x, 0, -t.z);
@@ -393,11 +486,14 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     pad.position.set(t.x, 0, -t.z);
     scene.add(pad);
     const roof = new THREE.Mesh(roofPresentGeo, roofPresentMats[i % roofPresentMats.length]);
-    roof.position.set(t.x+1.38,6.4,-t.z+.72);
-    const sash=new THREE.Mesh(new THREE.BoxGeometry(.21,.94,.94),starMat);roof.add(sash);
-    const windows=new THREE.Group();
-    for(const dx of [-1.24,1.15]){
-      const w=new THREE.Mesh(winGeo,winMat);w.position.set(dx,1.68,2.515);windows.add(w);
+    roof.position.set(t.x + 1.38, 6.4, -t.z + 0.72);
+    const sash = new THREE.Mesh(new THREE.BoxGeometry(0.21, 0.94, 0.94), starMat);
+    roof.add(sash);
+    const windows = new THREE.Group();
+    for (const dx of [-1.24, 1.15]) {
+      const w = new THREE.Mesh(winGeo, winMat);
+      w.position.set(dx, 1.68, 2.515);
+      windows.add(w);
     }
     house.add(windows);
     roof.visible = false;
@@ -423,7 +519,8 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       nose.rotation.x = Math.PI / 2;
       nose.position.set(0, 3.15, 0.55);
       const hat = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.42, 0.55, 10), coal);
-      hat.name='hat';hat.position.y = 3.75;
+      hat.name = "hat";
+      hat.position.y = 3.75;
       g.add(a, b, c, nose, hat);
     } else if (kind === "drift") {
       const d = new THREE.Mesh(new THREE.SphereGeometry(1.3, 12, 8), matSnow);
@@ -440,7 +537,12 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       const nose = new THREE.Mesh(new THREE.SphereGeometry(0.17, 8, 6), basic(0xff3b3b));
       nose.position.set(0, 2.05, 1.5);
       g.add(body, head, nose);
-      for (const [lx, lz] of [[-0.3, -0.6], [0.3, -0.6], [-0.3, 0.6], [0.3, 0.6]]) {
+      for (const [lx, lz] of [
+        [-0.3, -0.6],
+        [0.3, -0.6],
+        [-0.3, 0.6],
+        [0.3, 0.6],
+      ]) {
         const leg = new THREE.Mesh(new THREE.BoxGeometry(0.16, 1.1, 0.16), brown);
         leg.position.set(lx, 0.55, lz);
         g.add(leg);
@@ -463,12 +565,25 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   });
 
   // ゴール: 光る線(真ん中の太い帯はツリーのボーナスの範囲)と、遠くからも光って見える大きなツリー
-  const lineMat = new THREE.MeshBasicMaterial({ color: 0xfff1a0, transparent: true, opacity: 0.7, depthWrite: false });
+  const lineMat = new THREE.MeshBasicMaterial({
+    color: 0xfff1a0,
+    transparent: true,
+    opacity: 0.7,
+    depthWrite: false,
+  });
   const finishLine = new THREE.Mesh(new THREE.PlaneGeometry(FIELD_HALF * 2, 1.2), lineMat);
   finishLine.rotation.x = -Math.PI / 2;
   finishLine.position.set(0, 0.07, -FINISH_Z);
   scene.add(finishLine);
-  const bonusZone = new THREE.Mesh(new THREE.PlaneGeometry(TREE_R * 2, 9), new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.32, depthWrite: false }));
+  const bonusZone = new THREE.Mesh(
+    new THREE.PlaneGeometry(TREE_R * 2, 9),
+    new THREE.MeshBasicMaterial({
+      color: 0xffd45a,
+      transparent: true,
+      opacity: 0.32,
+      depthWrite: false,
+    }),
+  );
   bonusZone.rotation.x = -Math.PI / 2;
   bonusZone.position.set(0, 0.06, -(FINISH_Z + 3));
   scene.add(bonusZone);
@@ -480,17 +595,23 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   finish.position.set(0, 0, -TREE_Z);
   const bigStarMat = basic(0xfff1a0);
   bigStarMat.fog = false;
-  const bigStar=new THREE.Mesh(new THREE.OctahedronGeometry(.64),bigStarMat);
-  bigStar.position.y=7.35;finish.add(bigStar);
+  const bigStar = new THREE.Mesh(new THREE.OctahedronGeometry(0.64), bigStarMat);
+  bigStar.position.y = 7.35;
+  finish.add(bigStar);
   scene.add(finish);
-  const garlandMat=basic(0xffffff);garlandMat.fog=false;
-  const jewelCount=options.lite?36:72;
-  const jewels=new THREE.InstancedMesh(new THREE.OctahedronGeometry(.16),garlandMat,jewelCount);
-  for(let i=0;i<jewelCount;i++){
-    const tier=i%3,t=(Math.floor(i/3)+.5)/(jewelCount/3),a=t*8+2*tier;
-    const h=t*.75+.2,r=[2,1.6,1.1][tier]*(1-h/[3,2.6,2.2][tier])+.08;
-    ornamentMatrix.makeTranslation(Math.cos(a)*r,[.5,2.6,4.7][tier]+h,Math.sin(a)*r);
-    jewels.setMatrixAt(i,ornamentMatrix);jewels.setColorAt(i,new THREE.Color([0xff617d,0xffdc87,0x8afbe2,0xffaae1][i%4]));
+  const garlandMat = basic(0xffffff);
+  garlandMat.fog = false;
+  const jewelCount = options.lite ? 36 : 72;
+  const jewels = new THREE.InstancedMesh(new THREE.OctahedronGeometry(0.16), garlandMat, jewelCount);
+  for (let i = 0; i < jewelCount; i++) {
+    const tier = i % 3,
+      t = (Math.floor(i / 3) + 0.5) / (jewelCount / 3),
+      a = t * 8 + 2 * tier;
+    const h = t * 0.75 + 0.2,
+      r = [2, 1.6, 1.1][tier] * (1 - h / [3, 2.6, 2.2][tier]) + 0.08;
+    ornamentMatrix.makeTranslation(Math.cos(a) * r, [0.5, 2.6, 4.7][tier] + h, Math.sin(a) * r);
+    jewels.setMatrixAt(i, ornamentMatrix);
+    jewels.setColorAt(i, new THREE.Color([0xff617d, 0xffdc87, 0x8afbe2, 0xffaae1][i % 4]));
   }
   finish.add(jewels);
 
@@ -502,7 +623,11 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     tex.colorSpace = THREE.SRGBColorSpace;
     textures[pose] = tex;
   });
-  const spriteMat = new THREE.SpriteMaterial({ map: textures.straight, transparent: true, depthWrite: false });
+  const spriteMat = new THREE.SpriteMaterial({
+    map: textures.straight,
+    transparent: true,
+    depthWrite: false,
+  });
   const sprite = new THREE.Sprite(spriteMat);
   sprite.center.set(0.5, 0.0);
   const SPRITE_H = 3.6;
@@ -525,7 +650,15 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
   scene.add(sled);
 
-  const shadow = new THREE.Mesh(new THREE.CircleGeometry(1.5, 20), new THREE.MeshBasicMaterial({ color: 0x2a2f66, transparent: true, opacity: 0.35, depthWrite: false }));
+  const shadowMap = softShadow();
+  const shadow = new THREE.Mesh(
+    new THREE.PlaneGeometry(3.65, 3.6),
+    new THREE.MeshBasicMaterial({
+      map: shadowMap,
+      transparent: true,
+      depthWrite: false,
+    }),
+  );
   shadow.rotation.x = -Math.PI / 2;
   shadow.position.y = 0.04;
   shadow.scale.setScalar(0.75);
@@ -535,7 +668,16 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const presentGeo = new THREE.BoxGeometry(0.7, 0.7, 0.7);
   const ribbonGeo = new THREE.BoxGeometry(0.15, 0.73, 0.73);
   const presentMats = [mat(0xd8353a), mat(0x2f9a5a), mat(0x3a74d8)];
-  type Flight = { mesh: THREE.Group; from: THREE.Vector3; to: THREE.Vector3; startMs: number; active: boolean; target:number|null; result:'good'|'perfect'|'miss'; trailAt:number };
+  type Flight = {
+    mesh: THREE.Group;
+    from: THREE.Vector3;
+    to: THREE.Vector3;
+    startMs: number;
+    active: boolean;
+    target: number | null;
+    result: "good" | "perfect" | "miss";
+    trailAt: number;
+  };
   const flights: Flight[] = Array.from({ length: 6 }, (_, i) => {
     const mesh = new THREE.Group();
     const box = new THREE.Mesh(presentGeo, presentMats[i % presentMats.length]);
@@ -545,31 +687,59 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     mesh.add(box, ribbon, ribbon2);
     mesh.visible = false;
     scene.add(mesh);
-    return { mesh, from: new THREE.Vector3(), to: new THREE.Vector3(), startMs: 0, active: false,target:null,result:'miss' as const,trailAt:0 };
+    return {
+      mesh,
+      from: new THREE.Vector3(),
+      to: new THREE.Vector3(),
+      startMs: 0,
+      active: false,
+      target: null,
+      result: "miss" as const,
+      trailAt: 0,
+    };
   });
-  const fx=sleighEffects(scene,options.calm,options.lite);
-  const pulses=targetViews.map(t=>{
-    const wave=new THREE.Mesh(new THREE.RingGeometry(.87,1,30),basic(0xffdc82,.8));
-    wave.rotation.x=-Math.PI/2;wave.position.set(t.x,.12,-t.z);wave.visible=false;scene.add(wave);
-    return {wave,born:-Infinity};
+  const chimneyCount = options.calm ? 3 : options.lite ? 9 : 18;
+  const smoke = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), basic(0xfff4ef, 0.4), chimneyCount);
+  smoke.material.depthWrite = false;
+  smoke.frustumCulled = false;
+  scene.add(smoke);
+  const smokeShape = new THREE.Object3D();
+  const chimneys = [...plainHouses.map((p) => p.obj), ...targetViews.map((p) => p.house)];
+  const fx = sleighEffects(scene, options.calm, options.lite);
+  const pulses = targetViews.map((t) => {
+    const wave = new THREE.Mesh(new THREE.RingGeometry(0.87, 1, 30), basic(0xffdc82, 0.8));
+    wave.rotation.x = -Math.PI / 2;
+    wave.position.set(t.x, 0.12, -t.z);
+    wave.visible = false;
+    scene.add(wave);
+    return { wave, born: -Infinity };
   });
-  const loose=Array.from({length:2},(_,i)=>{
-    const mesh=new THREE.Mesh(presentGeo,presentMats[i]);
-    mesh.add(new THREE.Mesh(ribbonGeo,starMat));mesh.visible=false;scene.add(mesh);return mesh;
+  const loose = Array.from({ length: 2 }, (_, i) => {
+    const mesh = new THREE.Mesh(presentGeo, presentMats[i]);
+    mesh.add(new THREE.Mesh(ribbonGeo, starMat));
+    mesh.visible = false;
+    scene.add(mesh);
+    return mesh;
   });
-  const birds=Array.from({length:3},()=>{
-    const m=new THREE.Mesh(starShape,starMat);m.visible=false;scene.add(m);return m;
+  const birds = Array.from({ length: 3 }, () => {
+    const m = new THREE.Mesh(starShape, starMat);
+    m.visible = false;
+    scene.add(m);
+    return m;
   });
-  const hitTimes=state0.obstacles.map(()=>-Infinity);
-  let impactX=0,impactZ=0;
-  let previousX=state0.x,previousZ=state0.z,speed=0,dodgeAt=state0.lastDodgeAtMs;
+  const hitTimes = state0.obstacles.map(() => -Infinity);
+  let impactX = 0,
+    impactZ = 0;
+  let previousX = state0.x,
+    previousZ = state0.z,
+    speed = 0,
+    dodgeAt = state0.lastDodgeAtMs;
   // ---- 毎コマの更新 ----
   let camHeading = 0;
   let visHeading = 0;
   let lastThrowId = 0;
   let lastHitCount = 0;
   let bumpUntil = 0;
-
 
   function resize() {
     const w = container.clientWidth || 1;
@@ -582,7 +752,8 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
   resize();
 
-  const near = (x: number, z: number, sx: number, sz: number) => (x - sx) * (x - sx) + (z - sz) * (z - sz) < VISIBLE_RADIUS * VISIBLE_RADIUS;
+  const near = (x: number, z: number, sx: number, sz: number) =>
+    (x - sx) * (x - sx) + (z - sz) * (z - sz) < VISIBLE_RADIUS * VISIBLE_RADIUS;
 
   function update(state: SantaState, nowMs: number, dtMs: number) {
     const dt = Math.min(dtMs, 100) / 1000;
@@ -593,51 +764,72 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     if (state.hitCount > lastHitCount) {
       lastHitCount = state.hitCount;
       bumpUntil = nowMs + 700;
-      impactX=x;impactZ=z;
-      fx.puff(x,.35,-z+1,14);
-      const bumped=state.houses.concat(state.targets).find(h=>Math.hypot(h.x-x,h.z-z)<HOUSE_R+1.2);
-      if(bumped)fx.puff(bumped.x,4.7,-bumped.z,9);
-
+      impactX = x;
+      impactZ = z;
+      fx.puff(x, 0.35, -z + 1, 14);
+      const bumped = state.houses.concat(state.targets).find((h) => Math.hypot(h.x - x, h.z - z) < HOUSE_R + 1.2);
+      if (bumped) fx.puff(bumped.x, 4.7, -bumped.z, 9);
     }
 
     const bumping = nowMs < bumpUntil;
     const throwing = state.lastThrow !== null && nowMs - throwStartMs < 280;
 
     // スプラ: 曲がっている間と、向きが変わっている間は、左右の絵にする
-    const measured=dt>0?Math.min(22,Math.hypot(x-previousX,z-previousZ)/dt):0;
-    speed+=(measured-speed)*Math.min(1,dt*5);previousX=x;previousZ=z;
-    const bumpProgress=1-(bumpUntil-nowMs)/700;
-    const bob=options.calm?0:Math.sin(nowMs/145)*.042*Math.min(1,speed/10);
-    const hop = bumping && !options.calm ? Math.sin(bumpProgress*Math.PI)*.76 : 0;
-    sprite.position.set(x, 0.5 + bob + hop, -z);
+    const measured = dt > 0 ? Math.min(22, Math.hypot(x - previousX, z - previousZ) / dt) : 0;
+    speed += (measured - speed) * Math.min(1, dt * 5);
+    previousX = x;
+    previousZ = z;
+    const bumpProgress = 1 - (bumpUntil - nowMs) / 700;
+    const bob = options.calm ? 0 : Math.sin(nowMs / 145) * 0.042 * Math.min(1, speed / 10);
+    const hop = bumping && !options.calm ? Math.sin(bumpProgress * Math.PI) * 0.76 : 0;
+    sprite.position.set(x, 0.16 + bob + hop, -z);
     sled.position.set(x, 0, -z);
     shadow.position.set(x, 0.04, -z);
     sled.rotation.y = -visHeading;
     const lean = state.steer !== 0 ? state.steer : visHeading < -0.12 ? -1 : visHeading > 0.12 ? 1 : 0;
     const pose: SledPose = bumping ? "bump" : throwing ? "throw" : lean < 0 ? "left" : lean > 0 ? "right" : "straight";
     if (spriteMat.map !== textures[pose]) spriteMat.map = textures[pose];
-    const throwAge=nowMs-throwStartMs;
-    const squash=options.calm?0:throwAge>=0&&throwAge<WINDUP_MS?-.09*Math.sin(Math.PI*throwAge/WINDUP_MS):
-      throwAge>=WINDUP_MS&&throwAge<310?.09*Math.sin(Math.PI*(throwAge-WINDUP_MS)/(310-WINDUP_MS)):0;
-    sprite.scale.set((pose==="throw"?throwSide:1)*SPRITE_H*SLED_ART_ASPECT*(1-squash),SPRITE_H*(1+squash),1);
-    spriteMat.rotation=options.calm?0:-state.steer*.085-visHeading*.065+(bumping?Math.sin(bumpProgress*Math.PI*3)*(1-bumpProgress)*.45:0);
-    spriteMat.opacity=1-.22*THREE.MathUtils.clamp(state.invincibleMs/450,0,1);
-    if(dodgeAt!==state.lastDodgeAtMs){dodgeAt=state.lastDodgeAtMs;fx.puff(x,.25,-z+1,5);}
-    loose.forEach((m,i)=>{
-      m.visible=bumping&&!options.calm;
-      if(m.visible){const p=bumpProgress;
-        m.position.set(impactX+(i?1:-1)*(1+p*1.5),.36+Math.sin(p*Math.PI)*(i?1.5:2.1),-impactZ+1+p);
-        m.rotation.set(p*3,0,p*(i?3:-3));m.scale.setScalar(Math.min(1,(1-p)*5));
+    const throwAge = nowMs - throwStartMs;
+    const squash = options.calm
+      ? 0
+      : throwAge >= 0 && throwAge < WINDUP_MS
+        ? -0.09 * Math.sin((Math.PI * throwAge) / WINDUP_MS)
+        : throwAge >= WINDUP_MS && throwAge < 310
+          ? 0.09 * Math.sin((Math.PI * (throwAge - WINDUP_MS)) / (310 - WINDUP_MS))
+          : 0;
+    sprite.scale.set((pose === "throw" ? throwSide : 1) * SPRITE_H * SLED_ART_ASPECT * (1 - squash), SPRITE_H * (1 + squash), 1);
+    spriteMat.rotation = options.calm
+      ? 0
+      : -state.steer * 0.085 - visHeading * 0.065 + (bumping ? Math.sin(bumpProgress * Math.PI * 3) * (1 - bumpProgress) * 0.45 : 0);
+    spriteMat.opacity = 1 - 0.22 * THREE.MathUtils.clamp(state.invincibleMs / 450, 0, 1);
+    if (dodgeAt !== state.lastDodgeAtMs) {
+      dodgeAt = state.lastDodgeAtMs;
+      fx.puff(x, 0.25, -z + 1, 5);
+    }
+    loose.forEach((m, i) => {
+      m.visible = bumping && !options.calm;
+      if (m.visible) {
+        const p = bumpProgress;
+        m.position.set(impactX + (i ? 1 : -1) * (1 + p * 1.5), 0.36 + Math.sin(p * Math.PI) * (i ? 1.5 : 2.1), -impactZ + 1 + p);
+        m.rotation.set(p * 3, 0, p * (i ? 3 : -3));
+        m.scale.setScalar(Math.min(1, (1 - p) * 5));
       }
     });
-    birds.forEach((m,i)=>{
-      m.visible=bumping&&!options.calm;
-      if(m.visible){const a=bumpProgress*5+i*2.094;
-        m.position.set(x+Math.cos(a)*.73,4.65+hop+Math.sin(a)*.14,-z);m.scale.setScalar(.16);m.quaternion.copy(camera.quaternion);}
+    birds.forEach((m, i) => {
+      m.visible = bumping && !options.calm;
+      if (m.visible) {
+        const a = bumpProgress * 5 + i * 2.094;
+        m.position.set(x + Math.cos(a) * 0.73, 4.65 + hop + Math.sin(a) * 0.14, -z);
+        m.scale.setScalar(0.16);
+        m.quaternion.copy(camera.quaternion);
+      }
     });
-    fx.ride(x,-z,visHeading,state.steer,speed,dt);
-    const wanted=(camera.aspect<.7?66:58)+(options.calm?0:speed*.12);
-    if(Math.abs(camera.fov-wanted)>.035){camera.fov+=(wanted-camera.fov)*Math.min(1,dt*5);camera.updateProjectionMatrix();}
+    fx.ride(x, -z, visHeading, state.steer, speed, dt);
+    const wanted = (camera.aspect < 0.7 ? 66 : 58) + (options.calm ? 0 : speed * 0.12);
+    if (Math.abs(camera.fov - wanted) > 0.035) {
+      camera.fov += (wanted - camera.fov) * Math.min(1, dt * 5);
+      camera.updateProjectionMatrix();
+    }
 
     // なげた
     if (state.lastThrow && state.lastThrow.id !== lastThrowId) {
@@ -646,23 +838,25 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       throwSide = state.lastThrow.rel;
       const f = flights.find((q) => !q.active) ?? flights[0];
       f.from.set(state.lastThrow.fromX, 2.1, -state.lastThrow.fromZ);
-      f.result=state.lastThrow.result;f.target=state.lastThrow.targetIndex;f.trailAt=nowMs;
+      f.result = state.lastThrow.result;
+      f.target = state.lastThrow.targetIndex;
+      f.trailAt = nowMs;
       const t = state.lastThrow.targetIndex !== null ? targetViews[state.lastThrow.targetIndex] : null;
-      if (t && f.result!=='miss') f.to.copy(t.roof.position);
+      if (t && f.result !== "miss") f.to.copy(t.roof.position);
       else f.to.set(state.lastThrow.toX, 0.3, -state.lastThrow.toZ);
       f.startMs = nowMs + WINDUP_MS;
       f.active = true;
       f.mesh.visible = true;
-      f.mesh.visible=false;
+      f.mesh.visible = false;
     }
     for (const f of flights) {
       if (!f.active) continue;
       const p = (nowMs - f.startMs) / PRESENT_FLIGHT_MS;
-      if(p<0)continue;
-      f.mesh.visible=true;
+      if (p < 0) continue;
+      f.mesh.visible = true;
       if (p >= 1) {
-        fx.puff(f.to.x,f.to.y,f.to.z,f.result==='perfect'?27:f.result==='good'?10:5,f.result!=='miss');
-        if(f.result==='perfect'&&f.target!==null)pulses[f.target].born=nowMs;
+        fx.puff(f.to.x, f.to.y, f.to.z, f.result === "perfect" ? 27 : f.result === "good" ? 10 : 5, f.result !== "miss");
+        if (f.result === "perfect" && f.target !== null) pulses[f.target].born = nowMs;
         f.active = false;
         f.mesh.visible = false;
         continue;
@@ -671,12 +865,18 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       f.mesh.position.y += Math.sin(p * Math.PI) * 3.2;
       f.mesh.rotation.x = p * 9;
       f.mesh.rotation.z = p * 5;
-      if(!options.calm&&nowMs-f.trailAt>(options.lite?75:43)){fx.glitter(f.mesh.position.x,f.mesh.position.y,f.mesh.position.z);f.trailAt=nowMs;}
+      if (!options.calm && nowMs - f.trailAt > (options.lite ? 75 : 43)) {
+        fx.glitter(f.mesh.position.x, f.mesh.position.y, f.mesh.position.z);
+        f.trailAt = nowMs;
+      }
     }
-    for(const {wave,born} of pulses){
-      const progress=(nowMs-born)/600;
-      wave.visible=!options.calm&&progress<1;
-      if(wave.visible){wave.scale.setScalar(3+progress*4);wave.material.opacity=.7*(1-progress);}
+    for (const { wave, born } of pulses) {
+      const progress = (nowMs - born) / 600;
+      wave.visible = !options.calm && progress < 1;
+      if (wave.visible) {
+        wave.scale.setScalar(3 + progress * 4);
+        wave.material.opacity = 0.7 * (1 - progress);
+      }
     }
     // カメラ(スプラの向きの真後ろ・少し上。向きのかわりをゆっくり追う)
     const forwardX = Math.sin(camHeading);
@@ -684,15 +884,33 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     camera.position.set(x - forwardX * 8.2, 4.3, -z + fz * 8.2);
     camera.lookAt(x + forwardX * 14, 1.7, -z - fz * 14);
 
+    let plume = 0;
+    for (let i = 0; i < chimneys.length && plume < chimneyCount; i++) {
+      const home = chimneys[i];
+      if (Math.abs(home.position.z + z) > 72 || Math.abs(home.position.x - x) > 52) continue;
+      for (let k = 0; k < (options.calm ? 1 : 3) && plume < chimneyCount; k++) {
+        const progress = (i * 0.381 + k / 3 + (options.calm ? 0 : nowMs * 0.00029)) % 1;
+        smokeShape.position.set(1.2, 5.9, 0.6);
+        home.localToWorld(smokeShape.position);
+        smokeShape.position.x += progress * 0.9;
+        smokeShape.position.y += progress * 2.1;
+        smokeShape.scale.setScalar(0.42 * Math.sin(Math.PI * progress));
+        smokeShape.updateMatrix();
+        smoke.setMatrixAt(plume++, smokeShape.matrix);
+      }
+    }
+    smoke.count = plume;
+    smoke.instanceMatrix.needsUpdate = true;
     // 地面・空・雪は、カメラについてくる
     ground.position.set(x, 0, -z);
-    snowMap.offset.set(x/20,z/20);
+    snowMap.offset.set(x / 20, z / 20);
     sky.position.set(camera.position.x, 0, camera.position.z);
     stars.position.copy(camera.position);
     aurora.position.set(x, 95, -z - 230);
     auroraMat.uniforms.t.value = options.calm ? 0 : nowMs / 1000;
-    for(const b of blocks){b.group.visible=Math.abs(z+b.group.position.z-35)<165;
-      if(b.group.visible&&!options.calm)b.bulbMat.color.setScalar(.94+.06*Math.sin(nowMs/900+b.group.position.z*.17));
+    for (const b of blocks) {
+      b.group.visible = Math.abs(z + b.group.position.z - 35) < 165;
+      if (b.group.visible && !options.calm) b.bulbMat.color.setScalar(0.94 + 0.06 * Math.sin(nowMs / 900 + b.group.position.z * 0.17));
     }
     for (const halo of halos) halo.quaternion.copy(camera.quaternion);
 
@@ -704,34 +922,52 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       const open = result === null;
       const visible = near(tv.x, tv.z, x, z);
       tv.house.visible = visible;
-      const delivered=(result==='perfect'||result==='good')&&!flights.some(f=>f.active&&f.target===i);
-      tv.windows.visible=delivered;
+      const delivered = (result === "perfect" || result === "good") && !flights.some((f) => f.active && f.target === i);
+      tv.windows.visible = delivered;
       tv.pad.visible = visible && open;
       tv.star.visible = visible && open;
-      tv.roof.visible=visible&&delivered;
+      tv.roof.visible = visible && delivered;
       if (visible && open) {
         tv.outer.scale.setScalar(1);
-        tv.star.position.set(tv.x, tv.top.y + 2.4 + (options.calm?0:Math.sin(nowMs / 440 + i) * 0.18), -tv.z);
+        tv.star.position.set(tv.x, tv.top.y + 2.4 + (options.calm ? 0 : Math.sin(nowMs / 440 + i) * 0.18), -tv.z);
         tv.star.quaternion.copy(camera.quaternion);
       }
     });
     obstacleViews.forEach((g, i) => {
       const o = state.obstacles[i];
       g.visible = near(o.x, o.z, x, z);
-      if(o.hit&&hitTimes[i]===-Infinity){hitTimes[i]=nowMs;if(o.kind==='drift')fx.puff(o.x,1,-o.z,18);}
-      const p=(nowMs-hitTimes[i])/700;
-      if(o.hit&&p<=1&&!options.calm){
-        const bounce=Math.sin(p*Math.PI);
-        if(o.kind==='reindeer')g.position.y=bounce*1.1;
-        if(o.kind==='tree')g.rotation.z=Math.sin(p*Math.PI*3)*(1-p)*.42;
-        if(o.kind==='snowman'){const hat=g.getObjectByName('hat');if(hat){hat.position.y=3.75+bounce*1.7;hat.rotation.z=bounce*.58;}}
-        if(o.kind==='drift')g.scale.y=1-bounce*.24;
-      }else if(o.hit){g.position.y=0;g.rotation.z=0;g.scale.y=1;const hat=g.getObjectByName('hat');if(hat){hat.position.y=3.75;hat.rotation.z=0;}}
+      if (o.hit && hitTimes[i] === -Infinity) {
+        hitTimes[i] = nowMs;
+        if (o.kind === "drift") fx.puff(o.x, 1, -o.z, 18);
+      }
+      const p = (nowMs - hitTimes[i]) / 700;
+      if (o.hit && p <= 1 && !options.calm) {
+        const bounce = Math.sin(p * Math.PI);
+        if (o.kind === "reindeer") g.position.y = bounce * 1.1;
+        if (o.kind === "tree") g.rotation.z = Math.sin(p * Math.PI * 3) * (1 - p) * 0.42;
+        if (o.kind === "snowman") {
+          const hat = g.getObjectByName("hat");
+          if (hat) {
+            hat.position.y = 3.75 + bounce * 1.7;
+            hat.rotation.z = bounce * 0.58;
+          }
+        }
+        if (o.kind === "drift") g.scale.y = 1 - bounce * 0.24;
+      } else if (o.hit) {
+        g.position.y = 0;
+        g.rotation.z = 0;
+        g.scale.y = 1;
+        const hat = g.getObjectByName("hat");
+        if (hat) {
+          hat.position.y = 3.75;
+          hat.rotation.z = 0;
+        }
+      }
     });
-    const warmth=state.reachedGoal?1:THREE.MathUtils.clamp(1-(FINISH_Z-z)/240,0,.84);
-    garlandMat.color.setScalar(.53+warmth*.85);
-    finishTreeMat.emissive.setRGB(.018+warmth*.08,.05+warmth*.16,.06+warmth*.12);
-    bigStar.scale.setScalar(1+warmth*.32);
+    const warmth = state.reachedGoal ? 1 : THREE.MathUtils.clamp(1 - (FINISH_Z - z) / 240, 0, 0.84);
+    garlandMat.color.setScalar(0.53 + warmth * 0.85);
+    finishTreeMat.emissive.setRGB(0.018 + warmth * 0.08, 0.05 + warmth * 0.16, 0.06 + warmth * 0.12);
+    bigStar.scale.setScalar(1 + warmth * 0.32);
 
     // 雪(スプラのまわりで、落ちながらぐるぐる使い回す)
     const arr = snowGeo.attributes.position.array as Float32Array;
@@ -761,9 +997,9 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   let throwStartMs = -9999;
   let throwSide: -1 | 1 = 1;
 
-
   function dispose() {
     scene.traverse((obj) => {
+      if (obj instanceof THREE.InstancedMesh) obj.dispose();
       const mesh = obj as THREE.Mesh;
       if (mesh.geometry) mesh.geometry.dispose();
       const m = mesh.material as THREE.Material | THREE.Material[] | undefined;
@@ -771,7 +1007,12 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       else m?.dispose();
     });
     Object.values(textures).forEach((t) => t.dispose());
-    haloTex.dispose();snowMap.dispose();skyline.dispose();facadeMaps.forEach(t=>t.dispose());
+    shadowMap.dispose();
+    lampMap.dispose();
+    haloTex.dispose();
+    snowMap.dispose();
+    skyline.dispose();
+    facadeMaps.forEach((t) => t.dispose());
     renderer.dispose();
     renderer.domElement.remove();
   }
