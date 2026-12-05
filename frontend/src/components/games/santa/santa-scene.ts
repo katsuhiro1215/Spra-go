@@ -1,20 +1,18 @@
 import * as THREE from "three";
 
-import { buildCourse, END_Z, GOOD_W, PERFECT_W, type ObstacleKind, type SantaState } from "./santa-engine";
+import { FIELD_HALF, FINISH_Z, HOUSE_R, GOOD_R, PERFECT_R, TREE_R, type ObstacleKind, type SantaState } from "./santa-engine";
 import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./santa-assets";
 
 /**
- * サンタ便の3Dの場面(docs/design/2026-12-05-spru-santa-design.md 5章)。
- * エンジンの状態を受け取って、物の位置を写すだけ。z(道の上の位置)は、Three.js では -z 方向に進む。
- * 物はほぼ全部コードで作る(箱・円すい・球。ローポリ)。道の全体に物を置いておき、近いものだけ表示する
+ * サンタ便の3Dの場面(docs/design/2026-12-05-spru-santa-design.md 第2版 5章)。
+ * エンジンの状態を受け取って、物の位置を写すだけ。エンジンの (x, z) は、Three.js では (x, -z) に置く(坂を下るほど -z)。
+ * 物はほぼ全部コードで作る(箱・円すい・球。ローポリ)。広場の全体に物を置いておき、近いものだけ表示する
  */
-export const LANE_X = 2.4;
-const ROAD_HALF = 4.6;
 const DECOR_STEP = 15;
-const VISIBLE_AHEAD = 120;
-const VISIBLE_BEHIND = 25;
+const VISIBLE_RADIUS = 150;
 const FOG_COLOR = 0x2b2466;
 const PRESENT_FLIGHT_MS = 480;
+const TREE_Z = FINISH_Z + 28;
 
 export type SantaScene = {
   update: (state: SantaState, nowMs: number, dtMs: number) => void;
@@ -45,37 +43,18 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
 
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(FOG_COLOR);
-  scene.fog = new THREE.Fog(FOG_COLOR, 45, 135);
-  const camera = new THREE.PerspectiveCamera(58, 1, 0.1, 400);
+  scene.fog = new THREE.Fog(FOG_COLOR, 55, 160);
+  const camera = new THREE.PerspectiveCamera(58, 1, 0.1, 700);
 
   scene.add(new THREE.AmbientLight(0x8d86d8, 1.25));
   const moon = new THREE.DirectionalLight(0xcfd8ff, 1.5);
   moon.position.set(-18, 30, 10);
   scene.add(moon);
 
-  // 地面と道(カメラについてくる)
-  const ground = new THREE.Mesh(new THREE.PlaneGeometry(500, 500), mat(0xdfe8ff));
+  // 地面(カメラについてくる広い雪原)
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(900, 900), mat(0xdfe8ff));
   ground.rotation.x = -Math.PI / 2;
   scene.add(ground);
-  const road = new THREE.Mesh(new THREE.PlaneGeometry(ROAD_HALF * 2, 500), mat(0xb9c4ee));
-  road.rotation.x = -Math.PI / 2;
-  road.position.y = 0.02;
-  scene.add(road);
-
-  // 道のしるし(流れて見える点線)
-  const dashGeo = new THREE.BoxGeometry(0.16, 0.02, 2.4);
-  const dashMat = basic(0xf4f7ff, 0.75);
-  const DASH_SPACING = 7;
-  const DASH_COUNT = 28;
-  const dashes: THREE.Mesh[] = [];
-  for (const x of [-LANE_X / 2 - 0.0, LANE_X / 2]) {
-    for (let i = 0; i < DASH_COUNT; i += 1) {
-      const m = new THREE.Mesh(dashGeo, dashMat);
-      m.position.set(x, 0.05, 0);
-      scene.add(m);
-      dashes.push(m);
-    }
-  }
 
   // 空: グラデーションの大きな球 + 星 + オーロラ
   const sky = new THREE.Mesh(
@@ -116,16 +95,16 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     fragmentShader:
       "varying vec2 uv2; uniform float t; void main(){ float band = sin(uv2.x*14.0 + t*0.6) * 0.5 + sin(uv2.x*5.0 - t*0.4) * 0.5; float fade = smoothstep(0.0,0.25,uv2.y) * (1.0 - smoothstep(0.55,1.0,uv2.y)); float a = fade * (0.28 + 0.22*band); vec3 c = mix(vec3(0.2,1.0,0.6), vec3(0.5,0.4,1.0), uv2.y); gl_FragColor = vec4(c*a, a); }",
   });
-  const aurora = new THREE.Mesh(new THREE.PlaneGeometry(420, 90, 1, 1), auroraMat);
+  const aurora = new THREE.Mesh(new THREE.PlaneGeometry(760, 90, 1, 1), auroraMat);
   aurora.position.set(0, 95, -230);
   scene.add(aurora);
 
   // 雪
   const snowCount = options.calm ? 120 : options.lite ? 320 : 600;
   const snowPos = new Float32Array(snowCount * 3);
-  const SNOW_W = 40;
+  const SNOW_W = 70;
   const SNOW_H = 20;
-  const SNOW_D = 60;
+  const SNOW_D = 70;
   for (let i = 0; i < snowCount; i += 1) {
     snowPos[i * 3] = (hash(i + 11) - 0.5) * SNOW_W;
     snowPos[i * 3 + 1] = hash(i + 77) * SNOW_H;
@@ -172,17 +151,17 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const trunkGeo = new THREE.CylinderGeometry(0.3, 0.4, 1, 6);
   const trunkMat = mat(0x6b4630);
   const tipGeo = new THREE.SphereGeometry(0.28, 8, 6);
-  function makeTree(scale: number): THREE.Group {
+  function makeTree(scale: number, body: THREE.Material = treeMat, tipMaterial: THREE.Material = basic(0xffe9a0)): THREE.Group {
     const g = new THREE.Group();
     const trunk = new THREE.Mesh(trunkGeo, trunkMat);
     trunk.position.y = 0.5;
     g.add(trunk);
     treeGeo.forEach((geo, i) => {
-      const m = new THREE.Mesh(geo, treeMat);
+      const m = new THREE.Mesh(geo, body);
       m.position.y = 2 + i * 1.9;
       g.add(m);
     });
-    const tip = new THREE.Mesh(tipGeo, basic(0xffe9a0));
+    const tip = new THREE.Mesh(tipGeo, tipMaterial);
     tip.position.y = 7.4;
     g.add(tip);
     g.scale.setScalar(scale);
@@ -237,28 +216,52 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const mountainGeo = new THREE.ConeGeometry(30, 38, 5);
   const mountainMat = new THREE.MeshLambertMaterial({ color: 0x3b3a8a });
 
-  // 飾り(道ぞいの家・木・街灯・時計台・山)を、道の全体に置く
+  // 広場のはし: 雪の土手と柵の柱
+  const bankLen = FINISH_Z + 500;
+  const bankGeo = new THREE.BoxGeometry(3, 1.1, bankLen);
+  const bankMat = mat(0xf4f8ff);
+  for (const side of [-1, 1]) {
+    const bank = new THREE.Mesh(bankGeo, bankMat);
+    bank.position.set(side * (FIELD_HALF + 1.5), 0.55, -(FINISH_Z / 2 + 100));
+    scene.add(bank);
+  }
+  const postGeo = new THREE.CylinderGeometry(0.16, 0.2, 1.6, 6);
+  const postStep = 10;
+  const postCount = Math.ceil((FINISH_Z + 60) / postStep);
+  const posts = new THREE.InstancedMesh(postGeo, mat(0x8a5a36), postCount * 2);
+  const postM = new THREE.Matrix4();
+  for (let i = 0; i < postCount; i += 1) {
+    [-1, 1].forEach((side, k) => {
+      postM.makeTranslation(side * (FIELD_HALF + 0.2), 1.1, -(i * postStep - 30));
+      posts.setMatrixAt(i * 2 + k, postM);
+    });
+  }
+  posts.frustumCulled = false;
+  scene.add(posts);
+
+  // 飾り(広場の外がわの家・木・街灯・時計台・山)を、坂の全体に置く
   type Decor = { obj: THREE.Object3D; z: number };
   const decors: Decor[] = [];
-  const course = buildCourse(state0.seed);
-  const targetSlots = new Set(course.targets.map((t) => Math.round(t.z / DECOR_STEP)));
-  const slots = Math.ceil((END_Z + 60) / DECOR_STEP);
+  const halos: THREE.Object3D[] = [];
+  const slots = Math.ceil((FINISH_Z + 120) / DECOR_STEP);
   for (let i = -3; i < slots; i += 1) {
     for (const side of [-1, 1]) {
       const h = hash(i * 2 + (side > 0 ? 1 : 0) + state0.seed * 0.013);
       const z = i * DECOR_STEP + (hash(i + side * 9) - 0.5) * 4;
-      const skipHouse = targetSlots.has(i) || targetSlots.has(i - 1) || targetSlots.has(i + 1);
       let obj: THREE.Object3D;
-      if (h < 0.34 && !skipHouse) {
+      if (h < 0.34) {
         obj = makeHouse(Math.floor(h * 100), false);
-        obj.position.set(side * (11 + hash(i + 3) * 4), 0, -z);
+        obj.position.set(side * (FIELD_HALF + 9 + hash(i + 3) * 8), 0, -z);
         obj.rotation.y = side > 0 ? -Math.PI / 2 : Math.PI / 2;
-      } else if (h < 0.78 && !skipHouse) {
+      } else if (h < 0.78) {
         obj = makeTree(0.9 + hash(i + 8) * 0.7);
-        obj.position.set(side * (6.6 + hash(i + 20) * 7), 0, -z);
+        obj.position.set(side * (FIELD_HALF + 5 + hash(i + 20) * 14), 0, -z);
       } else {
         obj = makeLamp();
-        obj.position.set(side * 5.6, 0, -z);
+        obj.position.set(side * (FIELD_HALF + 3.6), 0, -z);
+        obj.children.forEach((c) => {
+          if (c.userData.billboard) halos.push(c);
+        });
       }
       scene.add(obj);
       decors.push({ obj, z });
@@ -266,7 +269,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     if (i % 9 === 0 && i > 2) {
       const side = i % 18 === 0 ? 1 : -1;
       const tower = makeTower();
-      tower.position.set(side * 17, 0, -(i * DECOR_STEP));
+      tower.position.set(side * (FIELD_HALF + 24), 0, -(i * DECOR_STEP));
       tower.rotation.y = side > 0 ? -Math.PI / 2 : Math.PI / 2;
       scene.add(tower);
       decors.push({ obj: tower, z: i * DECOR_STEP });
@@ -274,66 +277,75 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     if (i % 6 === 0) {
       const side = i % 12 === 0 ? 1 : -1;
       const m = new THREE.Mesh(mountainGeo, mountainMat);
-      m.position.set(side * (70 + hash(i) * 40), 14, -(i * DECOR_STEP) - 60);
+      m.position.set(side * (FIELD_HALF + 110 + hash(i) * 50), 14, -(i * DECOR_STEP) - 60);
       m.scale.set(1 + hash(i + 4), 0.8 + hash(i + 6) * 0.7, 1);
       scene.add(m);
       decors.push({ obj: m, z: i * DECOR_STEP + 60 });
     }
   }
+  // ゴールのうしろの山
+  for (let k = 0; k < 7; k += 1) {
+    const m = new THREE.Mesh(mountainGeo, mountainMat);
+    m.position.set((k - 3) * 75 + (hash(k + 60) - 0.5) * 20, 14, -(TREE_Z + 110 + hash(k + 70) * 40));
+    m.scale.set(1.3 + hash(k + 4), 1 + hash(k + 6) * 0.8, 1);
+    scene.add(m);
+    decors.push({ obj: m, z: TREE_Z + 110 });
+  }
 
-  // とどけ先の家(光る輪と星つき)
-  const ringGeo = new THREE.TorusGeometry(1.1, 0.14, 8, 28);
-  const ringMat = basic(0xffd45a);
-  const starShape = new THREE.OctahedronGeometry(0.55, 0);
+  // ふつうの家(広場の中。ぶつかる)
+  type Placed = { obj: THREE.Object3D; x: number; z: number };
+  const plainHouses: Placed[] = state0.houses.map((h, i) => {
+    const obj = makeHouse(i + 5, true);
+    obj.position.set(h.x, 0, -h.z);
+    obj.rotation.y = (hash(i + 300) - 0.5) * 0.5;
+    scene.add(obj);
+    return { obj, x: h.x, z: h.z };
+  });
+
+  // とどけ先の家(光る輪の帯と星つき)
+  const starShape = new THREE.OctahedronGeometry(0.7, 0);
   const starMat = basic(0xfff1a0);
-  type TargetView = { house: THREE.Group; ring: THREE.Mesh; star: THREE.Mesh; pad: THREE.Group; chimney: THREE.Vector3; z: number };
-  // 道の上の「なげどころ」の帯: 外の広い帯がグッド、内の明るい帯がパーフェクト。矢じるしが、家のある側
-  const bandWide = new THREE.PlaneGeometry(ROAD_HALF * 2, GOOD_W * 2);
-  const bandInner = new THREE.PlaneGeometry(ROAD_HALF * 2, PERFECT_W * 2);
-  const bandWideMat = new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.16, depthWrite: false });
-  const bandInnerMat = new THREE.MeshBasicMaterial({ color: 0xffe9a0, transparent: true, opacity: 0.42, depthWrite: false });
-  const arrowShape = new THREE.Shape();
-  arrowShape.moveTo(0, -1.4);
-  arrowShape.lineTo(2.2, 0);
-  arrowShape.lineTo(0, 1.4);
-  arrowShape.lineTo(0.6, 0);
-  arrowShape.closePath();
-  const arrowGeo = new THREE.ShapeGeometry(arrowShape);
-  const arrowMat = new THREE.MeshBasicMaterial({ color: 0xfff3b0, transparent: true, opacity: 0.9, depthWrite: false, side: THREE.DoubleSide });
-  const targetViews: TargetView[] = course.targets.map((t, i) => {
+  const goodBand = new THREE.RingGeometry(PERFECT_R, GOOD_R, 48);
+  const perfectBand = new THREE.RingGeometry(HOUSE_R, PERFECT_R, 48);
+  const outerLine = new THREE.RingGeometry(GOOD_R - 0.28, GOOD_R, 56);
+  const innerLine = new THREE.RingGeometry(PERFECT_R - 0.28, PERFECT_R, 56);
+  const goodBandMat = new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.14, depthWrite: false });
+  const perfectBandMat = new THREE.MeshBasicMaterial({ color: 0xffe9a0, transparent: true, opacity: 0.34, depthWrite: false });
+  const outerLineMat = new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.55, depthWrite: false });
+  const innerLineMat = new THREE.MeshBasicMaterial({ color: 0xfff3b0, transparent: true, opacity: 0.85, depthWrite: false });
+  const roofPresentGeo = new THREE.BoxGeometry(0.9, 0.9, 0.9);
+  const roofPresentMats = [mat(0xd8353a), mat(0x2f9a5a), mat(0x3a74d8)];
+  type TargetView = { house: THREE.Group; star: THREE.Mesh; pad: THREE.Group; outer: THREE.Mesh; roof: THREE.Mesh; top: THREE.Vector3; x: number; z: number };
+  const targetViews: TargetView[] = state0.targets.map((t, i) => {
     const house = makeHouse(i + 2, true);
-    house.position.set(t.side * 8.6, 0, -t.z);
-    house.rotation.y = t.side > 0 ? -Math.PI / 2 : Math.PI / 2;
+    house.position.set(t.x, 0, -t.z);
     scene.add(house);
-    const chimneyWorld = new THREE.Vector3(t.side * 8.6, 5.4, -t.z);
-    house.updateMatrixWorld(true);
-    const local = new THREE.Vector3(1.2 * 1.15, 4.6 * 1.15, 0.6 * 1.15);
-    chimneyWorld.copy(house.localToWorld(local.clone()));
-    const ring = new THREE.Mesh(ringGeo, ringMat);
-    ring.position.copy(chimneyWorld).add(new THREE.Vector3(0, 1.4, 0));
-    ring.rotation.x = Math.PI / 2;
-    scene.add(ring);
+    const top = new THREE.Vector3(t.x, 5.6, -t.z);
     const star = new THREE.Mesh(starShape, starMat);
-    star.position.copy(chimneyWorld).add(new THREE.Vector3(0, 3.4, 0));
     scene.add(star);
     const pad = new THREE.Group();
-    const wide = new THREE.Mesh(bandWide, bandWideMat);
-    wide.rotation.x = -Math.PI / 2;
-    wide.position.y = 0.06;
-    const inner = new THREE.Mesh(bandInner, bandInnerMat);
-    inner.rotation.x = -Math.PI / 2;
-    inner.position.y = 0.07;
-    pad.add(wide, inner);
-    for (const ax of [1.6, 0.2]) {
-      const arrow = new THREE.Mesh(arrowGeo, arrowMat);
-      arrow.rotation.x = -Math.PI / 2;
-      arrow.scale.x = t.side;
-      arrow.position.set(t.side * (ax + 1.4), 0.09, 0);
-      pad.add(arrow);
+    const parts: [THREE.BufferGeometry, THREE.Material, number][] = [
+      [goodBand, goodBandMat, 0.05],
+      [perfectBand, perfectBandMat, 0.06],
+      [innerLine, innerLineMat, 0.08],
+    ];
+    for (const [geo, material, y] of parts) {
+      const m = new THREE.Mesh(geo, material);
+      m.rotation.x = -Math.PI / 2;
+      m.position.y = y;
+      pad.add(m);
     }
-    pad.position.set(0, 0, -t.z);
+    const outer = new THREE.Mesh(outerLine, outerLineMat);
+    outer.rotation.x = -Math.PI / 2;
+    outer.position.y = 0.07;
+    pad.add(outer);
+    pad.position.set(t.x, 0, -t.z);
     scene.add(pad);
-    return { house, ring, star, pad, chimney: chimneyWorld, z: t.z };
+    const roof = new THREE.Mesh(roofPresentGeo, roofPresentMats[i % roofPresentMats.length]);
+    roof.position.copy(top).add(new THREE.Vector3(0.6, 0.1, 0));
+    roof.visible = false;
+    scene.add(roof);
+    return { house, star, pad, outer, roof, top, x: t.x, z: t.z };
   });
 
   // じゃまもの
@@ -361,6 +373,8 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       d.scale.set(1.2, 0.75, 1);
       d.position.y = 0.2;
       g.add(d);
+    } else if (kind === "tree") {
+      g.add(makeTree(0.45));
     } else {
       const body = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.9, 1.7), brown);
       body.position.y = 1.5;
@@ -385,21 +399,39 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
   const obstacleViews = state0.obstacles.map((o) => {
     const g = makeObstacle(o.kind);
-    g.position.set(o.lane * LANE_X, 0, -o.z);
+    g.position.set(o.x, 0, -o.z);
+    g.rotation.y = hash(o.x * 7 + o.z) * Math.PI * 2;
     scene.add(g);
     return g;
   });
 
-  // ゴールの大きなツリー
-  const finish = makeTree(3.2);
-  finish.position.set(0, 0, -(END_Z + 18));
-  const bigStar = new THREE.Mesh(new THREE.OctahedronGeometry(1.4, 0), basic(0xfff1a0));
-  bigStar.position.set(0, 7.9 * 3.2 + 1, 0);
+  // ゴール: 光る線(真ん中の太い帯はツリーのボーナスの範囲)と、遠くからも光って見える大きなツリー
+  const lineMat = new THREE.MeshBasicMaterial({ color: 0xfff1a0, transparent: true, opacity: 0.7, depthWrite: false });
+  const finishLine = new THREE.Mesh(new THREE.PlaneGeometry(FIELD_HALF * 2, 1.2), lineMat);
+  finishLine.rotation.x = -Math.PI / 2;
+  finishLine.position.set(0, 0.07, -FINISH_Z);
+  scene.add(finishLine);
+  const bonusZone = new THREE.Mesh(new THREE.PlaneGeometry(TREE_R * 2, 9), new THREE.MeshBasicMaterial({ color: 0xffd45a, transparent: true, opacity: 0.32, depthWrite: false }));
+  bonusZone.rotation.x = -Math.PI / 2;
+  bonusZone.position.set(0, 0.06, -(FINISH_Z + 3));
+  scene.add(bonusZone);
+  const finishTreeMat = mat(0x1f6b45);
+  finishTreeMat.fog = false;
+  const finishTipMat = basic(0xfff1a0);
+  finishTipMat.fog = false;
+  const finish = makeTree(3.2, finishTreeMat, finishTipMat);
+  finish.position.set(0, 0, -TREE_Z);
+  const bigStarMat = basic(0xfff1a0);
+  bigStarMat.fog = false;
+  const bigStar = new THREE.Mesh(new THREE.OctahedronGeometry(1.6, 0), bigStarMat);
+  bigStar.position.set(0, 7.9 * 3.2 + 1.5, 0);
   finish.add(bigStar);
   scene.add(finish);
   const ballColors = [0xff4d4d, 0xffd45a, 0x5ab8ff, 0xff7ad6];
   for (let i = 0; i < 18; i += 1) {
-    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.5, 8, 6), basic(ballColors[i % 4]));
+    const ballMat = basic(ballColors[i % 4]);
+    ballMat.fog = false;
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.5, 8, 6), ballMat);
     const h = 1.6 + hash(i + 40) * 6.5;
     const r = Math.max(0.4, (8.2 - h) * 0.36) * 3.2 * 0.62;
     const a = hash(i + 90) * Math.PI * 2;
@@ -472,8 +504,8 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
 
   // ---- 毎コマの更新 ----
-  let laneX = 0;
-  let camX = 0;
+  let camHeading = 0;
+  let visHeading = 0;
   let lastThrowId = 0;
   let lastHitCount = 0;
   let bumpUntil = 0;
@@ -484,7 +516,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     const h = container.clientHeight || 1;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    // 縦長の画面ほど、視野を広くして左右の家が見えるようにする
+    // 縦長の画面ほど、視野を広くして左右が見えるようにする
     camera.fov = w / h < 0.7 ? 66 : 58;
     camera.updateProjectionMatrix();
   }
@@ -499,13 +531,13 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     }
   }
 
+  const near = (x: number, z: number, sx: number, sz: number) => (x - sx) * (x - sx) + (z - sz) * (z - sz) < VISIBLE_RADIUS * VISIBLE_RADIUS;
+
   function update(state: SantaState, nowMs: number, dtMs: number) {
     const dt = Math.min(dtMs, 100) / 1000;
-    const z = state.z;
-    // レーンの横の動き(なめらかに)
-    laneX += (state.lane * LANE_X - laneX) * Math.min(1, dt * 11);
-    camX += (laneX * 0.55 - camX) * Math.min(1, dt * 6);
-    const leanTarget = (state.lane * LANE_X - laneX) * -0.12;
+    const { x, z } = state;
+    camHeading += (state.heading - camHeading) * Math.min(1, dt * 3.2);
+    visHeading += (state.heading - visHeading) * Math.min(1, dt * 8);
 
     if (state.hitCount > lastHitCount) {
       lastHitCount = state.hitCount;
@@ -516,33 +548,34 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     const bumping = nowMs < bumpUntil;
     const throwing = state.lastThrow !== null && nowMs - throwStartMs < 280;
 
-    // スプラ
+    // スプラ: 曲がっている間と、向きが変わっている間は、左右の絵にする
     const bob = Math.sin(nowMs / 140) * 0.05;
     const hop = bumping ? Math.abs(Math.sin((bumpUntil - nowMs) / 90)) * 0.5 : 0;
-    sprite.position.set(laneX, 0.5 + bob + hop, -z);
-    sled.position.set(laneX, 0, -z);
-    shadow.position.set(laneX, 0.04, -z);
-    sled.rotation.z = leanTarget * 0.8;
-    const pose: SledPose = bumping ? "bump" : throwing ? "throw" : leanTarget > 0.05 ? "left" : leanTarget < -0.05 ? "right" : "straight";
+    sprite.position.set(x, 0.5 + bob + hop, -z);
+    sled.position.set(x, 0, -z);
+    shadow.position.set(x, 0.04, -z);
+    sled.rotation.y = -visHeading;
+    const lean = state.steer !== 0 ? state.steer : visHeading < -0.12 ? -1 : visHeading > 0.12 ? 1 : 0;
+    const pose: SledPose = bumping ? "bump" : throwing ? "throw" : lean < 0 ? "left" : lean > 0 ? "right" : "straight";
     if (spriteMat.map !== textures[pose]) spriteMat.map = textures[pose];
     sprite.scale.x = (pose === "throw" ? throwSide : 1) * SPRITE_H * SLED_ART_ASPECT;
-    spriteMat.rotation = leanTarget + (bumping ? Math.sin(nowMs / 55) * 0.12 : 0);
+    spriteMat.rotation = -visHeading * 0.12 + (bumping ? Math.sin(nowMs / 55) * 0.12 : 0);
     sprite.visible = !(state.invincibleMs > 0 && Math.floor(nowMs / 90) % 2 === 0 && !bumping);
 
     // なげた
     if (state.lastThrow && state.lastThrow.id !== lastThrowId) {
       lastThrowId = state.lastThrow.id;
       throwStartMs = nowMs;
-      throwSide = state.lastThrow.side;
-      const f = flights.find((x) => !x.active) ?? flights[0];
-      f.from.set(laneX, 2.6, -state.lastThrow.z);
+      throwSide = state.lastThrow.rel;
+      const f = flights.find((q) => !q.active) ?? flights[0];
+      f.from.set(x, 2.6, -z);
       const t = state.lastThrow.targetIndex !== null ? targetViews[state.lastThrow.targetIndex] : null;
-      if (t) f.to.copy(t.chimney).add(new THREE.Vector3(0, 0.4, 0));
-      else f.to.set(state.lastThrow.side * 9, 0.3, -(state.lastThrow.z + 9));
+      if (t) f.to.copy(t.top).add(new THREE.Vector3(0.6, 0.4, 0));
+      else f.to.set(state.lastThrow.toX, 0.3, -state.lastThrow.toZ);
       f.startMs = nowMs;
       f.active = true;
       f.mesh.visible = true;
-      if (state.lastThrow.targetIndex !== null) pendingBursts.push({ at: f.to.clone(), when: nowMs + PRESENT_FLIGHT_MS });
+      if (t) pendingBursts.push({ at: f.to.clone(), when: nowMs + PRESENT_FLIGHT_MS });
     }
     for (const f of flights) {
       if (!f.active) continue;
@@ -576,78 +609,65 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       sp.mesh.scale.setScalar(1 - age / 0.9);
     }
 
-    // カメラ(真後ろ・少し上)
+    // カメラ(スプラの向きの真後ろ・少し上。向きのかわりをゆっくり追う)
     const sx = shake * (Math.random() - 0.5);
     const sy = shake * (Math.random() - 0.5);
-    camera.position.set(camX + sx, 4.3 + sy, -z + 8.2);
-    camera.lookAt(camX * 0.7, 1.7, -z - 14);
+    const fx = Math.sin(camHeading);
+    const fz = Math.cos(camHeading);
+    camera.position.set(x - fx * 8.2 + sx, 4.3 + sy, -z + fz * 8.2);
+    camera.lookAt(x + fx * 14, 1.7, -z - fz * 14);
 
-    // 地面・道・点線・空・雪は、カメラについてくる
-    ground.position.set(camX, 0, -z - 100);
-    road.position.set(0, 0.02, -z - 100);
+    // 地面・空・雪は、カメラについてくる
+    ground.position.set(x, 0, -z);
     sky.position.set(camera.position.x, 0, camera.position.z);
     stars.position.copy(camera.position);
-    aurora.position.set(camera.position.x, 95, camera.position.z - 230);
+    aurora.position.set(x, 95, -z - 230);
     auroraMat.uniforms.t.value = nowMs / 1000;
-    const base = Math.floor(z / DASH_SPACING) * DASH_SPACING;
-    dashes.forEach((m, i) => {
-      const k = i % DASH_COUNT;
-      m.position.z = -(base + (k - 4) * DASH_SPACING);
-    });
+    for (const halo of halos) halo.quaternion.copy(camera.quaternion);
 
     // 飾り・家・じゃまものは、近いものだけ表示
-    for (const d of decors) {
-      const dz = d.z - z;
-      const visible = dz > -VISIBLE_BEHIND && dz < VISIBLE_AHEAD + 60;
-      d.obj.visible = visible;
-      if (visible) {
-        d.obj.traverse((child) => {
-          if (child.userData.billboard) child.quaternion.copy(camera.quaternion);
-        });
-      }
-    }
+    for (const d of decors) d.obj.visible = Math.abs(d.z - z) < VISIBLE_RADIUS + 40;
+    for (const p of plainHouses) p.obj.visible = near(p.x, p.z, x, z);
     targetViews.forEach((tv, i) => {
-      const dz = tv.z - z;
-      const visible = dz > -VISIBLE_BEHIND && dz < VISIBLE_AHEAD;
+      const result = state.targets[i].result;
+      const open = result === null;
+      const visible = near(tv.x, tv.z, x, z);
       tv.house.visible = visible;
-      const open = state.targets[i].result === null;
       tv.pad.visible = visible && open;
-      tv.ring.visible = visible && open;
       tv.star.visible = visible && open;
+      tv.roof.visible = visible && (result === "perfect" || result === "good");
       if (visible && open) {
-        const pulse = 1 + Math.sin(nowMs / 220 + i) * 0.12;
-        tv.ring.scale.setScalar(pulse);
-        tv.star.position.y = tv.chimney.y + 3.4 + Math.sin(nowMs / 300 + i) * 0.3;
+        tv.outer.scale.setScalar(1 + Math.sin(nowMs / 220 + i) * 0.025);
+        tv.star.position.set(tv.x, tv.top.y + 2.4 + Math.sin(nowMs / 300 + i) * 0.3, -tv.z);
         tv.star.rotation.y = nowMs / 400;
       }
     });
     obstacleViews.forEach((g, i) => {
       const o = state.obstacles[i];
-      const dz = o.z - z;
-      g.visible = dz > -VISIBLE_BEHIND && dz < VISIBLE_AHEAD;
+      g.visible = near(o.x, o.z, x, z);
       if (o.hit) g.rotation.z = Math.min(1.2, g.rotation.z + dt * 6);
     });
     finish.rotation.y = Math.sin(nowMs / 1500) * 0.1;
     bigStar.rotation.y = nowMs / 500;
 
-    // 雪(カメラのまわりで、落ちながらぐるぐる使い回す)
+    // 雪(スプラのまわりで、落ちながらぐるぐる使い回す)
     const arr = snowGeo.attributes.position.array as Float32Array;
     const fall = options.calm ? 1.2 : 2.6;
     for (let i = 0; i < snowCount; i += 1) {
-      let x = arr[i * 3];
-      let y = arr[i * 3 + 1];
+      let px = arr[i * 3];
+      let py = arr[i * 3 + 1];
       let pz = arr[i * 3 + 2];
-      y -= fall * dt;
-      x += Math.sin(nowMs / 900 + i) * 0.4 * dt;
-      if (y < 0) y += SNOW_H;
-      const rel = pz - (-z);
-      if (rel > 10) pz -= SNOW_D;
-      else if (rel < 10 - SNOW_D) pz += SNOW_D;
-      const rx = x - camera.position.x;
-      if (rx > SNOW_W / 2) x -= SNOW_W;
-      else if (rx < -SNOW_W / 2) x += SNOW_W;
-      arr[i * 3] = x;
-      arr[i * 3 + 1] = y;
+      py -= fall * dt;
+      px += Math.sin(nowMs / 900 + i) * 0.4 * dt;
+      if (py < 0) py += SNOW_H;
+      const rx = px - camera.position.x;
+      if (rx > SNOW_W / 2) px -= SNOW_W;
+      else if (rx < -SNOW_W / 2) px += SNOW_W;
+      const rz = pz - camera.position.z + 22;
+      if (rz > SNOW_D / 2) pz -= SNOW_D;
+      else if (rz < -SNOW_D / 2) pz += SNOW_D;
+      arr[i * 3] = px;
+      arr[i * 3 + 1] = py;
       arr[i * 3 + 2] = pz;
     }
     snowGeo.attributes.position.needsUpdate = true;

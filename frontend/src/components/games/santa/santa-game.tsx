@@ -7,13 +7,13 @@ import { Button as AppButton } from "@/components/app/button";
 import { useSound } from "@/components/app/sound-provider";
 import { prefersReducedMotion } from "@/lib/motion";
 
-import { createSanta, currentScore, moveLane, END_Z, TARGET_COUNT, throwPresent, tick, type SantaState } from "./santa-engine";
+import { createSanta, currentScore, deliveredCount, FINISH_Z, GOOD_R, guideTarget, setSteer, TARGET_COUNT, throwPresent, tick, type SantaState } from "./santa-engine";
 import type { SantaScene } from "./santa-scene";
 
 const COUNTDOWN_FROM = 3;
 const COUNTDOWN_STEP_MS = 700;
 const FINISH_DELAY_MS = 1600;
-export const SANTA_HINT = "左右をタップでレーンいどう。光る家の前で「なげる」を押してプレゼントをとどけよう！";
+export const SANTA_HINT = "◀ ▶ をおしている間、ソリがまがるよ。光る家の金色の輪の中で「なげる」をおしてプレゼントをとどけよう！ ゴールは大きなツリー！";
 
 type Popup = { key: number; text: string; tone: "perfect" | "good" | "miss" | "bump" | "dodge" };
 
@@ -112,7 +112,7 @@ export function SantaGame({
           showPopup("おっとっと！", "bump");
         }
         if (next.dodgeCount > prev.dodgeCount) showPopup("ナイスよけ！", "dodge");
-        if (next.missed > prev.missed && next.missed > 0) showPopup("とどかなかった…", "miss");
+        if (next.missed > prev.missed && next.phase === "riding") showPopup("とどかなかった…", "miss");
       }
       sceneRef.current?.update(stateRef.current, now, dt);
       frame = requestAnimationFrame(loop);
@@ -147,32 +147,39 @@ export function SantaGame({
       showPopup("もうすこし！", "miss");
     }
   };
-  const doMove = (dir: -1 | 1) => {
-    if (pausedRef.current) return;
-    const prev = stateRef.current;
-    const next = moveLane(prev, dir);
-    if (next === prev) return;
-    stateRef.current = next;
-    setState(next);
+  // 曲がる: ◀ ▶ を押している間(キーも同じ)。両方押したら、まっすぐ
+  const held = useRef({ left: false, right: false });
+  const applySteer = () => {
+    const dir = (held.current.right ? 1 : 0) - (held.current.left ? 1 : 0);
+    stateRef.current = setSteer(stateRef.current, dir as -1 | 0 | 1);
   };
-
-  const onPlayfieldPointer = (event: React.PointerEvent<HTMLDivElement>) => {
-    const rect = event.currentTarget.getBoundingClientRect();
-    doMove(event.clientX - rect.left < rect.width / 2 ? -1 : 1);
+  const press = (side: "left" | "right", down: boolean) => {
+    held.current[side] = down;
+    applySteer();
   };
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (event.repeat) return;
-      if (event.key === "ArrowLeft" || event.key === "a") doMove(-1);
-      else if (event.key === "ArrowRight" || event.key === "d") doMove(1);
-      else if (event.key === " " || event.key === "Enter") {
+      const down = event.type === "keydown";
+      if (event.key === "ArrowLeft" || event.key === "a") press("left", down);
+      else if (event.key === "ArrowRight" || event.key === "d") press("right", down);
+      else if (down && !event.repeat && (event.key === " " || event.key === "Enter")) {
         event.preventDefault();
         doThrow();
       }
     };
+    const release = () => {
+      held.current = { left: false, right: false };
+      applySteer();
+    };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keyup", onKey);
+    window.addEventListener("blur", release);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("keyup", onKey);
+      window.removeEventListener("blur", release);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -185,18 +192,22 @@ export function SantaGame({
     return () => clearTimeout(timer);
   }, [state.phase, onFinish, playSound]);
 
-  const progress = Math.min(1, state.z / END_Z);
-  const resolved = state.targets.filter((t) => t.result !== null).length;
+  const progress = Math.min(1, state.z / FINISH_Z);
+  // 道しるべ: つぎの行き先(とどけ先、なければツリー)が、いまの向きから見てどちらかを、矢印でしめす
+  const guide = guideTarget(state);
+  const guideDist = Math.hypot(guide.x - state.x, guide.z - state.z);
+  const guideDeg = ((Math.atan2(guide.x - state.x, guide.z - state.z) - state.heading) * 180) / Math.PI;
+  const inRange = !guide.isTree && guideDist <= GOOD_R;
 
   return (
     <div className="fixed inset-0 z-40 flex touch-none justify-center bg-[#2b2466] select-none">
-      <div className="relative h-full w-full max-w-md overflow-hidden" onPointerDown={onPlayfieldPointer}>
+      <div className="relative h-full w-full max-w-md overflow-hidden">
         <div ref={containerRef} className="absolute inset-0" />
 
         {/* 上の表示 */}
         <div className="pointer-events-none absolute inset-x-0 top-0 px-3 pt-3 text-white">
           <div className="flex items-center justify-between gap-2">
-            <div className="pointer-events-auto" onPointerDown={(e) => e.stopPropagation()}>
+            <div className="pointer-events-auto">
               <AppButton
                 variant="default"
                 size="sm"
@@ -216,13 +227,31 @@ export function SantaGame({
           <div className="mt-2 h-2 overflow-hidden rounded-full bg-white/30">
             <div className="h-full rounded-full bg-[#ffd45a]" style={{ width: `${progress * 100}%` }} />
           </div>
-          {state.combo >= 2 && (
-            <p className="mt-2 text-center text-2xl font-black text-[#ffe07a] drop-shadow-[0_2px_3px_rgba(0,0,0,0.5)]">{state.combo} れんぞく！</p>
-          )}
           {mode === "practice" && (
             <p className="mt-1 text-center">
               <span className="rounded-full bg-white/90 px-3 py-0.5 text-xs font-black text-[#7a2a2a]">練習(記録は残らないよ)</span>
             </p>
+          )}
+          {state.phase === "riding" && (
+            <div className="mt-2 flex justify-center">
+              <span
+                className={`flex h-12 min-w-12 items-center justify-center rounded-full px-3 text-lg font-black shadow-md ${
+                  inRange ? "animate-pop-in bg-[#ffd45a] text-[#7a2a2a]" : "bg-white/85 text-[#7a5a12]"
+                }`}
+                aria-hidden="true"
+              >
+                {inRange ? (
+                  "いま！"
+                ) : (
+                  <span className="inline-block text-3xl leading-none text-[#e0453f]" style={{ transform: `rotate(${guideDeg}deg)` }}>
+                    ▲
+                  </span>
+                )}
+              </span>
+            </div>
+          )}
+          {state.combo >= 2 && (
+            <p className="mt-2 text-center text-2xl font-black text-[#ffe07a] drop-shadow-[0_2px_3px_rgba(0,0,0,0.5)]">{state.combo} れんぞく！</p>
           )}
         </div>
 
@@ -237,12 +266,31 @@ export function SantaGame({
           </p>
         )}
 
-        {/* なげるボタン */}
-        <div className="absolute inset-x-0 bottom-6 flex justify-center px-6" onPointerDown={(e) => e.stopPropagation()}>
+        {/* 曲がるボタン(左)となげるボタン(右) */}
+        <div className="absolute inset-x-0 bottom-6 flex items-end justify-between gap-3 px-4">
+          <div className="flex gap-3">
+            {(["left", "right"] as const).map((side) => (
+              <button
+                key={side}
+                type="button"
+                aria-label={side === "left" ? "ひだりへまがる" : "みぎへまがる"}
+                onPointerDown={(e) => {
+                  e.currentTarget.setPointerCapture(e.pointerId);
+                  press(side, true);
+                }}
+                onPointerUp={() => press(side, false)}
+                onPointerCancel={() => press(side, false)}
+                onContextMenu={(e) => e.preventDefault()}
+                className="flex h-20 w-20 items-center justify-center rounded-full bg-white/85 text-4xl font-black text-[#2b2466] shadow-[0_6px_0_#9a93d0,0_10px_18px_rgba(0,0,0,0.35)] active:translate-y-1 active:shadow-[0_2px_0_#9a93d0]"
+              >
+                {side === "left" ? "◀" : "▶"}
+              </button>
+            ))}
+          </div>
           <button
             type="button"
             onPointerDown={doThrow}
-            className="h-20 w-full max-w-[260px] rounded-full bg-[#e0453f] text-3xl font-black text-white shadow-[0_6px_0_#8f2a27,0_10px_18px_rgba(0,0,0,0.4)] active:translate-y-1 active:shadow-[0_2px_0_#8f2a27]"
+            className="h-20 flex-1 max-w-[200px] rounded-full bg-[#e0453f] text-3xl font-black text-white shadow-[0_6px_0_#8f2a27,0_10px_18px_rgba(0,0,0,0.4)] active:translate-y-1 active:shadow-[0_2px_0_#8f2a27]"
           >
             なげる
           </button>
@@ -281,7 +329,10 @@ export function SantaGame({
               <AutoFurigana text="ゴール！" />
             </p>
             <p className="mt-2 text-lg font-black text-white">
-              <AutoFurigana text={`${resolved}けんの家を まわったよ`} />
+              <AutoFurigana text={state.treeBonus ? "ツリーにとうちゃく！ボーナス！" : "ツリーのまん中をめざすとボーナス！"} />
+            </p>
+            <p className="mt-1 text-base font-black text-white">
+              <AutoFurigana text={`${deliveredCount(state)}けんに とどけたよ`} />
             </p>
           </div>
         )}
