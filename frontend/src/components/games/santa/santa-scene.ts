@@ -1,7 +1,7 @@
 import * as THREE from "three";
 
 import { buildCourse, END_Z, GOOD_W, PERFECT_W, type ObstacleKind, type SantaState } from "./santa-engine";
-import { ART_HAS_SLED, SLED_SPRITES, type SledPose } from "./santa-assets";
+import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./santa-assets";
 
 /**
  * サンタ便の3Dの場面(docs/design/2026-12-05-spru-santa-design.md 5章)。
@@ -419,7 +419,8 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const spriteMat = new THREE.SpriteMaterial({ map: textures.straight, transparent: true, depthWrite: false });
   const sprite = new THREE.Sprite(spriteMat);
   sprite.center.set(0.5, 0.0);
-  sprite.scale.set(2.5, 2.5, 1);
+  const SPRITE_H = 3.6;
+  sprite.scale.set(SPRITE_H * SLED_ART_ASPECT, SPRITE_H, 1);
   scene.add(sprite);
 
   const sled = new THREE.Group();
@@ -441,6 +442,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   const shadow = new THREE.Mesh(new THREE.CircleGeometry(1.5, 20), new THREE.MeshBasicMaterial({ color: 0x2a2f66, transparent: true, opacity: 0.35, depthWrite: false }));
   shadow.rotation.x = -Math.PI / 2;
   shadow.position.y = 0.04;
+  shadow.scale.setScalar(0.75);
   scene.add(shadow);
 
   // プレゼント(なげたとき飛ばす。使い回し)
@@ -523,6 +525,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     sled.rotation.z = leanTarget * 0.8;
     const pose: SledPose = bumping ? "bump" : throwing ? "throw" : leanTarget > 0.05 ? "left" : leanTarget < -0.05 ? "right" : "straight";
     if (spriteMat.map !== textures[pose]) spriteMat.map = textures[pose];
+    sprite.scale.x = (pose === "throw" ? throwSide : 1) * SPRITE_H * SLED_ART_ASPECT;
     spriteMat.rotation = leanTarget + (bumping ? Math.sin(nowMs / 55) * 0.12 : 0);
     sprite.visible = !(state.invincibleMs > 0 && Math.floor(nowMs / 90) % 2 === 0 && !bumping);
 
@@ -530,6 +533,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     if (state.lastThrow && state.lastThrow.id !== lastThrowId) {
       lastThrowId = state.lastThrow.id;
       throwStartMs = nowMs;
+      throwSide = state.lastThrow.side;
       const f = flights.find((x) => !x.active) ?? flights[0];
       f.from.set(laneX, 2.6, -state.lastThrow.z);
       const t = state.lastThrow.targetIndex !== null ? targetViews[state.lastThrow.targetIndex] : null;
@@ -652,6 +656,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
   }
 
   let throwStartMs = -9999;
+  let throwSide: -1 | 1 = 1;
   const pendingBursts: { at: THREE.Vector3; when: number }[] = [];
 
   function dispose() {
