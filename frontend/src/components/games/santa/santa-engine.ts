@@ -73,15 +73,15 @@ export const FINISH_Z = FIRST_TARGET_Z + (TARGET_COUNT - 1) * TARGET_GAP + FINIS
 export const TREE_R = 8;
 export const MAX_RUN_MS = 150000;
 
-export const SPEED_START = 14;
-export const SPEED_MAX = 20;
-export const SPEED_GAIN_PER_SEC = 0.07;
+export const SPEED_START = 17.5;
+export const SPEED_MAX = 25;
+export const SPEED_GAIN_PER_SEC = 0.0875;
 export const SLOW_FACTOR = 0.55;
 export const SLOW_MS = 1500;
 export const INVINCIBLE_MS = 1500;
 
 export const MAX_HEADING = (60 * Math.PI) / 180;
-export const TURN_RATE = (110 * Math.PI) / 180;
+export const TURN_RATE = (130 * Math.PI) / 180;
 export const RECENTER_RATE = (40 * Math.PI) / 180;
 
 export const SLED_R = 0.9;

@@ -359,7 +359,7 @@ describe("点数のはんい", () => {
 });
 
 describe("お手本の子", () => {
-  it("40個の種のどれでも、24軒ぜんぶパーフェクト・ぶつかり0・ツリーのボーナス・約60〜110秒でゴール", () => {
+  it("40個の種のどれでも、24軒ぜんぶパーフェクト・ぶつかり0・ツリーのボーナス・約48〜90秒でゴール", () => {
     for (let seed = 1; seed <= 40; seed += 1) {
       const s = playIdeal(seed);
       expect(s.reachedGoal, `seed ${seed}`).toBe(true);
@@ -367,8 +367,8 @@ describe("お手本の子", () => {
       expect(s.perfect, `seed ${seed}`).toBe(TARGET_COUNT);
       expect(s.missed, `seed ${seed}`).toBe(0);
       expect(s.treeBonus, `seed ${seed}`).toBe(true);
-      expect(s.elapsedMs).toBeGreaterThan(60000);
-      expect(s.elapsedMs).toBeLessThan(110000);
+      expect(s.elapsedMs).toBeGreaterThan(48000);
+      expect(s.elapsedMs).toBeLessThan(90000);
     }
   });
   it("点数は、点数のはんいと、最大の点に入る", () => {
@@ -380,8 +380,8 @@ describe("お手本の子", () => {
       expect(s.score).toBeLessThanOrEqual(maxScore());
     }
   });
-  it("最速でも60秒より早くはゴールできない(ずるの下限の根拠)", () => {
-    expect(FINISH_Z / SPEED_MAX).toBeGreaterThan(59);
+  it("最速でも47秒より早くはゴールできない(ずるの下限の根拠)", () => {
+    expect(FINISH_Z / SPEED_MAX).toBeGreaterThan(47);
   });
 });
 
