@@ -1,0 +1,5520 @@
+{
+ "country_name": "イタリア",
+ "country_code": "IT",
+ "difficulty": "中級",
+ "stages": [
+  {
+   "stage_number": 21,
+   "theme_key": "phrase",
+   "theme_name": "イタリア語とマナー",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT01-M-001",
+     "type": "multiple_choice",
+     "prompt": "楽ふのはじめに、イタリア語から来た「アレグロ」と書いてあった。えんそうの速さの目安は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "はずむように速く",
+       "is_correct": true
+      },
+      {
+       "label": "歩くくらいの速さで",
+       "is_correct": false
+      },
+      {
+       "label": "おちついておそく",
+       "is_correct": false
+      },
+      {
+       "label": "とてもゆっくりと",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「アレグロ」は、明るく速いえんそうを表すことばだよ。"
+    },
+    {
+     "key": "IT01-M-002",
+     "type": "multiple_choice",
+     "prompt": "イタリア語で一人に話すとき、「レイ」というていねいなよびかけ方を使う場面はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "いつも遊ぶ兄弟に手をふる",
+       "is_correct": false
+      },
+      {
+       "label": "なかよしに休み時間の遊びをさそう",
+       "is_correct": false
+      },
+      {
+       "label": "店ではじめて会った大人に道をたずねる",
+       "is_correct": true
+      },
+      {
+       "label": "長くつき合う友だちと話す",
+       "is_correct": false
+      }
+     ],
+     "explanation": "はじめて話す大人には「レイ」で、ていねいに話しかけられるよ。"
+    },
+    {
+     "key": "IT01-M-003",
+     "type": "multiple_choice",
+     "prompt": "イタリアのコースのメニューで、「第一の皿」のらんから一皿えらぶよ。このらんに、ふつうならぶのはどの組み合わせ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "パスタとリゾット",
+       "is_correct": true
+      },
+      {
+       "label": "肉りょう理と魚りょう理",
+       "is_correct": false
+      },
+      {
+       "label": "ケーキとジェラート",
+       "is_correct": false
+      },
+      {
+       "label": "パンとくだもの",
+       "is_correct": false
+      }
+     ],
+     "explanation": "コースの第一の皿には、パスタやリゾットがよく入るよ。"
+    },
+    {
+     "key": "IT01-M-004",
+     "type": "multiple_choice",
+     "prompt": "イタリアのウフィツィ美じゅつ館で、写真をとってよい作品を見ている。カメラの光はどうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "フラッシュを何度も光らせる",
+       "is_correct": false
+      },
+      {
+       "label": "フラッシュを強くする",
+       "is_correct": false
+      },
+      {
+       "label": "フラッシュを切る",
+       "is_correct": true
+      },
+      {
+       "label": "べつの強いライトで作品をてらす",
+       "is_correct": false
+      }
+     ],
+     "explanation": "写真がとれる作品でも、フラッシュは使わずにとろう。",
+     "image": "/quiz/it/it01-museum.webp"
+    },
+    {
+     "key": "IT01-M-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお店で、ねだんが「3,50ユーロ」と書いてあったよ。ユーロとセントで表すと、いくら？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "35ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "3ユーロ5セント",
+       "is_correct": false
+      },
+      {
+       "label": "50ユーロ3セント",
+       "is_correct": false
+      },
+      {
+       "label": "3ユーロ50セント",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアでは、小数の区切りにコンマを使うよ。"
+    },
+    {
+     "key": "IT01-M-006",
+     "type": "multiple_choice",
+     "prompt": "イタリアでは、親しい人たちが、あいさつでほおを近づけることもある。相手がそうしたくなさそうなら、どうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "相手が近づくまで足を止める",
+       "is_correct": false
+      },
+      {
+       "label": "声であいさつする",
+       "is_correct": true
+      },
+      {
+       "label": "ほおをむりに近づける",
+       "is_correct": false
+      },
+      {
+       "label": "もっと近くへ引っぱる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ほおを近づける人もいるよ。相手に合わせてあいさつしよう。"
+    },
+    {
+     "key": "IT01-M-007",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお店で代金をはらった。あとで、買った日やはらった金がくをたしかめやすいよう、取っておくものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "お店をしょうかいする地図",
+       "is_correct": false
+      },
+      {
+       "label": "商品についていた名ふだ",
+       "is_correct": false
+      },
+      {
+       "label": "品物のねだんのふだ",
+       "is_correct": false
+      },
+      {
+       "label": "レシート",
+       "is_correct": true
+      }
+     ],
+     "explanation": "買い物をした日や金がくは、レシートでたしかめられるよ。"
+    },
+    {
+     "key": "IT01-M-008",
+     "type": "multiple_choice",
+     "prompt": "日本でも見かけるつめたいおかしの名前のうち、イタリア語から来たものをえらぼう。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "シャーベット",
+       "is_correct": false
+      },
+      {
+       "label": "プリン",
+       "is_correct": false
+      },
+      {
+       "label": "ゼリー",
+       "is_correct": false
+      },
+      {
+       "label": "ジェラート",
+       "is_correct": true
+      }
+     ],
+     "explanation": "「ジェラート」はイタリア語から来た名前だよ。"
+    },
+    {
+     "key": "IT01-M-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、「04/09/2026」と日づけのらんに書いてあった。日、月、年のじゅんで読むと、何月何日？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "4月19日",
+       "is_correct": false
+      },
+      {
+       "label": "9月14日",
+       "is_correct": false
+      },
+      {
+       "label": "4月9日",
+       "is_correct": false
+      },
+      {
+       "label": "9月4日",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアでは、数字の日づけを日、月、年のじゅんで書く形がよく使われるよ。"
+    },
+    {
+     "key": "IT01-M-010",
+     "type": "multiple_choice",
+     "prompt": "イタリアのレストランのコースで、さらの両がわにフォークやナイフが何本もならぶ。さいしょの皿に合わせて、ふつうどこから使う？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "さらより上のもの",
+       "is_correct": false
+      },
+      {
+       "label": "まん中のもの",
+       "is_correct": false
+      },
+      {
+       "label": "いちばん外がわ",
+       "is_correct": true
+      },
+      {
+       "label": "いちばん内がわ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "コースのために何本かならんでいたら、外がわから使うよ。",
+     "image": "/quiz/it/it01-table.webp"
+    },
+    {
+     "key": "IT01-M-011",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのせまい橋の上で、写真をとる場所をさがしている。見に来た人どうしが通れるよう、どうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "人の流れのまん中に止まる",
+       "is_correct": false
+      },
+      {
+       "label": "写真のため通る人を止める",
+       "is_correct": false
+      },
+      {
+       "label": "人が通る場所を空ける",
+       "is_correct": true
+      },
+      {
+       "label": "橋のまん中にならぶ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "細い道や橋では、ほかの人が歩く場所を空けておこう。"
+    },
+    {
+     "key": "IT01-M-012",
+     "type": "multiple_choice",
+     "prompt": "イタリア語から来た「クレッシェンド」ということばが、楽ふの長い区間に書かれていた。音の強さをどうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "だんだん弱くする",
+       "is_correct": false
+      },
+      {
+       "label": "だんだん強くする",
+       "is_correct": true
+      },
+      {
+       "label": "一音だけ強くする",
+       "is_correct": false
+      },
+      {
+       "label": "ずっと同じ強さにする",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「クレッシェンド」は、えんそうを進めながら、だんだん強くするしるしだよ。"
+    },
+    {
+     "key": "IT01-M-013",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、ていねいに話していた相手から、これからは気がるに話そうと言われた。自分もそうしたいなら、どうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ことばのかわりに紙に書く",
+       "is_correct": false
+      },
+      {
+       "label": "自分だけ前よりかたい話し方にする",
+       "is_correct": false
+      },
+      {
+       "label": "二人ともずっと大声にする",
+       "is_correct": false
+      },
+      {
+       "label": "二人とも気がるな話し方にする",
+       "is_correct": true
+      }
+     ],
+     "explanation": "おたがいにいいと思ったら、気がるな話し方にかえていいよ。"
+    },
+    {
+     "key": "IT01-M-014",
+     "type": "multiple_choice",
+     "prompt": "イタリアの店で、だれかにおくる上着を買う。大きさが合わなかったとき、その店でとりかえられるか知りたい。いつたしかめる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "店を出てから友だちに決めてもらう",
+       "is_correct": false
+      },
+      {
+       "label": "買う前に、店の人に聞く",
+       "is_correct": true
+      },
+      {
+       "label": "大きさが合うまで着てみる",
+       "is_correct": false
+      },
+      {
+       "label": "家で箱を開けてから決める",
+       "is_correct": false
+      }
+     ],
+     "explanation": "気がかわったときのとりかえは、買う前に店の決まりを聞いておくといいよ。"
+    },
+    {
+     "key": "IT01-M-015",
+     "type": "multiple_choice",
+     "prompt": "イタリア語を学ぶ教室に入ると、先生やクラスの人が何人もいる。みんなへまとめて、はじめに何をつたえられる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "一人だけへの帰りのあいさつ",
+       "is_correct": false
+      },
+      {
+       "label": "自分だけに聞こえる今日の予定",
+       "is_correct": false
+      },
+      {
+       "label": "後ろの人だけに名のる",
+       "is_correct": false
+      },
+      {
+       "label": "部屋にいるみんなへのあいさつ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "何人かに会ったら、まとめてあいさつする言い方もあるよ。"
+    },
+    {
+     "key": "IT01-M-016",
+     "type": "multiple_choice",
+     "prompt": "日本で使う米りょう理の名前をならべたよ。イタリア語から来た名前は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "リゾット",
+       "is_correct": true
+      },
+      {
+       "label": "パエリア",
+       "is_correct": false
+      },
+      {
+       "label": "ピラフ",
+       "is_correct": false
+      },
+      {
+       "label": "チャーハン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「リゾット」はイタリア語から来た、お米のりょう理の名前だよ。"
+    },
+    {
+     "key": "IT01-M-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアの食事サービスの学校で、さらのまわりをととのえる。ひとり分のフォークとナイフは、どこにおく？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "左にナイフ、右にフォーク",
+       "is_correct": false
+      },
+      {
+       "label": "左にフォーク、右にナイフ",
+       "is_correct": true
+      },
+      {
+       "label": "二つとも左がわ",
+       "is_correct": false
+      },
+      {
+       "label": "二つとも右がわ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "さらをはさんで、左にフォーク、右にナイフをおく形があるよ。"
+    },
+    {
+     "key": "IT01-M-018",
+     "type": "multiple_choice",
+     "prompt": "イタリアのボローニャの図書館で、みんなが本を読んでいる。けいたい電話が鳴るとじゃまになりそうなとき、どうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "音を出してどうがを見る",
+       "is_correct": false
+      },
+      {
+       "label": "よび出しの音を大きくする",
+       "is_correct": false
+      },
+      {
+       "label": "音が出ないようにする",
+       "is_correct": true
+      },
+      {
+       "label": "読む部屋ですぐに長く話す",
+       "is_correct": false
+      }
+     ],
+     "explanation": "本を読む人のために、けいたい電話の音はおさえよう。"
+    },
+    {
+     "key": "IT01-M-019",
+     "type": "multiple_choice",
+     "prompt": "イタリアへ出す手紙の書き方を見たよ。イタリア国内の住所に書くゆうびん番号は、数字で何けた？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "6けた",
+       "is_correct": false
+      },
+      {
+       "label": "3けた",
+       "is_correct": false
+      },
+      {
+       "label": "5けた",
+       "is_correct": true
+      },
+      {
+       "label": "7けた",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアのゆうびん番号は5けたの数字だよ。"
+    },
+    {
+     "key": "IT01-M-020",
+     "type": "multiple_choice",
+     "prompt": "イタリア語から来た「スタッカート」という音楽のことば。ピアノで何音かつづく所に出たら、どうひく？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "音を一つずつ長くつなげる",
+       "is_correct": false
+      },
+      {
+       "label": "音を一つずつ強くする",
+       "is_correct": false
+      },
+      {
+       "label": "音を一つずつおそくする",
+       "is_correct": false
+      },
+      {
+       "label": "音を一つずつ短く切る",
+       "is_correct": true
+      }
+     ],
+     "explanation": "「スタッカート」では、音と音の間を少しあけるようにひくよ。"
+    },
+    {
+     "key": "IT01-M-021",
+     "type": "multiple_choice",
+     "prompt": "イタリアのレストランでメニューを見ると、りょう理の代金とべつに、せきやおさらを用意するためのお金が書いてある。これはどんなお金？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "おかわりした水だけの代金",
+       "is_correct": false
+      },
+      {
+       "label": "たのんだおかしの代金",
+       "is_correct": false
+      },
+      {
+       "label": "おみやげのふくろ代",
+       "is_correct": false
+      },
+      {
+       "label": "テーブルを使うためのりょうきん",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアには、テーブルを使うためのりょうきんをメニューに出す店もあるよ。"
+    },
+    {
+     "key": "IT01-M-022",
+     "type": "multiple_choice",
+     "prompt": "イタリア語で、大人一人の名字に「シニョール」などのていねいなよび方をつける。このよび方をどこにつける？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "名字のまん中",
+       "is_correct": false
+      },
+      {
+       "label": "名字と同じ行で一文字だけかえる",
+       "is_correct": false
+      },
+      {
+       "label": "名字の後ろ",
+       "is_correct": false
+      },
+      {
+       "label": "名字の前",
+       "is_correct": true
+      }
+     ],
+     "explanation": "「シニョール」のようなよび方は、ふつう名字の前につけるよ。"
+    },
+    {
+     "key": "IT01-M-023",
+     "type": "multiple_choice",
+     "prompt": "イタリアの市場に「1キログラムで6ユーロ」とあるよ。重さで売るリンゴを500グラム買うと、いくら？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "3ユーロ",
+       "is_correct": true
+      },
+      {
+       "label": "4ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "2ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "6ユーロ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "500グラムは1キログラムの半分だから、ねだんも半分だよ。"
+    },
+    {
+     "key": "IT01-M-024",
+     "type": "multiple_choice",
+     "prompt": "日本で使う美じゅつのことば「フレスコ」。イタリア語から来たこの名前は、どんなものに使う？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ガラスに色をつけるやり方",
+       "is_correct": false
+      },
+      {
+       "label": "木のうつわをほって形を作るやり方",
+       "is_correct": false
+      },
+      {
+       "label": "かべに絵をかくやり方",
+       "is_correct": true
+      },
+      {
+       "label": "紙に字をうつしてすり出すやり方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フレスコは、かわく前のかべに色をつけて絵をかくやり方だよ。"
+    },
+    {
+     "key": "IT01-M-025",
+     "type": "multiple_choice",
+     "prompt": "ミラノのバスで、使うときにきろくをつける紙のきっぷを持って乗った。何を使ってきろくをつける？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "おりると知らせるボタン",
+       "is_correct": false
+      },
+      {
+       "label": "車内の電気をつけるボタン",
+       "is_correct": false
+      },
+      {
+       "label": "車内にある時こくを知らせる画面",
+       "is_correct": false
+      },
+      {
+       "label": "車内にあるきっぷ用の読み取りき",
+       "is_correct": true
+      }
+     ],
+     "explanation": "紙のきっぷは、車内にあるきっぷ用の読み取りきできろくをつけるよ。"
+    },
+    {
+     "key": "IT01-M-026",
+     "type": "multiple_choice",
+     "prompt": "イタリアで食事をし、レシートの金がくをはらい終えた。お礼としてべつにわたすチップは、どんなお金？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "りょう理の数で決まるお金",
+       "is_correct": false
+      },
+      {
+       "label": "レストランからお客にかえすお金",
+       "is_correct": false
+      },
+      {
+       "label": "自分がわたしたいときのお金",
+       "is_correct": true
+      },
+      {
+       "label": "お客がかならずはらうお金",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアでは、チップはわたしたいときにわたすものだよ。"
+    },
+    {
+     "key": "IT01-M-027",
+     "type": "multiple_choice",
+     "prompt": "イタリアのバールに、同じのみ物でもカウンターとテーブルでねだんが分かれている表が出ている。テーブルにすわってたのむときは、どちらのねだんを見る？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カウンター用のねだん",
+       "is_correct": false
+      },
+      {
+       "label": "店先にある持ち帰り用のねだん",
+       "is_correct": false
+      },
+      {
+       "label": "テーブル用のねだん",
+       "is_correct": true
+      },
+      {
+       "label": "二つのねだんを合わせた金がく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ねだんが分かれている表では、自分が使う場所のねだんを見よう。"
+    }
+   ]
+  },
+  {
+   "stage_number": 22,
+   "theme_key": "geography",
+   "theme_name": "イタリアの基本情報",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT02-M-001",
+     "type": "multiple_choice",
+     "prompt": "イタリアの海にある二つの大きな島を地図に書きこむ。サルデーニャ島は、シチリア島よりどちらにある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "西",
+       "is_correct": true
+      },
+      {
+       "label": "真北",
+       "is_correct": false
+      },
+      {
+       "label": "東",
+       "is_correct": false
+      },
+      {
+       "label": "真南",
+       "is_correct": false
+      }
+     ],
+     "explanation": "二つの島をくらべると、サルデーニャ島は西の方にあるよ。"
+    },
+    {
+     "key": "IT02-M-002",
+     "type": "multiple_choice",
+     "prompt": "ユーロのこうかを、イタリアのものとドイツのもので見くらべる。国ごとにえらんだ絵は、どんなふうに入っている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "こうかには入らない",
+       "is_correct": false
+      },
+      {
+       "label": "どれも両方の面に入る",
+       "is_correct": false
+      },
+      {
+       "label": "どれもふちだけに入る",
+       "is_correct": false
+      },
+      {
+       "label": "どれも一つの面に入る",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ユーロのこうかには、きょう通の面と、国ごとにえがらがちがう面があるよ。"
+    },
+    {
+     "key": "IT02-M-003",
+     "type": "multiple_choice",
+     "prompt": "イタリアの国きは、同じ太さの三つの色の部分に分かれる。三つの部分はどんな向き？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "左から右への、横の三本",
+       "is_correct": false
+      },
+      {
+       "label": "すみからすみへの、ななめの三本",
+       "is_correct": false
+      },
+      {
+       "label": "まん中から外への、丸い三本",
+       "is_correct": false
+      },
+      {
+       "label": "上から下への、たての三本",
+       "is_correct": true
+      }
+     ],
+     "explanation": "国きには、三つの色がたてじまにならんでいるよ。"
+    },
+    {
+     "key": "IT02-M-004",
+     "type": "multiple_choice",
+     "prompt": "イタリアの首都ローマで、町の中を流れる川を見た。古い地区のそばや、小さな島がある場所を通る川は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アディジェ川",
+       "is_correct": false
+      },
+      {
+       "label": "テヴェレ川",
+       "is_correct": true
+      },
+      {
+       "label": "ポー川",
+       "is_correct": false
+      },
+      {
+       "label": "アルノ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "テヴェレ川は、ローマの古い地区のそばを流れるよ。"
+    },
+    {
+     "key": "IT02-M-005",
+     "type": "multiple_choice",
+     "prompt": "1957年に、イタリアなどの国が、のちのヨーロッパれんごうにつながるやくそくを、ローマでむすんだ。何というやくそく？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ローマじょうやく",
+       "is_correct": true
+      },
+      {
+       "label": "アムステルダムじょうやく",
+       "is_correct": false
+      },
+      {
+       "label": "リスボンじょうやく",
+       "is_correct": false
+      },
+      {
+       "label": "マーストリヒトじょうやく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマじょうやくは、のちのヨーロッパれんごうにつながったよ。"
+    },
+    {
+     "key": "IT02-M-006",
+     "type": "multiple_choice",
+     "prompt": "イタリアの国会は、下いんと、もう一つの集まりからできている。もう一つはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "州のぎ会",
+       "is_correct": false
+      },
+      {
+       "label": "さいばん所",
+       "is_correct": false
+      },
+      {
+       "label": "上いん",
+       "is_correct": true
+      },
+      {
+       "label": "内かく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの国会は、下いんと上いんの二つからできているよ。"
+    },
+    {
+     "key": "IT02-M-007",
+     "type": "multiple_choice",
+     "prompt": "ユーロを使う前に、イタリアで広く使われていたお金の名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リラ",
+       "is_correct": true
+      },
+      {
+       "label": "マルク",
+       "is_correct": false
+      },
+      {
+       "label": "フラン",
+       "is_correct": false
+      },
+      {
+       "label": "ペセタ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアでは、ユーロの前にはリラを使ったよ。"
+    },
+    {
+     "key": "IT02-M-008",
+     "type": "multiple_choice",
+     "prompt": "イタリアの北西で、モンブランの下を通るトンネルに入る。山の向こうがわに出ると、どの国？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スロベニア",
+       "is_correct": false
+      },
+      {
+       "label": "オーストリア",
+       "is_correct": false
+      },
+      {
+       "label": "スイス",
+       "is_correct": false
+      },
+      {
+       "label": "フランス",
+       "is_correct": true
+      }
+     ],
+     "explanation": "モンブランの下のトンネルは、イタリアとフランスをつないでいるよ。"
+    },
+    {
+     "key": "IT02-M-009",
+     "type": "multiple_choice",
+     "prompt": "イタリア北部のボルツァーノのまわりで、イタリア語とともに広く使われる言葉は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      },
+      {
+       "label": "スロベニア語",
+       "is_correct": false
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": true
+      },
+      {
+       "label": "フランス語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボルツァーノのまわりには、ドイツ語を使う人たちもくらしているよ。"
+    },
+    {
+     "key": "IT02-M-010",
+     "type": "multiple_choice",
+     "prompt": "イタリアきょうわ国のしるしの両がわは、二本の木のえだでかざられている。使う木の組み合わせは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リンゴとナシ",
+       "is_correct": false
+      },
+      {
+       "label": "オリーブとカシ",
+       "is_correct": true
+      },
+      {
+       "label": "サクラとウメ",
+       "is_correct": false
+      },
+      {
+       "label": "モミとマツ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国のしるしに、オリーブとカシの二本のえだが使われるよ。",
+     "image": "/quiz/it/it02-emblem.webp"
+    },
+    {
+     "key": "IT02-M-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアの半島や島は、ヨーロッパのどのあたりにある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "南の地中海のそば",
+       "is_correct": true
+      },
+      {
+       "label": "西の大西洋のそば",
+       "is_correct": false
+      },
+      {
+       "label": "北の北海のそば",
+       "is_correct": false
+      },
+      {
+       "label": "東の黒海のそば",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアは、ヨーロッパの南の方で海に面しているよ。"
+    },
+    {
+     "key": "IT02-M-012",
+     "type": "multiple_choice",
+     "prompt": "長ぐつににたイタリア半島。つま先のあたりと、かかとのあたりをくらべると、かかとの方はどちらにある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "真南にある",
+       "is_correct": false
+      },
+      {
+       "label": "より東にある",
+       "is_correct": true
+      },
+      {
+       "label": "真北にある",
+       "is_correct": false
+      },
+      {
+       "label": "より西にある",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの長ぐつにたとえた形では、かかとはつま先より東にあるよ。"
+    },
+    {
+     "key": "IT02-M-013",
+     "type": "multiple_choice",
+     "prompt": "1957年に、ローマでやくそくをむすび、のちのヨーロッパれんごうのもとを作った。イタリアのほかに当てはまる国は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スウェーデン",
+       "is_correct": false
+      },
+      {
+       "label": "スペイン",
+       "is_correct": false
+      },
+      {
+       "label": "ポーランド",
+       "is_correct": false
+      },
+      {
+       "label": "ベルギー",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアのほか、ベルギーなどの国がローマでやくそくをむすんだよ。"
+    },
+    {
+     "key": "IT02-M-014",
+     "type": "multiple_choice",
+     "prompt": "イタリアで内かくの話し合いをまとめ、せいふの仕事をそろえる役目はだれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "首しょう",
+       "is_correct": true
+      },
+      {
+       "label": "上いんのぎ長",
+       "is_correct": false
+      },
+      {
+       "label": "大とうりょう",
+       "is_correct": false
+      },
+      {
+       "label": "ローマの市長",
+       "is_correct": false
+      }
+     ],
+     "explanation": "首しょうは、内かくの仕事をまとめるよ。"
+    },
+    {
+     "key": "IT02-M-015",
+     "type": "multiple_choice",
+     "prompt": "イタリアで使うユーロの紙へい。ヨーロッパのたて物の作り方がテーマだよ。うら面にえがかれているのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "石だたみの道",
+       "is_correct": false
+      },
+      {
+       "label": "門",
+       "is_correct": false
+      },
+      {
+       "label": "橋",
+       "is_correct": true
+      },
+      {
+       "label": "階だん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "紙へいのうら面には、いくつかの時代のはしの絵が使われているよ。"
+    },
+    {
+     "key": "IT02-M-016",
+     "type": "multiple_choice",
+     "prompt": "フランスととなり合う、イタリア北西部のヴァッレ・ダオスタ州。イタリア語とともに使われる、おとなりの国の言葉は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "フランス語",
+       "is_correct": true
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": false
+      },
+      {
+       "label": "ギリシャ語",
+       "is_correct": false
+      },
+      {
+       "label": "スロベニア語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴァッレ・ダオスタ州では、フランス語も使われているよ。"
+    },
+    {
+     "key": "IT02-M-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアが冬の時こくだと、日本の時こくはイタリアより8時間進む。イタリアで朝8時なら、日本は同じ日の何時？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "午後5時",
+       "is_correct": false
+      },
+      {
+       "label": "午後3時",
+       "is_correct": false
+      },
+      {
+       "label": "午後4時",
+       "is_correct": true
+      },
+      {
+       "label": "午後2時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "朝8時に8時間を足すと、日本では同じ日の午後4時になるよ。"
+    },
+    {
+     "key": "IT02-M-018",
+     "type": "multiple_choice",
+     "prompt": "イタリアきょうわ国のしるしにある星をよく見る。まん中の星のとがった先は、いくつ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "五つ",
+       "is_correct": true
+      },
+      {
+       "label": "六つ",
+       "is_correct": false
+      },
+      {
+       "label": "八つ",
+       "is_correct": false
+      },
+      {
+       "label": "四つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まん中の星には、とがった先が五つあるよ。",
+     "image": "/quiz/it/it02-emblem.webp"
+    },
+    {
+     "key": "IT02-M-019",
+     "type": "multiple_choice",
+     "prompt": "1957年のローマじょうやくで作ることになった集まり。国どうしで進めようとしたのは、何にかかわるきょう力？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "物を売り買いすること",
+       "is_correct": true
+      },
+      {
+       "label": "スポーツの大会を開くこと",
+       "is_correct": false
+      },
+      {
+       "label": "同じ言葉を使うこと",
+       "is_correct": false
+      },
+      {
+       "label": "学校の休みをそろえること",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国どうしで物を売り買いしやすくすることなどを話し合ったよ。"
+    },
+    {
+     "key": "IT02-M-020",
+     "type": "multiple_choice",
+     "prompt": "イタリアで使うユーロの紙へいやこうかは、お金の計算などに使われ始めたあと、手に持てるお金として出た。何年？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "2012年",
+       "is_correct": false
+      },
+      {
+       "label": "1992年",
+       "is_correct": false
+      },
+      {
+       "label": "2002年",
+       "is_correct": true
+      },
+      {
+       "label": "1982年",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ユーロの紙へいとこうかは、2002年に使われ始めたよ。"
+    },
+    {
+     "key": "IT02-M-021",
+     "type": "multiple_choice",
+     "prompt": "イタリアの国会で、ほうりつの文を話し合うよ。ふつうのほうりつで、下いんが決めた文を上いんがかえたら、どうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "下いんでもう一度話し合う",
+       "is_correct": true
+      },
+      {
+       "label": "下いんを通らず、町ごとに決める",
+       "is_correct": false
+      },
+      {
+       "label": "かならず全部もとの文にもどる",
+       "is_correct": false
+      },
+      {
+       "label": "その場ですぐ国のきまりになる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "下いんと上いんが同じ文をよいとするまで、二つの間を行き来することがあるよ。"
+    },
+    {
+     "key": "IT02-M-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアの西の海には、シチリア島やサルデーニャ島より小さな島もある。トスカーナ州の海べに近い島は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "イスキア島",
+       "is_correct": false
+      },
+      {
+       "label": "カプリ島",
+       "is_correct": false
+      },
+      {
+       "label": "エルバ島",
+       "is_correct": true
+      },
+      {
+       "label": "リーパリ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エルバ島は、トスカーナの海べに近い島だよ。"
+    },
+    {
+     "key": "IT02-M-023",
+     "type": "multiple_choice",
+     "prompt": "イタリア北東部のトリエステのまわりには、東でとなり合う国と同じ言葉を使う人たちもいる。その言葉は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      },
+      {
+       "label": "フランス語",
+       "is_correct": false
+      },
+      {
+       "label": "ポルトガル語",
+       "is_correct": false
+      },
+      {
+       "label": "スロベニア語",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スロベニアとの国ざかいに近い所では、スロベニア語も使うよ。"
+    },
+    {
+     "key": "IT02-M-024",
+     "type": "multiple_choice",
+     "prompt": "イタリア半島の北で、りくがつながる国を西の方から東の方へたどる。フランス、スイス、オーストリアのあとに来る国は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ポーランド",
+       "is_correct": false
+      },
+      {
+       "label": "ハンガリー",
+       "is_correct": false
+      },
+      {
+       "label": "スロベニア",
+       "is_correct": true
+      },
+      {
+       "label": "クロアチア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "半島の北東で、イタリアとスロベニアがとなり合うよ。"
+    },
+    {
+     "key": "IT02-M-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアの店で、20セントのこうかと、50セントのこうかをくらべるよ。両方のきょう通の面にあるものは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "作った国の名前",
+       "is_correct": false
+      },
+      {
+       "label": "作った年を表す数字",
+       "is_correct": false
+      },
+      {
+       "label": "国の代表の名前",
+       "is_correct": false
+      },
+      {
+       "label": "金がくを表す数字",
+       "is_correct": true
+      }
+     ],
+     "explanation": "きょう通の面には、何セントかを表す数字があるよ。"
+    },
+    {
+     "key": "IT02-M-026",
+     "type": "true_false",
+     "prompt": "イタリアはヨーロッパれんごうに入っている。ヨーロッパには、そのれんごうに入っていない国もある。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヨーロッパは土地の名前で、れんごうは入っている国ぐにの集まりだよ。"
+    },
+    {
+     "key": "IT02-M-027",
+     "type": "true_false",
+     "prompt": "イタリアの国の代表である大とうりょうと、せいふの仕事をまとめる首しょう。この二つの役目は、かならず同じ人がする。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大とうりょうと首しょうは、ちがう役目をつとめるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 23,
+   "theme_key": "geography",
+   "theme_name": "州と主な都市",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT03-M-001",
+     "type": "multiple_choice",
+     "prompt": "ローマはイタリアの首都で、ある州の州都でもあるよ。その州の名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ウンブリア州",
+       "is_correct": false
+      },
+      {
+       "label": "ラツィオ州",
+       "is_correct": true
+      },
+      {
+       "label": "トスカーナ州",
+       "is_correct": false
+      },
+      {
+       "label": "マルケ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマは、国の首都であり、ラツィオ州の州都でもあるよ。"
+    },
+    {
+     "key": "IT03-M-002",
+     "type": "multiple_choice",
+     "prompt": "ヴェローナの古い町を、川が曲がりながら流れている。その川にかかる橋をわたるよ。何という川？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アルノ川",
+       "is_correct": false
+      },
+      {
+       "label": "ポー川",
+       "is_correct": false
+      },
+      {
+       "label": "レーノ川",
+       "is_correct": false
+      },
+      {
+       "label": "アディジェ川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アディジェ川が、ヴェローナの古い町のそばを曲がって流れるよ。"
+    },
+    {
+     "key": "IT03-M-003",
+     "type": "multiple_choice",
+     "prompt": "ロンバルディア州の州都へ行くよ。行き先をどの町にする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "コモ",
+       "is_correct": false
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": true
+      },
+      {
+       "label": "ブレシア",
+       "is_correct": false
+      },
+      {
+       "label": "ベルガモ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ロンバルディア州の州都はミラノだよ。"
+    },
+    {
+     "key": "IT03-M-004",
+     "type": "multiple_choice",
+     "prompt": "アッシジはイタリア中部のおかにある町だよ。この町をふくむ、海に面していない州は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アブルッツォ州",
+       "is_correct": false
+      },
+      {
+       "label": "マルケ州",
+       "is_correct": false
+      },
+      {
+       "label": "ウンブリア州",
+       "is_correct": true
+      },
+      {
+       "label": "エミリア・ロマーニャ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アッシジは、海に面していないウンブリア州にあるよ。"
+    },
+    {
+     "key": "IT03-M-005",
+     "type": "multiple_choice",
+     "prompt": "ヴェネト州には、ヴェローナやパドヴァなどの古い町がある。この州の州都はどの都市？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヴェローナ",
+       "is_correct": false
+      },
+      {
+       "label": "ヴェネツィア",
+       "is_correct": true
+      },
+      {
+       "label": "パドヴァ",
+       "is_correct": false
+      },
+      {
+       "label": "ヴィチェンツァ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェネト州の州都はヴェネツィアだよ。ベニスともよばれるよ。"
+    },
+    {
+     "key": "IT03-M-006",
+     "type": "multiple_choice",
+     "prompt": "エミリア・ロマーニャ州で、パルマからボローニャに向かって東へ行く。二つの町の間にあるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "モデナ",
+       "is_correct": true
+      },
+      {
+       "label": "ピアチェンツァ",
+       "is_correct": false
+      },
+      {
+       "label": "ラヴェンナ",
+       "is_correct": false
+      },
+      {
+       "label": "リミニ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "モデナはパルマより東、ボローニャより西にあるよ。"
+    },
+    {
+     "key": "IT03-M-007",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェを州都とする州をえらぼう。シエナやルッカも入っている州だよ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "トスカーナ州",
+       "is_correct": true
+      },
+      {
+       "label": "ピエモンテ州",
+       "is_correct": false
+      },
+      {
+       "label": "リグーリア州",
+       "is_correct": false
+      },
+      {
+       "label": "ラツィオ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フィレンツェはトスカーナ州の州都だよ。フローレンスともよばれるよ。"
+    },
+    {
+     "key": "IT03-M-008",
+     "type": "multiple_choice",
+     "prompt": "ラヴェンナの町の近くには、人が作った細長い水の道がのびている。どの二つをつなぐため？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "山の湖と川の上流",
+       "is_correct": false
+      },
+      {
+       "label": "海の港とべつの入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "町と海の港",
+       "is_correct": true
+      },
+      {
+       "label": "町と山の湖",
+       "is_correct": false
+      }
+     ],
+     "explanation": "町から海の港まで、うんがでつながっているよ。"
+    },
+    {
+     "key": "IT03-M-009",
+     "type": "multiple_choice",
+     "prompt": "イタリア南部、ナポリを州都とする州に、しるしをつけるよ。この州の名は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カンパーニア州",
+       "is_correct": true
+      },
+      {
+       "label": "プーリア州",
+       "is_correct": false
+      },
+      {
+       "label": "モリーゼ州",
+       "is_correct": false
+      },
+      {
+       "label": "カラブリア州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カンパーニア州の州都はナポリ。ネープルスというよび名もあるよ。"
+    },
+    {
+     "key": "IT03-M-010",
+     "type": "multiple_choice",
+     "prompt": "ピサの北東にある町。古い町のまわりにかべがのこり、その上を歩く道にもなっている。どの町？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アレッツォ",
+       "is_correct": false
+      },
+      {
+       "label": "ルッカ",
+       "is_correct": true
+      },
+      {
+       "label": "シエナ",
+       "is_correct": false
+      },
+      {
+       "label": "グロッセート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ルッカはピサの北東にあり、古い町が長いかべにかこまれているよ。"
+    },
+    {
+     "key": "IT03-M-011",
+     "type": "multiple_choice",
+     "prompt": "シチリア州のしりょうに、州都の名前を書き入れる。島の北がわにある都市のうち、どれが州都？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "パレルモ",
+       "is_correct": true
+      },
+      {
+       "label": "メッシーナ",
+       "is_correct": false
+      },
+      {
+       "label": "トラーパニ",
+       "is_correct": false
+      },
+      {
+       "label": "チェファルー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シチリア州の州都はパレルモだよ。"
+    },
+    {
+     "key": "IT03-M-012",
+     "type": "multiple_choice",
+     "prompt": "カターニアから、シチリア島の東の海べにそって南へ向かう。海べで出会う町は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "メッシーナ",
+       "is_correct": false
+      },
+      {
+       "label": "シラクーサ",
+       "is_correct": true
+      },
+      {
+       "label": "エンナ",
+       "is_correct": false
+      },
+      {
+       "label": "マルサーラ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シラクーサは、シチリア島の東がわでカターニアより南にあるよ。"
+    },
+    {
+     "key": "IT03-M-013",
+     "type": "multiple_choice",
+     "prompt": "トリノは、イタリア北西部にある州の州都だよ。その州の名が合っているのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リグーリア州",
+       "is_correct": false
+      },
+      {
+       "label": "ピエモンテ州",
+       "is_correct": true
+      },
+      {
+       "label": "ロンバルディア州",
+       "is_correct": false
+      },
+      {
+       "label": "ヴァッレ・ダオスタ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トリノはピエモンテ州の州都だよ。"
+    },
+    {
+     "key": "IT03-M-014",
+     "type": "multiple_choice",
+     "prompt": "サレルノと、海べを西に進んだ所にあるアマルフィは、同じ州にあるよ。どの州？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カラブリア州",
+       "is_correct": false
+      },
+      {
+       "label": "ラツィオ州",
+       "is_correct": false
+      },
+      {
+       "label": "カンパーニア州",
+       "is_correct": true
+      },
+      {
+       "label": "プーリア州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サレルノもアマルフィも、カンパーニア州の海べにあるよ。"
+    },
+    {
+     "key": "IT03-M-015",
+     "type": "multiple_choice",
+     "prompt": "海べに細長くのびるリグーリア州の州都に、荷物を船で運ぶよ。どの都市の港へ向かう？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サヴォーナ",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・スペツィア",
+       "is_correct": false
+      },
+      {
+       "label": "ジェノヴァ",
+       "is_correct": true
+      },
+      {
+       "label": "インペリア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "リグーリア州の州都はジェノヴァだよ。"
+    },
+    {
+     "key": "IT03-M-016",
+     "type": "multiple_choice",
+     "prompt": "ベルガモの下の町から、おかの上の古い町へ、レールの上を上がるよ。町をつないでいる乗り物は何？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "地下鉄",
+       "is_correct": false
+      },
+      {
+       "label": "ロープウェー",
+       "is_correct": false
+      },
+      {
+       "label": "路面電車",
+       "is_correct": false
+      },
+      {
+       "label": "ケーブルカー",
+       "is_correct": true
+      }
+     ],
+     "explanation": "坂をのぼるケーブルカーが、ベルガモの下の町と上の町をつないでいるよ。"
+    },
+    {
+     "key": "IT03-M-017",
+     "type": "multiple_choice",
+     "prompt": "ボローニャが州都の州をさがしているよ。北の平地から南の山べまで広がる州はどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ロンバルディア州",
+       "is_correct": false
+      },
+      {
+       "label": "エミリア・ロマーニャ州",
+       "is_correct": true
+      },
+      {
+       "label": "ヴェネト州",
+       "is_correct": false
+      },
+      {
+       "label": "トレンティーノ＝アルト・アディジェ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボローニャはエミリア・ロマーニャ州の州都だよ。"
+    },
+    {
+     "key": "IT03-M-018",
+     "type": "multiple_choice",
+     "prompt": "タラントには外の海へ開いた水べと、りくの内がわに入りこんだ水べがある。二つをつなぐ水路の上をどうわたる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "すなはまを歩いてわたる",
+       "is_correct": false
+      },
+      {
+       "label": "川ぞいの山道へ入る",
+       "is_correct": false
+      },
+      {
+       "label": "水路にかかる橋をわたる",
+       "is_correct": true
+      },
+      {
+       "label": "空港でひこうきに乗る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "タラントでは、二つの水べをつなぐ水路の上に橋がかかっているよ。"
+    },
+    {
+     "key": "IT03-M-019",
+     "type": "multiple_choice",
+     "prompt": "プーリア州の州都をえらぶよ。アドリア海に面した港をもつ、その都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ブリンディジ",
+       "is_correct": false
+      },
+      {
+       "label": "モノーポリ",
+       "is_correct": false
+      },
+      {
+       "label": "バーリ",
+       "is_correct": true
+      },
+      {
+       "label": "オトラント",
+       "is_correct": false
+      }
+     ],
+     "explanation": "プーリア州の州都はバーリだよ。"
+    },
+    {
+     "key": "IT03-M-020",
+     "type": "multiple_choice",
+     "prompt": "アレッツォとフィレンツェをくらべよう。アレッツォはフィレンツェから見て、どちらよりにある？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "北東",
+       "is_correct": false
+      },
+      {
+       "label": "南東",
+       "is_correct": true
+      },
+      {
+       "label": "南西",
+       "is_correct": false
+      },
+      {
+       "label": "北西",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アレッツォはフィレンツェの南東の方にあるよ。"
+    },
+    {
+     "key": "IT03-M-021",
+     "type": "multiple_choice",
+     "prompt": "アンコーナはアドリア海に面した州の州都だよ。州名と都市名をむすぶなら、どの州につなぐ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "プーリア州",
+       "is_correct": false
+      },
+      {
+       "label": "ヴェネト州",
+       "is_correct": false
+      },
+      {
+       "label": "マルケ州",
+       "is_correct": true
+      },
+      {
+       "label": "アブルッツォ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アンコーナはマルケ州の州都だよ。"
+    },
+    {
+     "key": "IT03-M-022",
+     "type": "multiple_choice",
+     "prompt": "マントヴァの古い町は、川の水を引いて作った三つの湖にかこまれているよ。その川の名前は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ピアーヴェ川",
+       "is_correct": false
+      },
+      {
+       "label": "ミンチョ川",
+       "is_correct": true
+      },
+      {
+       "label": "アルノ川",
+       "is_correct": false
+      },
+      {
+       "label": "ポー川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マントヴァの三つの湖は、ミンチョ川の水を引いて作られたよ。"
+    },
+    {
+     "key": "IT03-M-023",
+     "type": "multiple_choice",
+     "prompt": "海に面していないウンブリア州で、州都に向かうよ。行き先になる都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "テルニ",
+       "is_correct": false
+      },
+      {
+       "label": "ペルージャ",
+       "is_correct": true
+      },
+      {
+       "label": "スポレート",
+       "is_correct": false
+      },
+      {
+       "label": "アッシジ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ウンブリア州の州都はペルージャだよ。"
+    },
+    {
+     "key": "IT03-M-024",
+     "type": "multiple_choice",
+     "prompt": "リミニは、イタリア半島の東にある海べの町だよ。すなはまを歩いたとき、目の前に広がる海は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アドリア海",
+       "is_correct": true
+      },
+      {
+       "label": "リグーリア海",
+       "is_correct": false
+      },
+      {
+       "label": "イオニア海",
+       "is_correct": false
+      },
+      {
+       "label": "ティレニア海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "リミニのすなはまは、アドリア海に面しているよ。"
+    },
+    {
+     "key": "IT03-M-025",
+     "type": "multiple_choice",
+     "prompt": "サルデーニャ州の州都は、島の南の海べにある。四つの町のうち、州の中心にあたる町は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カリアリ",
+       "is_correct": true
+      },
+      {
+       "label": "アルゲーロ",
+       "is_correct": false
+      },
+      {
+       "label": "サッサリ",
+       "is_correct": false
+      },
+      {
+       "label": "オルビア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カリアリは、サルデーニャ州の州都だよ。"
+    },
+    {
+     "key": "IT03-M-026",
+     "type": "multiple_choice",
+     "prompt": "イタリアの北西部の四つの州のうちで、海に面する州を一つえらぶと、どれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ロンバルディア州",
+       "is_correct": false
+      },
+      {
+       "label": "ヴァッレ・ダオスタ州",
+       "is_correct": false
+      },
+      {
+       "label": "ピエモンテ州",
+       "is_correct": false
+      },
+      {
+       "label": "リグーリア州",
+       "is_correct": true
+      }
+     ],
+     "explanation": "北西部で海に面する州は、リグーリア州だけだよ。"
+    },
+    {
+     "key": "IT03-M-027",
+     "type": "multiple_choice",
+     "prompt": "イタリア北東部のフリウリ＝ヴェネツィア・ジュリア州。海のそばにある、ここの州都は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "トリエステ",
+       "is_correct": true
+      },
+      {
+       "label": "ポルデノーネ",
+       "is_correct": false
+      },
+      {
+       "label": "ゴリツィア",
+       "is_correct": false
+      },
+      {
+       "label": "ウーディネ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フリウリ＝ヴェネツィア・ジュリア州の州都はトリエステだよ。"
+    },
+    {
+     "key": "IT03-M-028",
+     "type": "multiple_choice",
+     "prompt": "ペスカーラの町では、町と同じ名前の川が海に流れ出る。川が海に出るところを何とよぶ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "川上",
+       "is_correct": false
+      },
+      {
+       "label": "川口",
+       "is_correct": true
+      },
+      {
+       "label": "中流",
+       "is_correct": false
+      },
+      {
+       "label": "上流",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川が海に出る所を川口というよ。ペスカーラの町にもあるよ。"
+    },
+    {
+     "key": "IT03-M-029",
+     "type": "multiple_choice",
+     "prompt": "アブルッツォ州の州都は、海べのペスカーラからりくの内がわに進んだ所にある。何という都市？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "スルモーナ",
+       "is_correct": false
+      },
+      {
+       "label": "キエーティ",
+       "is_correct": false
+      },
+      {
+       "label": "ラクイラ",
+       "is_correct": true
+      },
+      {
+       "label": "テーラモ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ラクイラが、アブルッツォ州の州都だよ。"
+    },
+    {
+     "key": "IT03-M-030",
+     "type": "true_false",
+     "prompt": "イタリア北部のアディジェ川は、ボルツァーノのそばを通り、トレントの町の中も通る。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アディジェ川は、ボルツァーノのそばからトレントの町へ流れるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 24,
+   "theme_key": "heritage",
+   "theme_name": "祝日・行事・くらし・スポーツ",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT04-M-001",
+     "type": "multiple_choice",
+     "prompt": "ジロ・デ・イタリアでは、そこまでの全体のきろくで一番のせん手が、決まった色のシャツを着るよ。何色？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "青",
+       "is_correct": false
+      },
+      {
+       "label": "き色",
+       "is_correct": false
+      },
+      {
+       "label": "ピンク",
+       "is_correct": true
+      },
+      {
+       "label": "白",
+       "is_correct": false
+      }
+     ],
+     "explanation": "全体のきろくで一番のせん手は、ピンクのシャツを着るよ。",
+     "image": "/quiz/it/it04-cycle.webp"
+    },
+    {
+     "key": "IT04-M-002",
+     "type": "multiple_choice",
+     "prompt": "イタリアのカレンダーで、4月25日のしゅく日の名前をしらべた。何という日？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "きょうわ国きねん日",
+       "is_correct": false
+      },
+      {
+       "label": "はたらく人たちの日",
+       "is_correct": false
+      },
+      {
+       "label": "かいほうきねん日",
+       "is_correct": true
+      },
+      {
+       "label": "元日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアのかいほうきねん日は4月25日だよ。"
+    },
+    {
+     "key": "IT04-M-003",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのゴンドラを見たら、船のはしに目立つ金ぞくのかざりがあった。ふつう船のどの部分にある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "船のまん中",
+       "is_correct": false
+      },
+      {
+       "label": "船の横",
+       "is_correct": false
+      },
+      {
+       "label": "船の後ろ",
+       "is_correct": false
+      },
+      {
+       "label": "船の先",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ゴンドラの一番前に、金ぞくでできたかざりがついているよ。"
+    },
+    {
+     "key": "IT04-M-004",
+     "type": "multiple_choice",
+     "prompt": "ベファーナを待つ家のカレンダーを見よう。年が明けたあと、この行事の日はいつ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1月10日",
+       "is_correct": false
+      },
+      {
+       "label": "1月15日",
+       "is_correct": false
+      },
+      {
+       "label": "1月3日",
+       "is_correct": false
+      },
+      {
+       "label": "1月6日",
+       "is_correct": true
+      }
+     ],
+     "explanation": "1月6日に合わせて、ベファーナの行事があるよ。"
+    },
+    {
+     "key": "IT04-M-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアには、午後まで学ぶ小学校のクラスもあるよ。学校で昼ごはんを出すところでは、ふつうどの部屋で食べる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "学校の図書室",
+       "is_correct": false
+      },
+      {
+       "label": "学校の食どう",
+       "is_correct": true
+      },
+      {
+       "label": "学校の体育館",
+       "is_correct": false
+      },
+      {
+       "label": "学校のほけん室",
+       "is_correct": false
+      }
+     ],
+     "explanation": "午後まで学ぶクラスで、学校の食どうを使うところもあるよ。"
+    },
+    {
+     "key": "IT04-M-006",
+     "type": "multiple_choice",
+     "prompt": "イタリアの年こしでは、新しい年のしあわせをねがって、小さく平たい豆を食べることがある。どの豆？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "そら豆",
+       "is_correct": false
+      },
+      {
+       "label": "えんどう豆",
+       "is_correct": false
+      },
+      {
+       "label": "いんげん豆",
+       "is_correct": false
+      },
+      {
+       "label": "レンズ豆",
+       "is_correct": true
+      }
+     ],
+     "explanation": "年こしに、レンズ豆を食べて新しい年をむかえる人がいるよ。"
+    },
+    {
+     "key": "IT04-M-007",
+     "type": "multiple_choice",
+     "prompt": "イタリアの駅で、出発する列車を電光けいじ板からさがしたよ。列車に乗る場所を知るための数字は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "きっぷに書いたせき番号",
+       "is_correct": false
+      },
+      {
+       "label": "列車の車りょうの数",
+       "is_correct": false
+      },
+      {
+       "label": "ホームの番号",
+       "is_correct": true
+      },
+      {
+       "label": "列車がとまる駅の数",
+       "is_correct": false
+      }
+     ],
+     "explanation": "出発のけいじ板でホームの番号を見つけられるよ。"
+    },
+    {
+     "key": "IT04-M-008",
+     "type": "multiple_choice",
+     "prompt": "ヴィアレッジョのカーニバルでは、大きな人形を車にのせる。形を作るために、のりで重ねてはるざいりょうは何？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "金ぞくの板",
+       "is_correct": false
+      },
+      {
+       "label": "ガラス",
+       "is_correct": false
+      },
+      {
+       "label": "紙",
+       "is_correct": true
+      },
+      {
+       "label": "石のかけら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "人形の表面などは、紙をのりではって作るよ。"
+    },
+    {
+     "key": "IT04-M-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアのサッカー代表がむかしから着てきたシャツ。チームのよび名にもつながる色は何？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "白",
+       "is_correct": false
+      },
+      {
+       "label": "オレンジ",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": false
+      },
+      {
+       "label": "青",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリア代表は、青いシャツの色にちなんだよび名で知られるよ。"
+    },
+    {
+     "key": "IT04-M-010",
+     "type": "multiple_choice",
+     "prompt": "ローマの町には、水が出る口が下に曲がった水のみ場がある。その形を、人の顔のどこにたとえた名前でよぶ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "耳",
+       "is_correct": false
+      },
+      {
+       "label": "目",
+       "is_correct": false
+      },
+      {
+       "label": "口",
+       "is_correct": false
+      },
+      {
+       "label": "はな",
+       "is_correct": true
+      }
+     ],
+     "explanation": "下向きの水の出る口が、はなににているからだよ。"
+    },
+    {
+     "key": "IT04-M-011",
+     "type": "multiple_choice",
+     "prompt": "ジロ・デ・イタリアは、いくつかの日に分け、毎日ちがう区間を走る。こうした一日分の区間を何とよぶ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "レーン",
+       "is_correct": false
+      },
+      {
+       "label": "トラック",
+       "is_correct": false
+      },
+      {
+       "label": "コート",
+       "is_correct": false
+      },
+      {
+       "label": "ステージ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "一日分の区間が一つのステージ。いくつも走って大会が進むよ。"
+    },
+    {
+     "key": "IT04-M-012",
+     "type": "multiple_choice",
+     "prompt": "8月のフェラゴストは夏の行事。町を出てお休みをすごす人たちの行き先として、よく知られている組み合わせは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "学校や図書館",
+       "is_correct": false
+      },
+      {
+       "label": "海べや山",
+       "is_correct": true
+      },
+      {
+       "label": "空港や駅",
+       "is_correct": false
+      },
+      {
+       "label": "市場や工場",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フェラゴストに、海べや山へ休みに出かける人もいるよ。"
+    },
+    {
+     "key": "IT04-M-013",
+     "type": "multiple_choice",
+     "prompt": "イタリアの小学校の教科には、イタリア語のほかにも、外国の言葉を学ぶ教科がある。どの言葉を学ぶ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "えい語",
+       "is_correct": true
+      },
+      {
+       "label": "フランス語",
+       "is_correct": false
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": false
+      },
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの小学校では、教科としてえい語も学ぶよ。"
+    },
+    {
+     "key": "IT04-M-014",
+     "type": "true_false",
+     "prompt": "イタリアでは、12月25日のクリスマスにつづく12月26日も、国のお休みの日になっている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアでは、クリスマスの次の12月26日もしゅく日だよ。"
+    },
+    {
+     "key": "IT04-M-015",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの水上バスの乗り場には、絵のような水にうく台がある。船に近い台は、水面が上がるとどうなる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "水面といっしょに上がる",
+       "is_correct": true
+      },
+      {
+       "label": "水面からはなれて空中にうく",
+       "is_correct": false
+      },
+      {
+       "label": "水面と同じ高さから下へ動く",
+       "is_correct": false
+      },
+      {
+       "label": "水面だけが上がって台はそのまま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水にうく台なら、水の高さに合わせて上や下へ動くよ。",
+     "image": "/quiz/it/it04-waterbus.webp"
+    },
+    {
+     "key": "IT04-M-016",
+     "type": "multiple_choice",
+     "prompt": "ヴィアレッジョでは、大きなかざりをつんだ車の行列を見られるよ。車が進む、おまつりの道はどんなところ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "町から遠い山道",
+       "is_correct": false
+      },
+      {
+       "label": "りくの下のトンネル",
+       "is_correct": false
+      },
+      {
+       "label": "広い田んぼの間の一本道",
+       "is_correct": false
+      },
+      {
+       "label": "海べにそった広い通り",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ヴィアレッジョの行列は、海べにそった通りを進むよ。"
+    },
+    {
+     "key": "IT04-M-017",
+     "type": "multiple_choice",
+     "prompt": "1956年に、イタリアではじめて冬のオリンピックがひらかれた。雪山に近い、どの町だった？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "トリノ",
+       "is_correct": false
+      },
+      {
+       "label": "ボルツァーノ",
+       "is_correct": false
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "コルティーナ・ダンペッツォ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアはじめての冬のオリンピックは、1956年のコルティーナだったよ。"
+    },
+    {
+     "key": "IT04-M-018",
+     "type": "multiple_choice",
+     "prompt": "イタリアの通りにある新聞の小さな売り場。新聞とならんで、毎週や毎月、新しい号が出る読み物は何？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "教科書",
+       "is_correct": false
+      },
+      {
+       "label": "地図帳",
+       "is_correct": false
+      },
+      {
+       "label": "じてん",
+       "is_correct": false
+      },
+      {
+       "label": "ざっし",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアでも、新聞とざっしを同じ売り場で買えるよ。"
+    },
+    {
+     "key": "IT04-M-019",
+     "type": "multiple_choice",
+     "prompt": "ローマからミラノまで、高速列車で行くよ。乗りかえをへらしたいときにえらべる行き方は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "乗りかえなしの列車で行く",
+       "is_correct": true
+      },
+      {
+       "label": "列車と船を乗りついで行く",
+       "is_correct": false
+      },
+      {
+       "label": "町の中の電車を乗りつぐ",
+       "is_correct": false
+      },
+      {
+       "label": "ふつうの列車を何度も乗りつぐ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマとミラノを乗りかえなしでつなぐ高速列車があるよ。"
+    },
+    {
+     "key": "IT04-M-020",
+     "type": "multiple_choice",
+     "prompt": "イタリアの男子サッカー代表がワールドカップではじめてゆうしょうしたのは、イタリアで開かれた大会だった。何年？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "1930年",
+       "is_correct": false
+      },
+      {
+       "label": "1954年",
+       "is_correct": false
+      },
+      {
+       "label": "1970年",
+       "is_correct": false
+      },
+      {
+       "label": "1934年",
+       "is_correct": true
+      }
+     ],
+     "explanation": "1934年、イタリアの大会でイタリア代表がはつゆうしょうしたよ。"
+    },
+    {
+     "key": "IT04-M-021",
+     "type": "multiple_choice",
+     "prompt": "北イタリアのボルツァーノでは、クリスマスが近づくと広場に木の小屋がならぶ。小屋は何に使われる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "大きな船に乗るための入口",
+       "is_correct": false
+      },
+      {
+       "label": "かざりやおかしを売る店",
+       "is_correct": true
+      },
+      {
+       "label": "雪で遊ぶ子のための学校",
+       "is_correct": false
+      },
+      {
+       "label": "まつりのあとにねむる家",
+       "is_correct": false
+      }
+     ],
+     "explanation": "クリスマスの市場では、木の小屋がお店になって品物がならぶよ。"
+    },
+    {
+     "key": "IT04-M-022",
+     "type": "multiple_choice",
+     "prompt": "ベファーナの昔のお話では、おかしのほかに、ある黒いかたまりがくつ下の中に出てくる。何のかたまり？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "火山の石",
+       "is_correct": false
+      },
+      {
+       "label": "土",
+       "is_correct": false
+      },
+      {
+       "label": "すみ",
+       "is_correct": true
+      },
+      {
+       "label": "こしょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ベファーナの昔のお話には、黒いすみのかたまりも出てくるよ。"
+    },
+    {
+     "key": "IT04-M-023",
+     "type": "multiple_choice",
+     "prompt": "冬の大会があったトリノのまわりで、細長い板を足につけ、雪のさか道をすべり下りる。このスポーツは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アルペンスキー",
+       "is_correct": true
+      },
+      {
+       "label": "ボブスレー",
+       "is_correct": false
+      },
+      {
+       "label": "スピードスケート",
+       "is_correct": false
+      },
+      {
+       "label": "クロスカントリースキー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アルペンスキーでは、雪のさか道をすべり下りて速さをきそうよ。"
+    },
+    {
+     "key": "IT04-M-024",
+     "type": "multiple_choice",
+     "prompt": "イタリアの小学校でも、声で歌ったり、音を出す道具を使ったりする。どの教科の学びに入る？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "音楽",
+       "is_correct": true
+      },
+      {
+       "label": "体育",
+       "is_correct": false
+      },
+      {
+       "label": "地理",
+       "is_correct": false
+      },
+      {
+       "label": "算数",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの小学校の音楽では、歌や楽きを使った学びがあるよ。"
+    },
+    {
+     "key": "IT04-M-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアの電気で走るろ面電車を見上げると、屋根の上の道具が、通りの上をのびる線にふれている。何のため？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "車りんを持ち上げるため",
+       "is_correct": false
+      },
+      {
+       "label": "通りの目じるしを見やすくするため",
+       "is_correct": false
+      },
+      {
+       "label": "屋根を雨から守るため",
+       "is_correct": false
+      },
+      {
+       "label": "電気をもらうため",
+       "is_correct": true
+      }
+     ],
+     "explanation": "電気で走るろ面電車は、上にある線から電気を受けるものがあるよ。"
+    },
+    {
+     "key": "IT04-M-026",
+     "type": "multiple_choice",
+     "prompt": "イタリアでは、軽い食べ物などを前にして、友だちと話す「アペリティーヴォ」を楽しむ人がいる。よく見られる時間は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "昼ごはんのあとすぐ",
+       "is_correct": false
+      },
+      {
+       "label": "夜中に目がさめたとき",
+       "is_correct": false
+      },
+      {
+       "label": "朝ごはんの前",
+       "is_correct": false
+      },
+      {
+       "label": "夕ごはんの前",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アペリティーヴォは、夕ごはんの前を楽しむ時間でもあるよ。"
+    },
+    {
+     "key": "IT04-M-027",
+     "type": "multiple_choice",
+     "prompt": "きょうわ国きねん日には、国の式やパレードが、フォーリ・インペリアーリという通りの近くでひらかれる。その都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ローマ",
+       "is_correct": true
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "トリノ",
+       "is_correct": false
+      },
+      {
+       "label": "フィレンツェ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "きょうわ国きねん日の国の式やパレードは、ローマで行われるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 25,
+   "theme_key": "heritage",
+   "theme_name": "食べ物・名物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT05-M-001",
+     "type": "multiple_choice",
+     "prompt": "イタリアの「フジッリ」は短いパスタ。手でものをねじった形ににているのはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "半分に切った貝の形",
+       "is_correct": false
+      },
+      {
+       "label": "ちょうちょの形",
+       "is_correct": false
+      },
+      {
+       "label": "らせんの形",
+       "is_correct": true
+      },
+      {
+       "label": "平たい板の形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フジッリは、くるくるねじれた形のパスタだよ。"
+    },
+    {
+     "key": "IT05-M-002",
+     "type": "multiple_choice",
+     "prompt": "ゴルゴンゾーラを切ると、青みがかったすじが見える。何のはたらきでできるすじ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "青のり",
+       "is_correct": false
+      },
+      {
+       "label": "青かび",
+       "is_correct": true
+      },
+      {
+       "label": "青いこしょう",
+       "is_correct": false
+      },
+      {
+       "label": "青い葉っぱ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゴルゴンゾーラの青っぽいすじは、青かびのはたらきでできるよ。"
+    },
+    {
+     "key": "IT05-M-003",
+     "type": "multiple_choice",
+     "prompt": "ヴェネト州の「リージ・エ・ビージ」は、米とみどり色のまめのりょう理。何を米といっしょににる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "そらまめ",
+       "is_correct": false
+      },
+      {
+       "label": "さやいんげん",
+       "is_correct": false
+      },
+      {
+       "label": "グリーンピース",
+       "is_correct": true
+      },
+      {
+       "label": "えだまめ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェネト州では、米とグリーンピースを合わせるりょう理があるよ。"
+    },
+    {
+     "key": "IT05-M-004",
+     "type": "multiple_choice",
+     "prompt": "ローマの「ピッツァ・アル・タッリオ」は、大きな四角いピッツァを切って売る。切った分のねだんを決めるのに使うのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "切った分の高さ",
+       "is_correct": false
+      },
+      {
+       "label": "切った分の重さ",
+       "is_correct": true
+      },
+      {
+       "label": "切った分のみみの長さ",
+       "is_correct": false
+      },
+      {
+       "label": "切った分の長さ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマでは、切ったピッツァの重さをはかって売る店があるよ。"
+    },
+    {
+     "key": "IT05-M-005",
+     "type": "multiple_choice",
+     "prompt": "南イタリアのソレント半島で、き色のくだものをさがすよ。この半島の名前もついた、かおりのよいくだものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "みかん",
+       "is_correct": false
+      },
+      {
+       "label": "レモン",
+       "is_correct": true
+      },
+      {
+       "label": "あんず",
+       "is_correct": false
+      },
+      {
+       "label": "かりん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ソレント半島は、かおりのよいレモンのさん地だよ。"
+    },
+    {
+     "key": "IT05-M-006",
+     "type": "multiple_choice",
+     "prompt": "円く大きくふくらんだパネットーネを切ったよ。よく見られる、かんそうさせたくだものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ほしなし",
+       "is_correct": false
+      },
+      {
+       "label": "ほしりんご",
+       "is_correct": false
+      },
+      {
+       "label": "ほしバナナ",
+       "is_correct": false
+      },
+      {
+       "label": "ほしぶどう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "昔からのパネットーネの生地には、ほしぶどうなどが入っているよ。"
+    },
+    {
+     "key": "IT05-M-007",
+     "type": "true_false",
+     "prompt": "イタリアのコースの「第一の皿」には、パスタやリゾットが出る。米のりょう理も、この皿に入ることがある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアのコースでは、リゾットのような米のりょう理も第一の皿に入るよ。"
+    },
+    {
+     "key": "IT05-M-008",
+     "type": "multiple_choice",
+     "prompt": "ジェノヴァでパスタと合わせるみどり色のソースを作る。オリーブ油やまつの実といっしょにつぶす葉は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ミント",
+       "is_correct": false
+      },
+      {
+       "label": "タイム",
+       "is_correct": false
+      },
+      {
+       "label": "セロリ",
+       "is_correct": false
+      },
+      {
+       "label": "バジル",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ジェノヴァ風のソースの色とかおりのもとになる葉はバジルだよ。"
+    },
+    {
+     "key": "IT05-M-009",
+     "type": "multiple_choice",
+     "prompt": "南イタリアのプーリア州でよく食べる「オレッキエッテ」。小さなくぼみのある形は、体のどこににている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "鼻",
+       "is_correct": false
+      },
+      {
+       "label": "耳",
+       "is_correct": true
+      },
+      {
+       "label": "ひざ",
+       "is_correct": false
+      },
+      {
+       "label": "ひじ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オレッキエッテは、小さな耳のようなくぼみがあるよ。"
+    },
+    {
+     "key": "IT05-M-010",
+     "type": "multiple_choice",
+     "prompt": "シチリア島の「カンノーロ」に入れるクリームを作りたい。さとうをまぜる、やわらかいチーズは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ゴルゴンゾーラ",
+       "is_correct": false
+      },
+      {
+       "label": "ペコリーノ",
+       "is_correct": false
+      },
+      {
+       "label": "リコッタ",
+       "is_correct": true
+      },
+      {
+       "label": "パルミジャーノ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シチリアのカンノーロには、あまくしたリコッタをつめるよ。"
+    },
+    {
+     "key": "IT05-M-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアの家で使う「モカ」というコーヒーの道具。火にかける前、水はどこに入れる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "道具の下の入れ物",
+       "is_correct": true
+      },
+      {
+       "label": "こなだけを入れるところ",
+       "is_correct": false
+      },
+      {
+       "label": "もち手の中のあな",
+       "is_correct": false
+      },
+      {
+       "label": "道具の上のふた",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水は下に入れるよ。あたためると、お湯がコーヒーのこなを通るよ。"
+    },
+    {
+     "key": "IT05-M-012",
+     "type": "multiple_choice",
+     "prompt": "トスカーナ州の「パンツァネッラ」は、トマトなどのやさいと、かたくなった食べ物を合わせる。何をしめらせて使う？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ポレンタ",
+       "is_correct": false
+      },
+      {
+       "label": "たいた米",
+       "is_correct": false
+      },
+      {
+       "label": "ゆでたパスタ",
+       "is_correct": false
+      },
+      {
+       "label": "パン",
+       "is_correct": true
+      }
+     ],
+     "explanation": "かたくなったパンをしめらせ、やさいと合わせる食べ方があるよ。"
+    },
+    {
+     "key": "IT05-M-013",
+     "type": "multiple_choice",
+     "prompt": "ナポリ風の「マリナーラ」で、トマトの上にのせる、かおりのあるざいりょうの組み合わせは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "バジルと八かく",
+       "is_correct": false
+      },
+      {
+       "label": "パセリとナツメグ",
+       "is_correct": false
+      },
+      {
+       "label": "しょうがとシナモン",
+       "is_correct": false
+      },
+      {
+       "label": "にんにくとオレガノ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ピッツァ・マリナーラには、にんにくやオレガノを使うよ。"
+    },
+    {
+     "key": "IT05-M-014",
+     "type": "multiple_choice",
+     "prompt": "ローマの米のあげ物「スップリ」を温かいうちにわると、糸を引くものが入っている。中にあるのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "リコッタ",
+       "is_correct": false
+      },
+      {
+       "label": "モッツァレラ",
+       "is_correct": true
+      },
+      {
+       "label": "マスカルポーネ",
+       "is_correct": false
+      },
+      {
+       "label": "ペコリーノ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スップリをわると、中のとけたモッツァレラがのびるよ。"
+    },
+    {
+     "key": "IT05-M-015",
+     "type": "multiple_choice",
+     "prompt": "プーリア州の「ブッラータ」は、やわらかいチーズで作ったふくろを切って食べる。中から何が出る？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "すりおろしたチーズと小麦こな",
+       "is_correct": false
+      },
+      {
+       "label": "バターとつぶしたまめ",
+       "is_correct": false
+      },
+      {
+       "label": "パンこなとオリーブ油",
+       "is_correct": false
+      },
+      {
+       "label": "ほぐしたチーズとクリーム",
+       "is_correct": true
+      }
+     ],
+     "explanation": "チーズのふくろには、細くほぐしたチーズとクリームが入るよ。"
+    },
+    {
+     "key": "IT05-M-016",
+     "type": "multiple_choice",
+     "prompt": "イタリアのコースで、魚の皿にそえるやさいをたのんだ。このやさいは、コースの中でどんな役目？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "パスタを入れる皿のかわりに使う",
+       "is_correct": false
+      },
+      {
+       "label": "食事のはじめにたん品で出す",
+       "is_correct": false
+      },
+      {
+       "label": "食事の後に口をさっぱりさせる",
+       "is_correct": false
+      },
+      {
+       "label": "主なおかずにつけ合わせる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "やさいなどのつけ合わせは、肉や魚と合わせて食べるよ。"
+    },
+    {
+     "key": "IT05-M-017",
+     "type": "multiple_choice",
+     "prompt": "今はピッツァなどでおなじみのトマト。もともと、どの大りくからヨーロッパにつたわった？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アメリカ大りく",
+       "is_correct": true
+      },
+      {
+       "label": "ユーラシア大りく",
+       "is_correct": false
+      },
+      {
+       "label": "オーストラリア大りく",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカ大りく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トマトはアメリカ大りくの作物で、後にヨーロッパへつたわったよ。"
+    },
+    {
+     "key": "IT05-M-018",
+     "type": "multiple_choice",
+     "prompt": "ヴェローナの名物おかしをさがすよ。上から見て、先が八つある星の形のおかしは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "パンドーロ",
+       "is_correct": true
+      },
+      {
+       "label": "パネットーネ",
+       "is_correct": false
+      },
+      {
+       "label": "コロンバ",
+       "is_correct": false
+      },
+      {
+       "label": "トッローネ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェローナのパンドーロは、先が八つある星の形だよ。"
+    },
+    {
+     "key": "IT05-M-019",
+     "type": "multiple_choice",
+     "prompt": "ボローニャ風の肉のソースとよく合わせる「タリアテッレ」は、どんなパスタ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "細いつつを短く切っためん",
+       "is_correct": false
+      },
+      {
+       "label": "平たいリボンのようなめん",
+       "is_correct": true
+      },
+      {
+       "label": "短くねじっためん",
+       "is_correct": false
+      },
+      {
+       "label": "まるい貝のようなめん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "タリアテッレは、細長くて平たい、リボンににたパスタだよ。"
+    },
+    {
+     "key": "IT05-M-020",
+     "type": "multiple_choice",
+     "prompt": "リグーリア州などの「ファリナータ」は、丸くうすくやくりょう理。水にまぜる、まめをひいたこなは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "小豆のこな",
+       "is_correct": false
+      },
+      {
+       "label": "グリーンピースのこな",
+       "is_correct": false
+      },
+      {
+       "label": "いんげんまめのこな",
+       "is_correct": false
+      },
+      {
+       "label": "ひよこまめのこな",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ファリナータは、ひよこまめのこなを水とまぜてうすくやくよ。"
+    },
+    {
+     "key": "IT05-M-021",
+     "type": "multiple_choice",
+     "prompt": "イタリアのカフェの朝ごはんで、カプチーノといっしょに「コルネット」というあまいパンが出る。よく見られる形は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "平たい星の形",
+       "is_correct": false
+      },
+      {
+       "label": "あなの空いたわの形",
+       "is_correct": false
+      },
+      {
+       "label": "まん丸なボールの形",
+       "is_correct": false
+      },
+      {
+       "label": "三日月の形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "コルネットは、三日月のように曲がった形で出ることがあるよ。"
+    },
+    {
+     "key": "IT05-M-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、麦をいっていれるコーヒー風ののみ物がある。よく使う麦は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "オーツ麦",
+       "is_correct": false
+      },
+      {
+       "label": "小麦",
+       "is_correct": false
+      },
+      {
+       "label": "ライ麦",
+       "is_correct": false
+      },
+      {
+       "label": "大麦",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大麦をいって作るのみ物が、コーヒーのように出ることがあるよ。"
+    },
+    {
+     "key": "IT05-M-023",
+     "type": "multiple_choice",
+     "prompt": "ケチャップの味で日本に広まったスパゲッティ・ナポリタン。発しょうの地の一つとして知られる、東京の南にある港町は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "神戸",
+       "is_correct": false
+      },
+      {
+       "label": "長さき",
+       "is_correct": false
+      },
+      {
+       "label": "名古屋",
+       "is_correct": false
+      },
+      {
+       "label": "横はま",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ナポリタンは日本生まれで、横はまの名物としても知られているよ。"
+    },
+    {
+     "key": "IT05-M-024",
+     "type": "multiple_choice",
+     "prompt": "シチリア島で作るブラッドオレンジ。赤い色を出すことと、この実の育つ場所の昼と夜は、どうかかわる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "昼と夜の気温のちがいが色にかかわる",
+       "is_correct": true
+      },
+      {
+       "label": "昼と夜が同じ長さなら赤くなる",
+       "is_correct": false
+      },
+      {
+       "label": "夜に畑を明るくすると外から赤くなる",
+       "is_correct": false
+      },
+      {
+       "label": "昼に気温が下がるほど緑の色が出る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "昼と夜の気温のちがいが、実の赤い色づきにかかわるよ。"
+    },
+    {
+     "key": "IT05-M-025",
+     "type": "multiple_choice",
+     "prompt": "名前が「ペコリーノ」で始まる、イタリアのチーズ。どんな動物のちちを使う？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "水牛",
+       "is_correct": false
+      },
+      {
+       "label": "ひつじ",
+       "is_correct": true
+      },
+      {
+       "label": "牛",
+       "is_correct": false
+      },
+      {
+       "label": "ヤギ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ペコリーノは、ひつじのちちで作るチーズのなかまだよ。"
+    },
+    {
+     "key": "IT05-M-026",
+     "type": "multiple_choice",
+     "prompt": "ティラミスの下の生地に、コーヒーをしみこませる。よく使う、細長くて軽いやきがしは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アマレッティ",
+       "is_correct": false
+      },
+      {
+       "label": "カンノーロ",
+       "is_correct": false
+      },
+      {
+       "label": "サヴォイアルディ",
+       "is_correct": true
+      },
+      {
+       "label": "パンドーロ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サヴォイアルディという細長いやきがしに、コーヒーをしみこませるよ。"
+    },
+    {
+     "key": "IT05-M-027",
+     "type": "multiple_choice",
+     "prompt": "リゾットの米をスープでにるよ。ミラノ風リゾットの作り方では、なべにスープをどう足す？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "米を取り出してから足す",
+       "is_correct": false
+      },
+      {
+       "label": "火を止めたあと、全部入れる",
+       "is_correct": false
+      },
+      {
+       "label": "へってきたら少しずつ足す",
+       "is_correct": true
+      },
+      {
+       "label": "やき上げてから上にかける",
+       "is_correct": false
+      }
+     ],
+     "explanation": "米がスープをすってきたら、少しずつ足して火を通すよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 26,
+   "theme_key": "heritage",
+   "theme_name": "観光地・都市・文化",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT06-M-001",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの絵のように、カナル・グランデにかかる、屋根のある石のはしは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リアルトばし",
+       "is_correct": true
+      },
+      {
+       "label": "ため息のはし",
+       "is_correct": false
+      },
+      {
+       "label": "ヴェッキオばし",
+       "is_correct": false
+      },
+      {
+       "label": "アッカデーミアばし",
+       "is_correct": false
+      }
+     ],
+     "explanation": "リアルトばしの上には、屋根のある店がならぶよ。",
+     "image": "/quiz/it/it06-canal.webp"
+    },
+    {
+     "key": "IT06-M-002",
+     "type": "multiple_choice",
+     "prompt": "ピサのしゃとうは、広場の大せいどうのそばに立つよ。もともと、何をならすためのとうとして作られた？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "大きなシンバル",
+       "is_correct": false
+      },
+      {
+       "label": "かね",
+       "is_correct": true
+      },
+      {
+       "label": "大きなたいこ",
+       "is_correct": false
+      },
+      {
+       "label": "ふえ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピサのしゃとうは、大せいどうのかねをならすためのとうだよ。",
+     "image": "/quiz/it/it06-pisa.webp"
+    },
+    {
+     "key": "IT06-M-003",
+     "type": "multiple_choice",
+     "prompt": "ローマのパンテオンで上を向くよ。ドームのてっぺんから日光を入れるものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "正方形のまど",
+       "is_correct": false
+      },
+      {
+       "label": "丸いあな",
+       "is_correct": true
+      },
+      {
+       "label": "とうめいなやね全体",
+       "is_correct": false
+      },
+      {
+       "label": "四角いとびら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ドームのてっぺんの丸いあなから、日光が入るよ。"
+    },
+    {
+     "key": "IT06-M-004",
+     "type": "multiple_choice",
+     "prompt": "古い町ポンペイに、はいなどをふらせた火山は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヴルカーノ山",
+       "is_correct": false
+      },
+      {
+       "label": "ヴェスヴィオ山",
+       "is_correct": true
+      },
+      {
+       "label": "エトナ山",
+       "is_correct": false
+      },
+      {
+       "label": "ストロンボリ山",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポンペイの近くにある火山は、ヴェスヴィオ山だよ。"
+    },
+    {
+     "key": "IT06-M-005",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェの『ダビデぞう』は、ミケランジェロが一つの大きな石からほり出した。使った石は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "すな岩",
+       "is_correct": false
+      },
+      {
+       "label": "こくよう石",
+       "is_correct": false
+      },
+      {
+       "label": "大理石",
+       "is_correct": true
+      },
+      {
+       "label": "かこう岩",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ミケランジェロは、大理石のかたまりをほってぞうを作ったよ。"
+    },
+    {
+     "key": "IT06-M-006",
+     "type": "true_false",
+     "prompt": "プーリア州のカステル・デル・モンテでは、中心のたて物を上から見ると、外がわの形には角が六つある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カステル・デル・モンテの中心のたて物には、角が八つあるよ。"
+    },
+    {
+     "key": "IT06-M-007",
+     "type": "multiple_choice",
+     "prompt": "クレモナのはく物館に、ストラディヴァリが作ったものがある。その一つは、げんをゆみでこする、どんながっき？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ハープ",
+       "is_correct": false
+      },
+      {
+       "label": "ギター",
+       "is_correct": false
+      },
+      {
+       "label": "バイオリン",
+       "is_correct": true
+      },
+      {
+       "label": "マンドリン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ストラディヴァリは、バイオリンなどを作った人だよ。"
+    },
+    {
+     "key": "IT06-M-008",
+     "type": "multiple_choice",
+     "prompt": "『ピノッキオのぼうけん』の原作を書いた、イタリアの作家は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サルガーリ",
+       "is_correct": false
+      },
+      {
+       "label": "コッローディ",
+       "is_correct": true
+      },
+      {
+       "label": "デ・アミーチス",
+       "is_correct": false
+      },
+      {
+       "label": "ボッカッチョ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『ピノッキオのぼうけん』を書いたのは、コッローディだよ。"
+    },
+    {
+     "key": "IT06-M-009",
+     "type": "multiple_choice",
+     "prompt": "日本がぶたいのオペラ『ちょうちょうふ人』の曲を書いた、イタリアの作曲家は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヴィヴァルディ",
+       "is_correct": false
+      },
+      {
+       "label": "プッチーニ",
+       "is_correct": true
+      },
+      {
+       "label": "ヴェルディ",
+       "is_correct": false
+      },
+      {
+       "label": "ロッシーニ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアのプッチーニが、日本をぶたいにしたオペラの曲を書いたよ。"
+    },
+    {
+     "key": "IT06-M-010",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェの大せいどうを見上げた。絵の赤茶色のドームをせっけいしたのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ヴァザーリ",
+       "is_correct": false
+      },
+      {
+       "label": "ブルネレスキ",
+       "is_correct": true
+      },
+      {
+       "label": "パッラーディオ",
+       "is_correct": false
+      },
+      {
+       "label": "ベルニーニ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "大きなドームのせっけいをした人はブルネレスキだよ。",
+     "image": "/quiz/it/it06-florence.webp"
+    },
+    {
+     "key": "IT06-M-011",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのムラーノ島には、工げい品のはく物館がある。玉やうつわなど、何を使った品の作り方が見られる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ガラス",
+       "is_correct": true
+      },
+      {
+       "label": "ぬの",
+       "is_correct": false
+      },
+      {
+       "label": "竹",
+       "is_correct": false
+      },
+      {
+       "label": "紙",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ムラーノ島では、ガラスでうつわやかざりなどを作ってきたよ。"
+    },
+    {
+     "key": "IT06-M-012",
+     "type": "multiple_choice",
+     "prompt": "コロッセオの中では、広いまん中を取りかこむように、だんだんのせきがあった。上のせきが高くなっていると、どんなよいことがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "人が来ても声がまったく聞こえない",
+       "is_correct": false
+      },
+      {
+       "label": "まん中へ雨水が流れこまない",
+       "is_correct": false
+      },
+      {
+       "label": "まん中の広い場所が見やすい",
+       "is_correct": true
+      },
+      {
+       "label": "外がわのかべを歩きやすい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "せきが少しずつ高くなると、うしろからでもまん中を見やすいよ。",
+     "image": "/quiz/it/it06-colo.webp"
+    },
+    {
+     "key": "IT06-M-013",
+     "type": "multiple_choice",
+     "prompt": "ポンペイでは、むかしのパン屋さんのあとも見つかった。小麦をこなにするとき、使った大きな道具は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "水がめ",
+       "is_correct": false
+      },
+      {
+       "label": "木のはこ",
+       "is_correct": false
+      },
+      {
+       "label": "石うす",
+       "is_correct": true
+      },
+      {
+       "label": "鉄のかぎ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パン屋さんでは、大きな石うすで小麦をひいていたよ。"
+    },
+    {
+     "key": "IT06-M-014",
+     "type": "multiple_choice",
+     "prompt": "レオナルド・ダ・ヴィンチの『さいごのばんさん』がのこる、イタリアの都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ミラノ",
+       "is_correct": true
+      },
+      {
+       "label": "トリノ",
+       "is_correct": false
+      },
+      {
+       "label": "ジェノヴァ",
+       "is_correct": false
+      },
+      {
+       "label": "ナポリ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『さいごのばんさん』は、今もミラノのたて物にのこっているよ。"
+    },
+    {
+     "key": "IT06-M-015",
+     "type": "multiple_choice",
+     "prompt": "シエナのカンポ広場を上から見る。まるみのある広場は、海で見つかるどんなものににた形？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "貝がら",
+       "is_correct": true
+      },
+      {
+       "label": "丸いサンゴ",
+       "is_correct": false
+      },
+      {
+       "label": "星の形のヒトデ",
+       "is_correct": false
+      },
+      {
+       "label": "ほそい海そう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カンポ広場は、広がった貝がらのような形をしているよ。"
+    },
+    {
+     "key": "IT06-M-016",
+     "type": "multiple_choice",
+     "prompt": "プッチーニのオペラ『ラ・ボエーム』では、わかい画家や詩人が町でくらしている。ぶ台になるフランスの都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "リヨン",
+       "is_correct": false
+      },
+      {
+       "label": "マルセイユ",
+       "is_correct": false
+      },
+      {
+       "label": "ボルドー",
+       "is_correct": false
+      },
+      {
+       "label": "パリ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "『ラ・ボエーム』は、パリにくらすわかい人たちの物語だよ。"
+    },
+    {
+     "key": "IT06-M-017",
+     "type": "multiple_choice",
+     "prompt": "昔、だてまさむねの使いとして、日本からローマへ行った人がいる。せん台市はく物館にその人のしりょうがのこる。だれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "いとうマンショ",
+       "is_correct": false
+      },
+      {
+       "label": "ジョン万じろう",
+       "is_correct": false
+      },
+      {
+       "label": "はせくらつねなが",
+       "is_correct": true
+      },
+      {
+       "label": "山田ながまさ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "はせくらつねながは、だてまさむねの使いでヨーロッパへ行ったよ。"
+    },
+    {
+     "key": "IT06-M-018",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェゆかりのダンテが書いた長い詩は、語り手が旅をする形で進んでいく。その作品の名前は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "『クオレ』",
+       "is_correct": false
+      },
+      {
+       "label": "『ピノッキオのぼうけん』",
+       "is_correct": false
+      },
+      {
+       "label": "『神曲』",
+       "is_correct": true
+      },
+      {
+       "label": "『デカメロン』",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ダンテの『神曲』は、旅をする形でかかれた長い詩だよ。"
+    },
+    {
+     "key": "IT06-M-019",
+     "type": "multiple_choice",
+     "prompt": "絵のトレビのいずみでは、池のそばに岩山のような石がある。石の上や間に見えるかざりは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "町の地図をほった板",
+       "is_correct": false
+      },
+      {
+       "label": "人や馬の形のぞう",
+       "is_correct": true
+      },
+      {
+       "label": "色のついた丸いまど",
+       "is_correct": false
+      },
+      {
+       "label": "たいまつをならべた台",
+       "is_correct": false
+      }
+     ],
+     "explanation": "岩をかたどった石の間に、人や馬の形をしたぞうがあるよ。",
+     "image": "/quiz/it/it06-trevi.webp"
+    },
+    {
+     "key": "IT06-M-020",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの水の道にかかる「ため息のはし」。歩く所を外から見ると、どんな作り？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "足もとがあみでおおわれている",
+       "is_correct": false
+      },
+      {
+       "label": "両がわがすべて水でできている",
+       "is_correct": false
+      },
+      {
+       "label": "かべとやねでおおわれている",
+       "is_correct": true
+      },
+      {
+       "label": "やねだけがつり下げられている",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ため息のはしは、両がわにかべがあり、上にはやねもあるよ。"
+    },
+    {
+     "key": "IT06-M-021",
+     "type": "multiple_choice",
+     "prompt": "ミラノの大せいどうを作る石は、遠くのカンドーリアで取った。外から見る白っぽい石は何？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "石かい岩",
+       "is_correct": false
+      },
+      {
+       "label": "すな岩",
+       "is_correct": false
+      },
+      {
+       "label": "げんぶ岩",
+       "is_correct": false
+      },
+      {
+       "label": "大理石",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ミラノの大せいどうには、カンドーリアの大理石が使われたよ。"
+    },
+    {
+     "key": "IT06-M-022",
+     "type": "multiple_choice",
+     "prompt": "ポンペイで見つかった、食べ物をあつかう店。石の台に、大きなつぼがいくつもはまっていた。何を入れるため？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "食べ物やのみ物",
+       "is_correct": true
+      },
+      {
+       "label": "店を直すためのれんが",
+       "is_correct": false
+      },
+      {
+       "label": "店の戸のかぎ",
+       "is_correct": false
+      },
+      {
+       "label": "道をそうじする道具",
+       "is_correct": false
+      }
+     ],
+     "explanation": "店では、大きなつぼに食べ物やのみ物を入れていたよ。"
+    },
+    {
+     "key": "IT06-M-023",
+     "type": "multiple_choice",
+     "prompt": "ボッティチェリの『ヴィーナスのたん生』を見に、フィレンツェへ行くよ。作品がある美じゅつ館は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カポディモンテ美じゅつ館",
+       "is_correct": false
+      },
+      {
+       "label": "ボルゲーゼ美じゅつ館",
+       "is_correct": false
+      },
+      {
+       "label": "ウフィツィ美じゅつ館",
+       "is_correct": true
+      },
+      {
+       "label": "ブレラ絵画館",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『ヴィーナスのたん生』は、ウフィツィ美じゅつ館にあるよ。"
+    },
+    {
+     "key": "IT06-M-024",
+     "type": "multiple_choice",
+     "prompt": "アルベロベッロの昔ながらの家「トゥルッリ」の石を、どうやってつみ上げた？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "石と木の板をかわるがわるつむ",
+       "is_correct": false
+      },
+      {
+       "label": "つなぎのぬり物を使わずに石をつむ",
+       "is_correct": true
+      },
+      {
+       "label": "石を木の箱につめたままならべる",
+       "is_correct": false
+      },
+      {
+       "label": "石をひもでつないでからならべる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "昔ながらのトゥルッリは、石をつなぐぬり物を使わずに作るよ。",
+     "image": "/quiz/it/it06-trullo.webp"
+    },
+    {
+     "key": "IT06-M-025",
+     "type": "multiple_choice",
+     "prompt": "ヴェルディのオペラ『アイーダ』は、遠い国の昔のお話。川のそばや王のいる場所などが出てくる。ぶ台はどの国？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エジプト",
+       "is_correct": true
+      },
+      {
+       "label": "イタリア",
+       "is_correct": false
+      },
+      {
+       "label": "オーストリア",
+       "is_correct": false
+      },
+      {
+       "label": "スペイン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『アイーダ』は、古代のエジプトをぶ台にしたオペラだよ。"
+    },
+    {
+     "key": "IT06-M-026",
+     "type": "multiple_choice",
+     "prompt": "デ・アミーチスの『クオレ』は、エンリーコという子の毎日のくらしをえがく。中心になるのは、何を読む形？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エンリーコへの地図",
+       "is_correct": false
+      },
+      {
+       "label": "エンリーコの日記",
+       "is_correct": true
+      },
+      {
+       "label": "町の人の名ぼ",
+       "is_correct": false
+      },
+      {
+       "label": "学校のきまりの本",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『クオレ』は、男の子の学校生活などを日記の形でえがくよ。"
+    },
+    {
+     "key": "IT06-M-027",
+     "type": "multiple_choice",
+     "prompt": "京都市は、たがいに文化を知るため、昔からの美じゅつやたて物がのこるイタリアの都市と姉妹都市になった。どこ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "フィレンツェ",
+       "is_correct": true
+      },
+      {
+       "label": "ナポリ",
+       "is_correct": false
+      },
+      {
+       "label": "ヴェネツィア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "京都市とフィレンツェ市は、姉妹都市として交流してきたよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 27,
+   "theme_key": "geography",
+   "theme_name": "自然・動物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT07-M-001",
+     "type": "multiple_choice",
+     "prompt": "イタリア半島のまん中近くを、北から南へ長くつづく山のならびがある。その名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アルプス山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "ピレネー山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "カルパティア山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "アペニン山みゃく",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アペニン山みゃくは、イタリア半島を長く通っているよ。"
+    },
+    {
+     "key": "IT07-M-002",
+     "type": "multiple_choice",
+     "prompt": "この絵の火山はエトナ山。メッシーナの海きょうをわたった先の、大きな島にある。その島は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "エルバ島",
+       "is_correct": false
+      },
+      {
+       "label": "シチリア島",
+       "is_correct": true
+      },
+      {
+       "label": "カプリ島",
+       "is_correct": false
+      },
+      {
+       "label": "サルデーニャ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エトナ山は、シチリア島の東のほうにあるよ。",
+     "image": "/quiz/it/it07-etna.webp"
+    },
+    {
+     "key": "IT07-M-003",
+     "type": "multiple_choice",
+     "prompt": "イタリアの川を長さでくらべるよ。北の広い平地を西から東へ流れる、イタリアでいちばん長い川は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "テヴェレ川",
+       "is_correct": false
+      },
+      {
+       "label": "ポー川",
+       "is_correct": true
+      },
+      {
+       "label": "アディジェ川",
+       "is_correct": false
+      },
+      {
+       "label": "アルノ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポー川は、イタリアでいちばん長い川だよ。"
+    },
+    {
+     "key": "IT07-M-004",
+     "type": "multiple_choice",
+     "prompt": "イタリアにあるガルダ湖、コモ湖、イゼーオ湖、トラジメーノ湖。水面の広さでくらべると、一番広いのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ガルダ湖",
+       "is_correct": true
+      },
+      {
+       "label": "トラジメーノ湖",
+       "is_correct": false
+      },
+      {
+       "label": "イゼーオ湖",
+       "is_correct": false
+      },
+      {
+       "label": "コモ湖",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガルダ湖は、イタリアで水面の広さが一番大きい湖だよ。"
+    },
+    {
+     "key": "IT07-M-005",
+     "type": "multiple_choice",
+     "prompt": "イタリア半島を東と西から海がかこむ。ヴェネツィアのあるがわで、半島とその東のりくの間に広がる海は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アドリア海",
+       "is_correct": true
+      },
+      {
+       "label": "リグーリア海",
+       "is_correct": false
+      },
+      {
+       "label": "イオニア海",
+       "is_correct": false
+      },
+      {
+       "label": "ティレニア海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アドリア海は、イタリア半島の東がわにあるよ。"
+    },
+    {
+     "key": "IT07-M-006",
+     "type": "multiple_choice",
+     "prompt": "オリーブの葉を手にとって表とうらを見くらべた。うらの方に目立つのは、どんな色合い？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "だいだい色",
+       "is_correct": false
+      },
+      {
+       "label": "銀白色",
+       "is_correct": true
+      },
+      {
+       "label": "赤むらさき",
+       "is_correct": false
+      },
+      {
+       "label": "こい茶色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オリーブの葉のうらは、表より白っぽい銀色に見えるよ。"
+    },
+    {
+     "key": "IT07-M-007",
+     "type": "multiple_choice",
+     "prompt": "アイベックスは岩の多い山を歩くよ。岩の上で足をふんばって立つとき、とくに役に立つ体の部分は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "しっぽ",
+       "is_correct": false
+      },
+      {
+       "label": "つの",
+       "is_correct": false
+      },
+      {
+       "label": "きば",
+       "is_correct": false
+      },
+      {
+       "label": "ひづめ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "足の先のひづめで岩をとらえて、けわしい山を歩けるよ。",
+     "image": "/quiz/it/it07-ibex.webp"
+    },
+    {
+     "key": "IT07-M-008",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアでは、アクア・アルタにそなえて海面の高さの予想が出る。水がいちばん高くなりそうな時を知るには、何を読む？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "その日の町の夕やけの時こく",
+       "is_correct": false
+      },
+      {
+       "label": "山にふる雪の深さの予想",
+       "is_correct": false
+      },
+      {
+       "label": "海面の高さの予想と時こく",
+       "is_correct": true
+      },
+      {
+       "label": "次の春にさく花の予想",
+       "is_correct": false
+      }
+     ],
+     "explanation": "市は、海の水がいつ、どれだけ高くなりそうか知らせているよ。"
+    },
+    {
+     "key": "IT07-M-009",
+     "type": "multiple_choice",
+     "prompt": "地中海に面したイタリアの海べの多くは、地中海せいの気こう。夏と冬の天気のちがいは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "夏はかわきやすく、冬は雨が多い",
+       "is_correct": true
+      },
+      {
+       "label": "夏は雨が多く、冬はかわきやすい",
+       "is_correct": false
+      },
+      {
+       "label": "夏は雪が多く、冬は雨が少ない",
+       "is_correct": false
+      },
+      {
+       "label": "夏も冬も一日中雪がふる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "地中海せいの気こうでは、夏はかわきやすく、雨は冬のほうが多いよ。"
+    },
+    {
+     "key": "IT07-M-010",
+     "type": "multiple_choice",
+     "prompt": "絵の「青のどうくつ」は、光で海が青く見える場所。イタリアのどの島にある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "イスキア島",
+       "is_correct": false
+      },
+      {
+       "label": "エルバ島",
+       "is_correct": false
+      },
+      {
+       "label": "ストロンボリ島",
+       "is_correct": false
+      },
+      {
+       "label": "カプリ島",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カプリ島の海のそばに、青のどうくつの入り口があるよ。",
+     "image": "/quiz/it/it07-grot.webp"
+    },
+    {
+     "key": "IT07-M-011",
+     "type": "multiple_choice",
+     "prompt": "グラン・パラディーゾは、イタリアではじめて作られた国立公園。公園がある山のならびは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カルパティア山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "ピレネー山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "アペニン山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "アルプス山みゃく",
+       "is_correct": true
+      }
+     ],
+     "explanation": "グラン・パラディーゾ国立公園は、イタリア北西部のアルプスにあるよ。"
+    },
+    {
+     "key": "IT07-M-012",
+     "type": "multiple_choice",
+     "prompt": "イタリア半島の南のほうにあるヴェスヴィオ山。どの都市の近くにある火山？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ジェノヴァ",
+       "is_correct": false
+      },
+      {
+       "label": "ナポリ",
+       "is_correct": true
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "フィレンツェ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェスヴィオ山は、ナポリの町や海の近くにあるよ。"
+    },
+    {
+     "key": "IT07-M-013",
+     "type": "multiple_choice",
+     "prompt": "ポー川が海へ流れ出る所を上から見た。海の近くで、川の水の道はどのように広がる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "一本のまま山にもどる",
+       "is_correct": false
+      },
+      {
+       "label": "一つの丸い池で止まる",
+       "is_correct": false
+      },
+      {
+       "label": "いくつかの流れに分かれる",
+       "is_correct": true
+      },
+      {
+       "label": "まっすぐな水路に集まる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポー川は、海へ出る近くで、いくつかの流れに分かれるよ。"
+    },
+    {
+     "key": "IT07-M-014",
+     "type": "multiple_choice",
+     "prompt": "大きなガルダ湖には、水を運びこむ川と、水を外へ流す川がある。湖の南から水を外へ運ぶ川は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ティチーノ川",
+       "is_correct": false
+      },
+      {
+       "label": "ミンチョ川",
+       "is_correct": true
+      },
+      {
+       "label": "サルカ川",
+       "is_correct": false
+      },
+      {
+       "label": "アッダ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "南から流れ出るミンチョ川が、ガルダ湖の水を外へ運ぶよ。"
+    },
+    {
+     "key": "IT07-M-015",
+     "type": "multiple_choice",
+     "prompt": "シチリア島と、イタリア半島のつま先のような場所。二つのりくの間にある、せまい海は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ジブラルタル海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "メッシーナ海きょう",
+       "is_correct": true
+      },
+      {
+       "label": "オトラント海きょう",
+       "is_correct": false
+      },
+      {
+       "label": "ボニファシオ海きょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "メッシーナ海きょうが、シチリア島とイタリア半島を分けているよ。"
+    },
+    {
+     "key": "IT07-M-016",
+     "type": "multiple_choice",
+     "prompt": "アルプスにすむマーモットは、雪の多い冬のあいだ、どうやって春を待つ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "木の上で毎日実をさがす",
+       "is_correct": false
+      },
+      {
+       "label": "あなの中でねむってすごす",
+       "is_correct": true
+      },
+      {
+       "label": "雪の上で毎日草をさがす",
+       "is_correct": false
+      },
+      {
+       "label": "山をおりて海をわたる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "冬の間は、地面の下のすで長くねむって体力を守るよ。"
+    },
+    {
+     "key": "IT07-M-017",
+     "type": "multiple_choice",
+     "prompt": "チンクエ・テッレの海では、水の中までのびるかたい地形に、いろいろな生き物がつく。どんな場所？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "氷がつもる所",
+       "is_correct": false
+      },
+      {
+       "label": "落ち葉でできたおか",
+       "is_correct": false
+      },
+      {
+       "label": "木が生える森",
+       "is_correct": false
+      },
+      {
+       "label": "岩が広がる所",
+       "is_correct": true
+      }
+     ],
+     "explanation": "この海では、岩の多い場所が海の生き物のすみかになるよ。"
+    },
+    {
+     "key": "IT07-M-018",
+     "type": "multiple_choice",
+     "prompt": "アペニンのグラン・サッソでは、高い山の間に「カンポ・インペラトーレ」が広がる。どんな場所？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "木がしげる海べの森",
+       "is_correct": false
+      },
+      {
+       "label": "川が海に出る場所のすな地",
+       "is_correct": false
+      },
+      {
+       "label": "海が深く入った入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "山にかこまれた広い草地",
+       "is_correct": true
+      }
+     ],
+     "explanation": "山にかこまれた高い所に、広い草地があるよ。"
+    },
+    {
+     "key": "IT07-M-019",
+     "type": "multiple_choice",
+     "prompt": "北イタリアの海べの町と、アルプスの高い山で、同じ日の気温をくらべる。高さが上がると、山ではふつうどうなる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "気温が下がる",
+       "is_correct": true
+      },
+      {
+       "label": "気温が上がる",
+       "is_correct": false
+      },
+      {
+       "label": "いつも海と同じになる",
+       "is_correct": false
+      },
+      {
+       "label": "気温は高さでかわらない",
+       "is_correct": false
+      }
+     ],
+     "explanation": "高い所へ上がるほど、ふつう空気の気温はひくくなるよ。"
+    },
+    {
+     "key": "IT07-M-020",
+     "type": "true_false",
+     "prompt": "グラン・パラディーゾの森のカラマツ。葉ははりのように細い。この木は、冬に向かうと葉をおとす。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カラマツは、秋に葉の色がかわり、冬の前に葉をおとすよ。"
+    },
+    {
+     "key": "IT07-M-021",
+     "type": "multiple_choice",
+     "prompt": "ストロンボリ島では、火口から出たよう岩などが、決まったしゃ面を下ることがある。下った先はどこにつながる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "山の上の広い湖",
+       "is_correct": false
+      },
+      {
+       "label": "島より高い岩の上",
+       "is_correct": false
+      },
+      {
+       "label": "島のまわりの海",
+       "is_correct": true
+      },
+      {
+       "label": "山の反たいがわの火口",
+       "is_correct": false
+      }
+     ],
+     "explanation": "よう岩が火山のしゃ面を流れ、海まで来ることがあるよ。"
+    },
+    {
+     "key": "IT07-M-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアのようにじしんが起こる土地で、地下の岩が力を受け、ずれることがある。地面のゆれをつたえるものは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "空を流れていく雨雲",
+       "is_correct": false
+      },
+      {
+       "label": "岩のずれから広がる波",
+       "is_correct": true
+      },
+      {
+       "label": "海にだけ立つ風の波",
+       "is_correct": false
+      },
+      {
+       "label": "土の上を流れる雪どけ水",
+       "is_correct": false
+      }
+     ],
+     "explanation": "地下で岩がずれると、ゆれが波となってまわりへ広がるよ。"
+    },
+    {
+     "key": "IT07-M-023",
+     "type": "multiple_choice",
+     "prompt": "ラツィオ州のボルセーナ湖は、むかし火山があった所に水がたまった湖。水がたまるもととなった地形は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "火山の広いくぼみ",
+       "is_correct": true
+      },
+      {
+       "label": "川が作った細長い谷",
+       "is_correct": false
+      },
+      {
+       "label": "海へつき出たすな地",
+       "is_correct": false
+      },
+      {
+       "label": "山にかかった雲のすきま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ボルセーナ湖は、火山の活動でできた広いくぼみに水がたまった湖だよ。"
+    },
+    {
+     "key": "IT07-M-024",
+     "type": "multiple_choice",
+     "prompt": "ローマを流れるテヴェレ川は、町をすぎて海へ向かう。川の水がさいごに入る海は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ティレニア海",
+       "is_correct": true
+      },
+      {
+       "label": "リグーリア海",
+       "is_correct": false
+      },
+      {
+       "label": "イオニア海",
+       "is_correct": false
+      },
+      {
+       "label": "アドリア海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "テヴェレ川は、ローマから西へ向かい、ティレニア海にそそぐよ。"
+    },
+    {
+     "key": "IT07-M-025",
+     "type": "multiple_choice",
+     "prompt": "フラミンゴが、くちばしをあさい水につけている。水といっしょに口に入った小さな生き物をどう集める？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "足ではさんで取る",
+       "is_correct": false
+      },
+      {
+       "label": "くちばしでこし取る",
+       "is_correct": true
+      },
+      {
+       "label": "水上に出してからつかむ",
+       "is_correct": false
+      },
+      {
+       "label": "羽を広げてかき集める",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水を出しながら、くちばしの中に食べ物をのこすよ。",
+     "image": "/quiz/it/it07-flam.webp"
+    },
+    {
+     "key": "IT07-M-026",
+     "type": "multiple_choice",
+     "prompt": "フラサッシのどうくつで、てんじょうから水が何度もしずくになって落ちた。落ちる場所のゆかで石が大きくなると、どちらへのびる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ゆかと平行に左へ",
+       "is_correct": false
+      },
+      {
+       "label": "ゆかと平行に右へ",
+       "is_correct": false
+      },
+      {
+       "label": "ゆかから上へ",
+       "is_correct": true
+      },
+      {
+       "label": "ゆかから下へ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しずくが落ちた場所に少しずつ石がたまり、ゆかから上へ大きくなるよ。"
+    },
+    {
+     "key": "IT07-M-027",
+     "type": "multiple_choice",
+     "prompt": "チンクエ・テッレの海には、草原のように広がるポシドニアがある。海のそこでどのように生えている？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "根を出して海のそこにとどまる",
+       "is_correct": true
+      },
+      {
+       "label": "岩の上に口でかみつく",
+       "is_correct": false
+      },
+      {
+       "label": "岸の木から葉がのびる",
+       "is_correct": false
+      },
+      {
+       "label": "根を出さず水面にうかぶ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポシドニアは海のそこに根をはり、葉の集まりが草原のように見えるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 28,
+   "theme_key": "heritage",
+   "theme_name": "歴史・産業・科学",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT08-M-001",
+     "type": "multiple_choice",
+     "prompt": "絵のアッピアかい道は、ローマからイタリア南部へ向かう道だった。道を作りのばし、東の海に面した、どの港町までつないだ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リヴォルノ",
+       "is_correct": false
+      },
+      {
+       "label": "ブリンディジ",
+       "is_correct": true
+      },
+      {
+       "label": "ジェノヴァ",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・スペツィア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アッピアかい道は、ローマから港町ブリンディジまでつながったよ。",
+     "image": "/quiz/it/it08-road.webp"
+    },
+    {
+     "key": "IT08-M-002",
+     "type": "multiple_choice",
+     "prompt": "ローマのはじまりのでんせつで、赤ちゃんの兄弟を入れたかごは、流れのある場所へ出された。どの川？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アディジェ川",
+       "is_correct": false
+      },
+      {
+       "label": "ポー川",
+       "is_correct": false
+      },
+      {
+       "label": "テヴェレ川",
+       "is_correct": true
+      },
+      {
+       "label": "アルノ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "でんせつでは、ローマの町を流れるテヴェレ川が出てくるよ。"
+    },
+    {
+     "key": "IT08-M-003",
+     "type": "multiple_choice",
+     "prompt": "ガリレオは、自分で手をくわえたぼうえんきょうを夜空へ向けた。動く小さな星を見つけたのは、何のそば？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "火星",
+       "is_correct": false
+      },
+      {
+       "label": "木星",
+       "is_correct": true
+      },
+      {
+       "label": "金星",
+       "is_correct": false
+      },
+      {
+       "label": "水星",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガリレオは、木星のそばで、木星のまわりを回る小さな星を見つけたよ。",
+     "image": "/quiz/it/it08-tele.webp"
+    },
+    {
+     "key": "IT08-M-004",
+     "type": "multiple_choice",
+     "prompt": "北イタリアのいくつもの田んぼへ水を入れるため、川から水を分けて運ぶ。川から取り入れた水が通るのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "田んぼにつながる水路",
+       "is_correct": true
+      },
+      {
+       "label": "田んぼをまたぐ線路",
+       "is_correct": false
+      },
+      {
+       "label": "田んぼのそばの石の道",
+       "is_correct": false
+      },
+      {
+       "label": "田んぼの間のけもの道",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川の水を水路へ取り入れて、田んぼまで運ぶよ。",
+     "image": "/quiz/it/it08-rice.webp"
+    },
+    {
+     "key": "IT08-M-005",
+     "type": "multiple_choice",
+     "prompt": "ファブリアーノの紙には、紙の中にもようをつけることがある。うすい部分のもようを見やすくするには、紙をどうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "水にぬらす",
+       "is_correct": false
+      },
+      {
+       "label": "黒い板にかぶせる",
+       "is_correct": false
+      },
+      {
+       "label": "かげにおく",
+       "is_correct": false
+      },
+      {
+       "label": "光にかざす",
+       "is_correct": true
+      }
+     ],
+     "explanation": "すかしのもようは、紙を光にかざすと見やすいよ。",
+     "image": "/quiz/it/it08-paper.webp"
+    },
+    {
+     "key": "IT08-M-006",
+     "type": "multiple_choice",
+     "prompt": "1585年にローマをおとずれた「てんしょうけんおう少年しせつ」。日本から来た少年の使いは、何人だった？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "4人",
+       "is_correct": true
+      },
+      {
+       "label": "2人",
+       "is_correct": false
+      },
+      {
+       "label": "8人",
+       "is_correct": false
+      },
+      {
+       "label": "6人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まだ少年だった4人が、日本からヨーロッパへの使いになったよ。"
+    },
+    {
+     "key": "IT08-M-007",
+     "type": "multiple_choice",
+     "prompt": "絵のようなヴォルタの電池では、二しゅるいの金ぞくの板が使われた。その一つが「どう」なら、もう一つは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "銀",
+       "is_correct": false
+      },
+      {
+       "label": "鉄",
+       "is_correct": false
+      },
+      {
+       "label": "金",
+       "is_correct": false
+      },
+      {
+       "label": "あえん",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ヴォルタの電池には、どうとあえんなどの組み合わせが使われたよ。",
+     "image": "/quiz/it/it08-pile.webp"
+    },
+    {
+     "key": "IT08-M-008",
+     "type": "multiple_choice",
+     "prompt": "いくつもの国や土地がまとまり、イタリア王国ができたことを年表に書くよ。何年のできごと？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1911年",
+       "is_correct": false
+      },
+      {
+       "label": "1861年",
+       "is_correct": true
+      },
+      {
+       "label": "1761年",
+       "is_correct": false
+      },
+      {
+       "label": "1811年",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1861年に、イタリア王国ができたことが知らせられたよ。"
+    },
+    {
+     "key": "IT08-M-009",
+     "type": "multiple_choice",
+     "prompt": "ルネサンスのイタリアで、学ぶ人や絵をかく人は、昔の本やぞうをしらべた。どこの古い文化に学んだ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "古代のギリシャやローマ",
+       "is_correct": true
+      },
+      {
+       "label": "古代のインドやペルシャ",
+       "is_correct": false
+      },
+      {
+       "label": "古代の中国や日本",
+       "is_correct": false
+      },
+      {
+       "label": "古代のメキシコやペルー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "古代ギリシャやローマの考え方や作り方から、学ぶ人が多かったよ。"
+    },
+    {
+     "key": "IT08-M-010",
+     "type": "multiple_choice",
+     "prompt": "マルコ・ポーロは長い旅の先で、中国などをおさめていた元の国へ行った。その国の王として旅の話に出てくるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "フビライ",
+       "is_correct": true
+      },
+      {
+       "label": "チンギス・ハン",
+       "is_correct": false
+      },
+      {
+       "label": "オゴデイ",
+       "is_correct": false
+      },
+      {
+       "label": "テムル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルコ・ポーロの旅の話には、元の国のフビライが出てくるよ。"
+    },
+    {
+     "key": "IT08-M-011",
+     "type": "multiple_choice",
+     "prompt": "古代ローマの水道ばしで、水が高い場所から町へ流れるように、水路をどう作った？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "町へ行く前に水路を行き止まりにした",
+       "is_correct": false
+      },
+      {
+       "label": "町から山へ向かって上り下りさせた",
+       "is_correct": false
+      },
+      {
+       "label": "町の方へ少しずつ下がるように作った",
+       "is_correct": true
+      },
+      {
+       "label": "町の方へ少しずつ高く作った",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水が流れるように、水路は進む先のほうを少しずつひくく作ったよ。",
+     "image": "/quiz/it/it08-aqu.webp"
+    },
+    {
+     "key": "IT08-M-012",
+     "type": "multiple_choice",
+     "prompt": "ガリレオは、玉を下へまっすぐ落とすより、かたむいた板の上をころがすと、動きの時間をしらべやすいと考えた。そのわけは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "玉がすぐに見えなくなるから",
+       "is_correct": false
+      },
+      {
+       "label": "動きがゆっくりになるから",
+       "is_correct": true
+      },
+      {
+       "label": "玉がいつも空中に止まるから",
+       "is_correct": false
+      },
+      {
+       "label": "玉が下から上へ動くから",
+       "is_correct": false
+      }
+     ],
+     "explanation": "板の上をころがすと、まっすぐ落ちるより、時間をはかりやすいよ。"
+    },
+    {
+     "key": "IT08-M-013",
+     "type": "multiple_choice",
+     "prompt": "ノンの谷のリンゴ畑では、木に花がさいてから、実が育つ。花が多くさくのはいつごろ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "夏",
+       "is_correct": false
+      },
+      {
+       "label": "春",
+       "is_correct": true
+      },
+      {
+       "label": "冬",
+       "is_correct": false
+      },
+      {
+       "label": "秋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ノンの谷では、春になるとリンゴの木に花がさくよ。"
+    },
+    {
+     "key": "IT08-M-014",
+     "type": "multiple_choice",
+     "prompt": "ローマがはじまったとされるでんせつでは、ロムルスが町を作ったと言われるおかがある。何というおか？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カピトリーノのおか",
+       "is_correct": false
+      },
+      {
+       "label": "パラティーノのおか",
+       "is_correct": true
+      },
+      {
+       "label": "アヴェンティーノのおか",
+       "is_correct": false
+      },
+      {
+       "label": "クイリナーレのおか",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマのでんせつでは、ロムルスはパラティーノのおかに町を作ったよ。"
+    },
+    {
+     "key": "IT08-M-015",
+     "type": "multiple_choice",
+     "prompt": "マルコーニのころのむ線つうしんの合図。短い合図と長い合図を組み合わせ、文字をとどける方ほうは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "色のしん号",
+       "is_correct": false
+      },
+      {
+       "label": "手ばたしん号",
+       "is_correct": false
+      },
+      {
+       "label": "ふえの合図",
+       "is_correct": false
+      },
+      {
+       "label": "モールスしん号",
+       "is_correct": true
+      }
+     ],
+     "explanation": "モールスしん号では、長い合図、短い合図の組み合わせで文字を表すよ。"
+    },
+    {
+     "key": "IT08-M-016",
+     "type": "multiple_choice",
+     "prompt": "1946年に、イタリアを王国のままにするか、王をおかない国にするかを決めた。人びとは、どんな方ほうで決めた？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "国の人が自分の考えにとうひょうした",
+       "is_correct": true
+      },
+      {
+       "label": "地図の上でくじを引いた",
+       "is_correct": false
+      },
+      {
+       "label": "町の名前をならべて先頭をえらんだ",
+       "is_correct": false
+      },
+      {
+       "label": "持っている土地の広さをくらべた",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1946年に、国の人がとうひょうし、きょうわ国になることをえらんだよ。"
+    },
+    {
+     "key": "IT08-M-017",
+     "type": "multiple_choice",
+     "prompt": "はせくらつねながたちは、日本からヨーロッパへ向かうとちゅう、メキシコへ着いた。日本からメキシコまでにわたった海は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "北きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "大西洋",
+       "is_correct": false
+      },
+      {
+       "label": "太平洋",
+       "is_correct": true
+      },
+      {
+       "label": "インド洋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "日本からメキシコまでは船で太平洋をわたったよ。"
+    },
+    {
+     "key": "IT08-M-018",
+     "type": "multiple_choice",
+     "prompt": "カッラーラの山から白い大理石を取り出すよ。運んでからいろいろな形に切れるように、山ではどんな形に切り出す？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "まるい玉の形のかたまり",
+       "is_correct": false
+      },
+      {
+       "label": "細長いとがったかたまり",
+       "is_correct": false
+      },
+      {
+       "label": "大きなわの形のかたまり",
+       "is_correct": false
+      },
+      {
+       "label": "大きな四角いかたまり",
+       "is_correct": true
+      }
+     ],
+     "explanation": "山では、大理石を大きな四角いかたまりに切り出して運ぶよ。"
+    },
+    {
+     "key": "IT08-M-019",
+     "type": "multiple_choice",
+     "prompt": "レオナルド・ダ・ヴィンチの手書きのメモには、文字の向きがよく見る書き方とちがうものがある。読みやすくするには？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "紙を水にひたす",
+       "is_correct": false
+      },
+      {
+       "label": "紙を光にすかす",
+       "is_correct": false
+      },
+      {
+       "label": "かがみにうつして見る",
+       "is_correct": true
+      },
+      {
+       "label": "紙を二つにおる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "かがみにうつすと、左右が入れかわって、読みやすくなるメモがあるよ。"
+    },
+    {
+     "key": "IT08-M-020",
+     "type": "multiple_choice",
+     "prompt": "古代ローマのカラカラよく場には、あたたかい部屋があった。火であたためた空気を、部屋のどこへ通した？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ゆかの下のすきま",
+       "is_correct": true
+      },
+      {
+       "label": "入り口の外の広場",
+       "is_correct": false
+      },
+      {
+       "label": "やねの上の雨水の道",
+       "is_correct": false
+      },
+      {
+       "label": "まどの外の地面",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゆかの下にあたたかい空気を通して、部屋をあたためたよ。"
+    },
+    {
+     "key": "IT08-M-021",
+     "type": "multiple_choice",
+     "prompt": "マルコ・ポーロの旅の話を日本語で読める本がある。その名前は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "『西ゆう記』",
+       "is_correct": false
+      },
+      {
+       "label": "『神曲』",
+       "is_correct": false
+      },
+      {
+       "label": "『デカメロン』",
+       "is_correct": false
+      },
+      {
+       "label": "『東方見聞ろく』",
+       "is_correct": true
+      }
+     ],
+     "explanation": "『東方見聞ろく』では、マルコ・ポーロの旅の話などを読めるよ。"
+    },
+    {
+     "key": "IT08-M-022",
+     "type": "multiple_choice",
+     "prompt": "ピエモンテ州のブドウ畑のけしきは、世界いさんになっている。名前に出てくるロエロとモンフェッラートにならぶ地区は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カンポ・インペラトーレ",
+       "is_correct": false
+      },
+      {
+       "label": "チンクエ・テッレ",
+       "is_correct": false
+      },
+      {
+       "label": "ランゲ",
+       "is_correct": true
+      },
+      {
+       "label": "ヴァル・ド・オルチャ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "世界いさんの名前には、ランゲ、ロエロ、モンフェッラートが入るよ。"
+    },
+    {
+     "key": "IT08-M-023",
+     "type": "multiple_choice",
+     "prompt": "ガリレオは、木星のそばにいた小さな星を、何日も見て記ろくした。木星のそばに見つけた、よく知られる星は全部でいくつ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "一つ",
+       "is_correct": false
+      },
+      {
+       "label": "二つ",
+       "is_correct": false
+      },
+      {
+       "label": "四つ",
+       "is_correct": true
+      },
+      {
+       "label": "六つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガリレオは、木星のまわりを回る、よく知られる四つの星を見つけたよ。"
+    },
+    {
+     "key": "IT08-M-024",
+     "type": "multiple_choice",
+     "prompt": "ファブリアーノで昔の紙のざいりょうを細かくするため、重い木の道具を何度も動かした。昔の工場でその道具を動かす力に使ったのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "かまの上のけむり",
+       "is_correct": false
+      },
+      {
+       "label": "流れる水の力",
+       "is_correct": true
+      },
+      {
+       "label": "冬の雪の重さ",
+       "is_correct": false
+      },
+      {
+       "label": "火をもやした光",
+       "is_correct": false
+      }
+     ],
+     "explanation": "流れる水で水車を回し、紙のざいりょうをたたく道具を動かしたよ。"
+    },
+    {
+     "key": "IT08-M-025",
+     "type": "multiple_choice",
+     "prompt": "イタリア王国ができた1861年ごろ、国の中心として、はじめに国会などがおかれた都市は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "フィレンツェ",
+       "is_correct": false
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "ローマ",
+       "is_correct": false
+      },
+      {
+       "label": "トリノ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリア王国のはじめの首都はトリノだったよ。"
+    },
+    {
+     "key": "IT08-M-026",
+     "type": "multiple_choice",
+     "prompt": "マルコーニのむ線つうしんは、遠くへ合図をとどける研究に役立った。その仕事で、1909年にもらったしょうは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ノーベル化学しょう",
+       "is_correct": false
+      },
+      {
+       "label": "ノーベル文学しょう",
+       "is_correct": false
+      },
+      {
+       "label": "ノーベル物理学しょう",
+       "is_correct": true
+      },
+      {
+       "label": "ノーベル平和しょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルコーニは、1909年にほかの研究者といっしょにノーベル物理学しょうを受けたよ。"
+    },
+    {
+     "key": "IT08-M-027",
+     "type": "multiple_choice",
+     "prompt": "日本のローマ字に使うアルファベットは、昔のローマの人たちが使った文字につながっている。その文字のなかまは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "キリル文字",
+       "is_correct": false
+      },
+      {
+       "label": "アラビア文字",
+       "is_correct": false
+      },
+      {
+       "label": "ラテン文字",
+       "is_correct": true
+      },
+      {
+       "label": "デーヴァナーガリー文字",
+       "is_correct": false
+      }
+     ],
+     "explanation": "日本のローマ字に使う文字は、昔のローマに広まったラテン文字につながるよ。"
+    }
+   ]
+  }
+ ]
+}
