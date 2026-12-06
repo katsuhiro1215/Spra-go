@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { sleighEffects } from "./santa-fx";
 import { chaletTexture, festivalBlock, fairyLamp, horizonTexture, snowTexture, softShadow } from "./santa-town";
 
-import { FIELD_HALF, FINISH_Z, HOUSE_R, GOOD_R, PERFECT_R, TREE_R, type ObstacleKind, type SantaState } from "./santa-engine";
+import { FIELD_HALF, FINISH_Z, HOUSE_R, SPEED_MAX, GOOD_R, PERFECT_R, TREE_R, type ObstacleKind, type SantaState } from "./santa-engine";
 import { ART_HAS_SLED, SLED_ART_ASPECT, SLED_SPRITES, type SledPose } from "./santa-assets";
 
 /**
@@ -775,7 +775,7 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
     const throwing = state.lastThrow !== null && nowMs - throwStartMs < 280;
 
     // スプラ: 曲がっている間と、向きが変わっている間は、左右の絵にする
-    const measured = dt > 0 ? Math.min(22, Math.hypot(x - previousX, z - previousZ) / dt) : 0;
+    const measured = dt > 0 ? Math.min(SPEED_MAX + 2, Math.hypot(x - previousX, z - previousZ) / dt) : 0;
     speed += (measured - speed) * Math.min(1, dt * 5);
     previousX = x;
     previousZ = z;
@@ -846,7 +846,6 @@ export function createSantaScene(container: HTMLElement, state0: SantaState, opt
       else f.to.set(state.lastThrow.toX, 0.3, -state.lastThrow.toZ);
       f.startMs = nowMs + WINDUP_MS;
       f.active = true;
-      f.mesh.visible = true;
       f.mesh.visible = false;
     }
     for (const f of flights) {
