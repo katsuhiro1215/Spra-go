@@ -83,13 +83,13 @@ describe("町のアイテムの絵のキー", () => {
     const keys = [...travel.matchAll(/\['key' => '([a-z_]+)', 'name' => '[^']+', 'condition' => '(?:stage|boss)'\]/g)].map(
       (m) => m[1],
     );
-    expect(keys).toHaveLength(10);
+    expect(keys).toHaveLength(14);
     expect([...SOUVENIR_ART_KEYS].sort()).toEqual(keys.sort());
   });
 
-  it("旅の行き先(config/travel.php)には、乗り物(ship か plane)が5つある", () => {
+  it("旅の行き先(config/travel.php)には、乗り物(ship か plane)が7つある", () => {
     const transports = [...travel.matchAll(/'transport' => '([a-z]+)'/g)].map((m) => m[1]);
-    expect(transports).toHaveLength(5);
+    expect(transports).toHaveLength(7);
     for (const transport of transports) expect(["ship", "plane"]).toContain(transport);
   });
 

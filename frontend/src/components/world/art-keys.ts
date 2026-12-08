@@ -152,6 +152,13 @@ export const ITEM_ART_KEYS = [
   "hot_air_balloon",
   "sailboat",
   "cart_horse_free",
+  // 現代の建物(2026-12-08)
+  "modern_house",
+  "convenience_store",
+  "apartment_block",
+  "office_tower",
+  "department_store",
+  "train_station",
 ] as const;
 
 export type ItemArtKey = (typeof ITEM_ART_KEYS)[number];
@@ -168,6 +175,10 @@ export const SOUVENIR_ART_KEYS = [
   "stonehenge",
   "eiffel",
   "mont_saint_michel",
+  "pisa_tower",
+  "colosseum",
+  "flamenco_dress",
+  "sagrada_familia",
 ] as const;
 
 export type SouvenirArtKey = (typeof SOUVENIR_ART_KEYS)[number];
@@ -322,6 +333,12 @@ export const ITEM_ART_LABELS: Record<ItemArtKey, string> = {
   hot_air_balloon: "気球",
   sailboat: "ヨット",
   cart_horse_free: "花の荷車",
+  modern_house: "モダンハウス",
+  convenience_store: "コンビニ",
+  apartment_block: "マンション",
+  office_tower: "オフィスビル",
+  department_store: "百貨店",
+  train_station: "駅ビル",
 };
 
 /** 絵のカテゴリ(設計書 2026-09-28-town-items 3-2)。config/world.php の asset_categories と必ず一致させる */
@@ -472,6 +489,12 @@ export const ITEM_ART_CATEGORIES: Record<ItemArtKey, ItemCategory> = {
   hot_air_balloon: "vehicle",
   sailboat: "vehicle",
   cart_horse_free: "vehicle",
+  modern_house: "house",
+  convenience_store: "house",
+  apartment_block: "house",
+  office_tower: "landmark",
+  department_store: "landmark",
+  train_station: "landmark",
 };
 
 /** 管理画面の絵の選択肢の名前。カテゴリと、2×2なら大きさを添える(例: 「五重塔（名所・2×2）」) */
@@ -537,6 +560,14 @@ export const ASSET_FOOTPRINTS: Readonly<Partial<Record<ArtKey, number | readonly
   himeji_castle: 3,
   todaiji_hall: 3,
   shuri_castle: 3,
+  colosseum: 2,
+  sagrada_familia: 2,
+  modern_house: 2,
+  convenience_store: 2,
+  apartment_block: 2,
+  office_tower: 2,
+  department_store: 3,
+  train_station: 3,
   flower_shop: 2,
   clinic: 2,
   small_school: 2,

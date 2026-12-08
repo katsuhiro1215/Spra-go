@@ -28,7 +28,7 @@ it('ステージをクリアしている行き先の国を、最初にクリア�
 it('クリアしていない国・行き先でない国・日本は記録しない', function () {
     $profile = createActiveProfile();
     createTravelCountry('gb', 'イギリス');
-    clearCountryStage($profile, createTravelCountry('it', 'イタリア'), '初級', false);
+    clearCountryStage($profile, createTravelCountry('pt', 'ポルトガル'), '初級', false);
     clearCountryStage($profile, createTravelCountry('jp', '日本'), '初級', true);
     ProfileStageProgress::create([
         'user_profile_id' => $profile->id,

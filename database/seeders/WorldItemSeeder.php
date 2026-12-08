@@ -143,6 +143,13 @@ class WorldItemSeeder extends Seeder
             ['name' => '駅の小屋', 'price' => 300, 'min_level' => 9, 'asset_key' => 'station_hut'],
             ['name' => '消防小屋', 'price' => 330, 'min_level' => 10, 'asset_key' => 'fire_station'],
             ['name' => '交番', 'price' => 320, 'min_level' => 10, 'asset_key' => 'koban'],
+            // 現代の建物(2026-12-08)
+            ['name' => 'モダンハウス', 'price' => 420, 'min_level' => 11, 'asset_key' => 'modern_house'],
+            ['name' => 'コンビニ', 'price' => 360, 'min_level' => 11, 'asset_key' => 'convenience_store'],
+            ['name' => 'マンション', 'price' => 480, 'min_level' => 12, 'asset_key' => 'apartment_block'],
+            ['name' => 'オフィスビル', 'price' => 600, 'min_level' => 14, 'asset_key' => 'office_tower'],
+            ['name' => '百貨店', 'price' => 900, 'min_level' => 16, 'asset_key' => 'department_store'],
+            ['name' => '駅ビル', 'price' => 950, 'min_level' => 16, 'asset_key' => 'train_station'],
             ['name' => '座る猫', 'price' => 40, 'min_level' => 3, 'asset_key' => 'cat_sitting'],
             ['name' => '座る犬', 'price' => 40, 'min_level' => 3, 'asset_key' => 'dog_sitting'],
             ['name' => 'ニワトリ', 'price' => 35, 'min_level' => 2, 'asset_key' => 'hen'],
