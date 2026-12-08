@@ -1,0 +1,5310 @@
+{
+ "country_name": "スペイン",
+ "country_code": "ES",
+ "difficulty": "中級",
+ "stages": [
+  {
+   "stage_number": 21,
+   "theme_key": "phrase",
+   "theme_name": "スペイン語とマナー",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES01-M-001",
+     "type": "multiple_choice",
+     "prompt": "スペインの町で、人の前を通りたいときや、ぶつかりそうなときに「ペルドン」と声をかけるよ。日本語なら、近いのはどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ごちそうさま",
+       "is_correct": false
+      },
+      {
+       "label": "おめでとう",
+       "is_correct": false
+      },
+      {
+       "label": "すみません",
+       "is_correct": true
+      },
+      {
+       "label": "いってきます",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ペルドン」は、人にあやまるときや、ちょっと声をかけたいときにも使うことばだよ。"
+    },
+    {
+     "key": "ES01-M-002",
+     "type": "multiple_choice",
+     "prompt": "スペインでお昼ごはんの店をさがすよ。お昼のりょう理を出すことが多い時間を、あんないを見る前の目安にするなら？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "8時から11時ごろ",
+       "is_correct": false
+      },
+      {
+       "label": "17時から19時ごろ",
+       "is_correct": false
+      },
+      {
+       "label": "13時から16時ごろ",
+       "is_correct": true
+      },
+      {
+       "label": "21時から24時ごろ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "お昼の食事は13時ごろから出す店も多いよ。行く店の時間もたしかめよう。"
+    },
+    {
+     "key": "ES01-M-003",
+     "type": "multiple_choice",
+     "prompt": "絵の美じゅつかんで、大きなリュックをせなかにかついだままでは、作品や人にぶつかりそうだよ。かばんは、どうするといい？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "かばんの口を開けたまま歩く",
+       "is_correct": false
+      },
+      {
+       "label": "ひもを長くして、横にぶらさげる",
+       "is_correct": false
+      },
+      {
+       "label": "作品に近いゆかにおく",
+       "is_correct": false
+      },
+      {
+       "label": "体の前に持って、作品から遠ざける",
+       "is_correct": true
+      }
+     ],
+     "explanation": "前で持つと、にもつがどこにあるか見ながら歩けるよ。",
+     "image": "/quiz/es/es01-museum.webp"
+    },
+    {
+     "key": "ES01-M-004",
+     "type": "multiple_choice",
+     "prompt": "同じお米が、1キログラム入りは4ユーロ、2キログラム入りは6ユーロだよ。1キログラムあたりのねだんが安いのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "1キログラム入り",
+       "is_correct": false
+      },
+      {
+       "label": "ねだんだけでは分からない",
+       "is_correct": false
+      },
+      {
+       "label": "二つとも同じ",
+       "is_correct": false
+      },
+      {
+       "label": "2キログラム入り",
+       "is_correct": true
+      }
+     ],
+     "explanation": "2キログラム入りは1キログラムあたり3ユーロ。1キログラム入りより安いね。"
+    },
+    {
+     "key": "ES01-M-005",
+     "type": "multiple_choice",
+     "prompt": "マヨルカ島があるバレアレスしょ島州で、スペイン語とならんで使われる公用語は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カタルーニャ語",
+       "is_correct": true
+      },
+      {
+       "label": "フランス語",
+       "is_correct": false
+      },
+      {
+       "label": "ガリシア語",
+       "is_correct": false
+      },
+      {
+       "label": "バスク語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペイン語とカタルーニャ語が公用語なので、両方のことばに出会えるよ。"
+    },
+    {
+     "key": "ES01-M-006",
+     "type": "multiple_choice",
+     "prompt": "スペインで日、月、年のじゅんに日づけを書くよ。2026年11月3日を数字としゃ線で書くとどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "3/2026/11",
+       "is_correct": false
+      },
+      {
+       "label": "2026/11/3",
+       "is_correct": false
+      },
+      {
+       "label": "3/11/2026",
+       "is_correct": true
+      },
+      {
+       "label": "11/3/2026",
+       "is_correct": false
+      }
+     ],
+     "explanation": "この書き方では、日にちの3をはじめに、月の11をそのあとに書くよ。"
+    },
+    {
+     "key": "ES01-M-007",
+     "type": "multiple_choice",
+     "prompt": "スペイン語から来た「ソンブレロ」。日本語の本にも出てくる、この名前のぼうしで目立つのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "左右へ長くのびる毛糸のひも",
+       "is_correct": false
+      },
+      {
+       "label": "顔の前にたれるぬの",
+       "is_correct": false
+      },
+      {
+       "label": "大きく広がるつば",
+       "is_correct": true
+      },
+      {
+       "label": "あごの下をおおう金ぞくの板",
+       "is_correct": false
+      }
+     ],
+     "explanation": "高さがあり、まわりにつばが広がるぼうしをさすことがあるよ。"
+    },
+    {
+     "key": "ES01-M-009",
+     "type": "multiple_choice",
+     "prompt": "スペインの駅で、電車が18:20に出ると書いてあるよ。12時間で表すといつ出る？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "午後6時20分",
+       "is_correct": true
+      },
+      {
+       "label": "朝の6時20分",
+       "is_correct": false
+      },
+      {
+       "label": "夜の10時20分",
+       "is_correct": false
+      },
+      {
+       "label": "午後8時20分",
+       "is_correct": false
+      }
+     ],
+     "explanation": "18から12をひくと6。だから午後6時20分だよ。"
+    },
+    {
+     "key": "ES01-M-010",
+     "type": "multiple_choice",
+     "prompt": "スペインのお昼に、前菜・メイン・デザート・飲み物がセットで、ねだんが決まったメニューがあるよ。何というメニュー？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "メヌ・デル・ディア",
+       "is_correct": true
+      },
+      {
+       "label": "メリエンダ",
+       "is_correct": false
+      },
+      {
+       "label": "デサジュノ",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・カルタ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「メヌ・デル・ディア」は、昼のセットで、ねだんが決まっているメニューだよ。"
+    },
+    {
+     "key": "ES01-M-012",
+     "type": "multiple_choice",
+     "prompt": "バルセロナの駅で、車いすの人をホームへあんないするよ。高いかいとひくいかいをだんさなしで行き来するには、何を使う？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エレベーターへ行く道",
+       "is_correct": true
+      },
+      {
+       "label": "長いエスカレーターの道",
+       "is_correct": false
+      },
+      {
+       "label": "歩くかいだんの道",
+       "is_correct": false
+      },
+      {
+       "label": "車の出入り口への道",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エレベーターなら、高さがちがうかいをだんさなしで行き来できるよ。"
+    },
+    {
+     "key": "ES01-M-013",
+     "type": "multiple_choice",
+     "prompt": "スペインのお店で、家に帰ってから服の大きさが合わないことに気づいたよ。取りかえできるか知りたいとき、まずどうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ねふだをはがして勝手に取りかえる",
+       "is_correct": false
+      },
+      {
+       "label": "商品だけをお店の外において帰る",
+       "is_correct": false
+      },
+      {
+       "label": "レシートを見てお店にたずねる",
+       "is_correct": true
+      },
+      {
+       "label": "つぎに来るお客さんに決めてもらう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "お店によってきまりがちがうよ。レシートを取って、お店にたしかめよう。"
+    },
+    {
+     "key": "ES01-M-014",
+     "type": "multiple_choice",
+     "prompt": "スペイン東部のバレンシア州では、スペイン語のほかにも公用語が使われる。その州のもう一つの公用語は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "バレンシア語",
+       "is_correct": true
+      },
+      {
+       "label": "ガリシア語",
+       "is_correct": false
+      },
+      {
+       "label": "バスク語",
+       "is_correct": false
+      },
+      {
+       "label": "アラン語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バレンシア州では、バレンシア語とスペイン語が使われているよ。"
+    },
+    {
+     "key": "ES01-M-015",
+     "type": "multiple_choice",
+     "prompt": "日本語の動物の本にある、スペイン語から来た名前の「アルマジロ」。どんな体の動物をさす？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "足のゆびに水かきがついている",
+       "is_correct": false
+      },
+      {
+       "label": "おなかに子どもを入れるふくろがある",
+       "is_correct": false
+      },
+      {
+       "label": "長いしっぽで木のえだにつかまる",
+       "is_correct": false
+      },
+      {
+       "label": "せなかがかたいからでおおわれる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アルマジロは、せなかをよろいのようなかたいからでおおう動物だよ。"
+    },
+    {
+     "key": "ES01-M-016",
+     "type": "multiple_choice",
+     "prompt": "スペイン語でしつもんを書くよ。終わりに「？」をつけたら、しつもんのはじめにつけるのはどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "！",
+       "is_correct": false
+      },
+      {
+       "label": "¡",
+       "is_correct": false
+      },
+      {
+       "label": "¿",
+       "is_correct": true
+      },
+      {
+       "label": "：",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「¿」と「？」ではさむと、どこからしつもんかが分かるよ。"
+    },
+    {
+     "key": "ES01-M-017",
+     "type": "multiple_choice",
+     "prompt": "絵のお店で、同じテーブルの人とタパスを分け合うよ。たのむ前に、まず何をたしかめる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "前に食べた人と同じ物をたのむ",
+       "is_correct": false
+      },
+      {
+       "label": "みんなが食べられない物がないか聞く",
+       "is_correct": true
+      },
+      {
+       "label": "一番人気のりょう理だけをたのむ",
+       "is_correct": false
+      },
+      {
+       "label": "安い物から順にたのむ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "食べられない物を先に聞くと、みんなが取り分けられる品をえらべるよ。",
+     "image": "/quiz/es/es01-table.webp"
+    },
+    {
+     "key": "ES01-M-018",
+     "type": "multiple_choice",
+     "prompt": "スペインで親しい人どうしが会ったときに、ほおを近づけてあいさつすることがあるよ。自分と相手がなれたやり方がちがうときは、どうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "あいさつをしないで通りすぎる",
+       "is_correct": false
+      },
+      {
+       "label": "相手が手を出すまで目をそらす",
+       "is_correct": false
+      },
+      {
+       "label": "相手の動きを見て、やりやすいあいさつにする",
+       "is_correct": true
+      },
+      {
+       "label": "自分のやり方だけをおし通す",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ほおを近づけることもあるし、ことばであいさつもできるよ。"
+    },
+    {
+     "key": "ES01-M-019",
+     "type": "multiple_choice",
+     "prompt": "マドリードのソフィア王ひげいじゅつセンターで、写真をとってよい場所にいるよ。とるときの光はどうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "フラッシュを切る",
+       "is_correct": true
+      },
+      {
+       "label": "フラッシュを強くする",
+       "is_correct": false
+      },
+      {
+       "label": "フラッシュを二回ずつ光らせる",
+       "is_correct": false
+      },
+      {
+       "label": "まわりの人の顔に光を向ける",
+       "is_correct": false
+      }
+     ],
+     "explanation": "写真がとれる場所でも、強い光のフラッシュは使わないきまりだよ。"
+    },
+    {
+     "key": "ES01-M-020",
+     "type": "true_false",
+     "prompt": "24時間で書くスペインの時こく表で、正午の12時ちょうどは「00:00」と書く。",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "正午は12:00。00:00は日がかわったすぐあとの時こくだよ。"
+    },
+    {
+     "key": "ES01-M-022",
+     "type": "multiple_choice",
+     "prompt": "日本の本にも出てくる、スペイン語から来た「ピニャータ」は、メキシコなどのおいわいの道具。中には何を入れる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "おかしやおもちゃ",
+       "is_correct": true
+      },
+      {
+       "label": "水やジュース",
+       "is_correct": false
+      },
+      {
+       "label": "石や木のえだ",
+       "is_correct": false
+      },
+      {
+       "label": "手紙やきっぷ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "中から出たおかしやおもちゃなどを、子どもたちが分け合うよ。"
+    },
+    {
+     "key": "ES01-M-023",
+     "type": "multiple_choice",
+     "prompt": "スペインの店で、「1キログラムあたり2ユーロ」のりんごを、500グラムだけ買うよ。はらう金がくは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "4ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "1ユーロ",
+       "is_correct": true
+      },
+      {
+       "label": "2ユーロ",
+       "is_correct": false
+      },
+      {
+       "label": "50セント",
+       "is_correct": false
+      }
+     ],
+     "explanation": "500グラムは1キログラムの半分。2ユーロの半分で、1ユーロになるよ。"
+    },
+    {
+     "key": "ES01-M-025",
+     "type": "multiple_choice",
+     "prompt": "スペインの食事のお店で「チップもかならずはらうお金かな」と聞かれたよ。どう答える？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "食事をした全員が同じ金がくを出す",
+       "is_correct": false
+      },
+      {
+       "label": "子どもがいるときだけ出さなければならない",
+       "is_correct": false
+      },
+      {
+       "label": "お礼として出すかは自分たちで決める",
+       "is_correct": true
+      },
+      {
+       "label": "チップを出すまで食事の代金ははらえない",
+       "is_correct": false
+      }
+     ],
+     "explanation": "チップは、親切にしてもらったときなどに、出したい人が出すものだよ。"
+    },
+    {
+     "key": "ES01-M-026",
+     "type": "multiple_choice",
+     "prompt": "スペインのカレンダーでは、一週間のはじめの曜日はどれ？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "火曜日",
+       "is_correct": false
+      },
+      {
+       "label": "土曜日",
+       "is_correct": false
+      },
+      {
+       "label": "日曜日",
+       "is_correct": false
+      },
+      {
+       "label": "月曜日",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スペインのカレンダーは、月曜日から一週間が始まる形が多いよ。"
+    },
+    {
+     "key": "ES01-M-027",
+     "type": "multiple_choice",
+     "prompt": "スペイン語で、おどろいたり、大きな声を出したりする文は、終わりに「！」をつけるよ。はじめにつけるのはどれ？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "¿",
+       "is_correct": false
+      },
+      {
+       "label": "¡",
+       "is_correct": true
+      },
+      {
+       "label": "・",
+       "is_correct": false
+      },
+      {
+       "label": "：",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペイン語では、「¡」と「！」ではさんで、おどろきの文を書くよ。"
+    },
+    {
+     "key": "ES01-M-028",
+     "type": "multiple_choice",
+     "prompt": "スペインで、昼ごはんと夕ごはんの間に食べる、軽い食事やおやつをなんという？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "メリエンダ",
+       "is_correct": true
+      },
+      {
+       "label": "デサジュノ",
+       "is_correct": false
+      },
+      {
+       "label": "ポストレ",
+       "is_correct": false
+      },
+      {
+       "label": "セナ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「メリエンダ」は、午後に食べる軽い食事やおやつのことだよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 22,
+   "theme_key": "geography",
+   "theme_name": "スペインの基本情報",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES02-M-001",
+     "type": "multiple_choice",
+     "prompt": "カナリアしょ島から、いちばん近い大りくの岸をさがすよ。大りくのどのあたり？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アフリカの南東",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカの北西",
+       "is_correct": true
+      },
+      {
+       "label": "南アメリカの北東",
+       "is_correct": false
+      },
+      {
+       "label": "ヨーロッパの北西",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カナリアしょ島は、アフリカの北西の岸のおきにあるよ。"
+    },
+    {
+     "key": "ES02-M-002",
+     "type": "multiple_choice",
+     "prompt": "工作でスペインの国きを作るよ。上の赤いしまを紙テープ1本分のはばにしたら、まん中の黄色は何本分のはば？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "3本分",
+       "is_correct": false
+      },
+      {
+       "label": "4本分",
+       "is_correct": false
+      },
+      {
+       "label": "1本分",
+       "is_correct": false
+      },
+      {
+       "label": "2本分",
+       "is_correct": true
+      }
+     ],
+     "explanation": "黄色のしまは、赤いしま1本のちょうど2ばいのはばだよ。"
+    },
+    {
+     "key": "ES02-M-003",
+     "type": "multiple_choice",
+     "prompt": "スペインとフランスの間を東西にのびる、山のつらなりの名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アルプス山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "カルパチア山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "ピレネー山みゃく",
+       "is_correct": true
+      },
+      {
+       "label": "アペニン山みゃく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピレネー山みゃくは、イベリア半島のつけ根のあたりにあるよ。"
+    },
+    {
+     "key": "ES02-M-004",
+     "type": "true_false",
+     "prompt": "フランスで作られたユーロのコインも、スペインのお店で、同じ金がくとして使える。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ユーロを使う国どうしなら、作った国がちがうコインも同じ金がくで使えるよ。"
+    },
+    {
+     "key": "ES02-M-005",
+     "type": "multiple_choice",
+     "prompt": "マドリードに着いたよ。スペイン本土の中での町のいちを言い表すと？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "東の海にうかぶ島",
+       "is_correct": false
+      },
+      {
+       "label": "海からはなれた中央あたり",
+       "is_correct": true
+      },
+      {
+       "label": "南の海につき出たみさき",
+       "is_correct": false
+      },
+      {
+       "label": "北の海に面した港",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マドリードは、本土のまん中に近い、内りくの町だよ。"
+    },
+    {
+     "key": "ES02-M-006",
+     "type": "multiple_choice",
+     "prompt": "国の地図にある「じち州」を一つずつ色分けするよ。スペインのじち州はいくつ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "12",
+       "is_correct": false
+      },
+      {
+       "label": "27",
+       "is_correct": false
+      },
+      {
+       "label": "22",
+       "is_correct": false
+      },
+      {
+       "label": "17",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スペインには17のじち州があるよ。このほかに、じち都市もあるよ。"
+    },
+    {
+     "key": "ES02-M-007",
+     "type": "multiple_choice",
+     "prompt": "スペインの北西、ガリシアで、スペイン語とともに公用語になっているのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ガリシア語",
+       "is_correct": true
+      },
+      {
+       "label": "バスク語",
+       "is_correct": false
+      },
+      {
+       "label": "アラン語",
+       "is_correct": false
+      },
+      {
+       "label": "カタルーニャ語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガリシアではガリシア語も、学校や町のあんないなどで使われているよ。"
+    },
+    {
+     "key": "ES02-M-008",
+     "type": "multiple_choice",
+     "prompt": "絵のような高原が、スペイン本土の内りくに広がっているよ。何とよばれる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "イラン高原",
+       "is_correct": false
+      },
+      {
+       "label": "メセタ高原",
+       "is_correct": true
+      },
+      {
+       "label": "デカン高原",
+       "is_correct": false
+      },
+      {
+       "label": "チベット高原",
+       "is_correct": false
+      }
+     ],
+     "explanation": "本土の中央に広がる大きな高原を、メセタというよ。",
+     "image": "/quiz/es/es02-plateau.webp"
+    },
+    {
+     "key": "ES02-M-009",
+     "type": "multiple_choice",
+     "prompt": "スペインの本土の北の海岸で、カンタブリア海を見ているよ。この海はどの大きな海の一部？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "インド洋",
+       "is_correct": false
+      },
+      {
+       "label": "大西洋",
+       "is_correct": true
+      },
+      {
+       "label": "南きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "太平洋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カンタブリア海は、スペインの北がわに広がる大西洋の一部だよ。"
+    },
+    {
+     "key": "ES02-M-010",
+     "type": "multiple_choice",
+     "prompt": "むかしスペインで使ったコインを見つけたよ。ユーロにかわる前のお金の名は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エスクード",
+       "is_correct": false
+      },
+      {
+       "label": "リラ",
+       "is_correct": false
+      },
+      {
+       "label": "ペセタ",
+       "is_correct": true
+      },
+      {
+       "label": "マルク",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインでは、ユーロが入る前はペセタで買い物をしていたよ。"
+    },
+    {
+     "key": "ES02-M-011",
+     "type": "multiple_choice",
+     "prompt": "バルセロナで午後3時に、カナリアしょ島の友だちに電話したよ。友だちの時計は何時？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "午後3時",
+       "is_correct": false
+      },
+      {
+       "label": "午後2時",
+       "is_correct": true
+      },
+      {
+       "label": "午後1時",
+       "is_correct": false
+      },
+      {
+       "label": "午後4時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カナリアしょ島の時計は、本土より1時間おそいよ。"
+    },
+    {
+     "key": "ES02-M-012",
+     "type": "multiple_choice",
+     "prompt": "スペインで国のきまりとなるほうりつを話し合い、決めるのは、どこ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "さいばん所",
+       "is_correct": false
+      },
+      {
+       "label": "国会",
+       "is_correct": true
+      },
+      {
+       "label": "市役所",
+       "is_correct": false
+      },
+      {
+       "label": "大使かん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "国会は、国の人びとを代表して、ほうりつを話し合うところだよ。"
+    },
+    {
+     "key": "ES02-M-013",
+     "type": "multiple_choice",
+     "prompt": "スペイン北部の海岸と、かわいた南東部をくらべたよ。北部に緑の草地が広がりやすいのはなぜ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "内りくのすなから水がわき出す",
+       "is_correct": false
+      },
+      {
+       "label": "地中海から夏だけ大雨が来る",
+       "is_correct": false
+      },
+      {
+       "label": "北の海が毎年こおって雪を運ぶ",
+       "is_correct": false
+      },
+      {
+       "label": "大西洋から雨を運ぶ空気が来る",
+       "is_correct": true
+      }
+     ],
+     "explanation": "北や北西の海岸では雨がよくふり、草や木が育ちやすいよ。"
+    },
+    {
+     "key": "ES02-M-014",
+     "type": "multiple_choice",
+     "prompt": "スペインが今のヨーロッパれんごうのもとになったグループに入った年は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "2004年",
+       "is_correct": false
+      },
+      {
+       "label": "1973年",
+       "is_correct": false
+      },
+      {
+       "label": "1986年",
+       "is_correct": true
+      },
+      {
+       "label": "1995年",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインは1986年に、当時のヨーロッパきょうどう体にくわわったよ。"
+    },
+    {
+     "key": "ES02-M-015",
+     "type": "multiple_choice",
+     "prompt": "スペインの国歌には、行進するようすを表した題名があるよ。どの題名？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "山の行進曲",
+       "is_correct": false
+      },
+      {
+       "label": "王の行進曲",
+       "is_correct": true
+      },
+      {
+       "label": "自由の行進曲",
+       "is_correct": false
+      },
+      {
+       "label": "海の行進曲",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインの国歌は、日本語で「王の行進曲」とよばれるよ。"
+    },
+    {
+     "key": "ES02-M-016",
+     "type": "multiple_choice",
+     "prompt": "スペインで使うユーロのおさつをうら返すと、何かがえがかれているよ。何かな？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "おしろ",
+       "is_correct": false
+      },
+      {
+       "label": "ふう車",
+       "is_correct": false
+      },
+      {
+       "label": "とう台",
+       "is_correct": false
+      },
+      {
+       "label": "橋",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ユーロのおさつのうらには、いろいろな時代の形をした橋があるよ。"
+    },
+    {
+     "key": "ES02-M-017",
+     "type": "multiple_choice",
+     "prompt": "バルセロナのあるカタルーニャで、土地の名前やあんないに使われる、スペイン語とはちがうことばは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "バスク語",
+       "is_correct": false
+      },
+      {
+       "label": "ガリシア語",
+       "is_correct": false
+      },
+      {
+       "label": "カタルーニャ語",
+       "is_correct": true
+      },
+      {
+       "label": "ポルトガル語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カタルーニャ語は、この地方で公用語になっていることばの一つだよ。"
+    },
+    {
+     "key": "ES02-M-018",
+     "type": "multiple_choice",
+     "prompt": "イビサ島のすぐ南にある小さな島へ、船でわたるよ。行き先は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "マヨルカ島",
+       "is_correct": false
+      },
+      {
+       "label": "カブレラ島",
+       "is_correct": false
+      },
+      {
+       "label": "フォルメンテラ島",
+       "is_correct": true
+      },
+      {
+       "label": "メノルカ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イビサ島とフォルメンテラ島は、バレアレスしょ島のおとなりどうしだよ。"
+    },
+    {
+     "key": "ES02-M-019",
+     "type": "multiple_choice",
+     "prompt": "ピレネーの山の中に、スペインともフランスともりくつづきの小さな国があるよ。どの国？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "リヒテンシュタイン",
+       "is_correct": false
+      },
+      {
+       "label": "アンドラ",
+       "is_correct": true
+      },
+      {
+       "label": "モナコ",
+       "is_correct": false
+      },
+      {
+       "label": "サンマリノ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アンドラは、スペインとフランスにはさまれた山の国だよ。"
+    },
+    {
+     "key": "ES02-M-020",
+     "type": "multiple_choice",
+     "prompt": "ヨーロッパれんごうの2026年のとうけいで、スペインの広さに近いのはどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "およそ5万平方キロメートル",
+       "is_correct": false
+      },
+      {
+       "label": "およそ150万平方キロメートル",
+       "is_correct": false
+      },
+      {
+       "label": "およそ51万平方キロメートル",
+       "is_correct": true
+      },
+      {
+       "label": "およそ15万平方キロメートル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインの広さは、およそ50万6千平方キロメートルだよ。"
+    },
+    {
+     "key": "ES02-M-021",
+     "type": "multiple_choice",
+     "prompt": "スペインで、せいふのしごとをまとめて進める人の役はどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "国会のぎ長",
+       "is_correct": false
+      },
+      {
+       "label": "さいばん長",
+       "is_correct": false
+      },
+      {
+       "label": "首相",
+       "is_correct": true
+      },
+      {
+       "label": "市長",
+       "is_correct": false
+      }
+     ],
+     "explanation": "首相はせいふをまとめて、国のせいじを進める役だよ。"
+    },
+    {
+     "key": "ES02-M-022",
+     "type": "multiple_choice",
+     "prompt": "スペインから、ヨーロッパれんごうのほかの国へ勉強しに行きたい人がいるよ。れんごうが大切にしているのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "れんごうの国どうしで学校の名前をそろえること",
+       "is_correct": false
+      },
+      {
+       "label": "国をこえて学べること",
+       "is_correct": true
+      },
+      {
+       "label": "外国から学びに来る人をことわること",
+       "is_correct": false
+      },
+      {
+       "label": "自分の国の学校だけで学ぶこと",
+       "is_correct": false
+      }
+     ],
+     "explanation": "れんごうの国の人は、ほかのメンバーの国でも学ぶことができるよ。"
+    },
+    {
+     "key": "ES02-M-024",
+     "type": "multiple_choice",
+     "prompt": "スペインのコインとイタリアのコインをくらべたよ。同じ1ユーロなのに絵がちがう面があるのはなぜ？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "国ごとに絵を決める面があるから",
+       "is_correct": true
+      },
+      {
+       "label": "絵によってコインのねだんがかわるから",
+       "is_correct": false
+      },
+      {
+       "label": "コインを使える月を表すから",
+       "is_correct": false
+      },
+      {
+       "label": "使える店のしゅるいを表すから",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ユーロのコインには、きょうつうの面と、出した国がわかる面があるよ。"
+    },
+    {
+     "key": "ES02-M-025",
+     "type": "multiple_choice",
+     "prompt": "スペイン語と同じことばをさす名として、スペインのけんぽうに書かれているのは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "アラン語",
+       "is_correct": false
+      },
+      {
+       "label": "カタルーニャ語",
+       "is_correct": false
+      },
+      {
+       "label": "ガリシア語",
+       "is_correct": false
+      },
+      {
+       "label": "カスティーリャ語",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カスティーリャ語は、スペイン語のもう一つのよび名だよ。"
+    },
+    {
+     "key": "ES02-M-026",
+     "type": "multiple_choice",
+     "prompt": "セウタとメリリャは、スペインの二つのじち都市。どちらも同じ大りくの岸にあるよ。どこかな？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ヨーロッパの西の岸",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカの北の岸",
+       "is_correct": true
+      },
+      {
+       "label": "南アメリカの東の岸",
+       "is_correct": false
+      },
+      {
+       "label": "アジアの西の岸",
+       "is_correct": false
+      }
+     ],
+     "explanation": "セウタとメリリャは、アフリカの北の海岸にあるスペインの町だよ。"
+    },
+    {
+     "key": "ES02-M-027",
+     "type": "multiple_choice",
+     "prompt": "日本からスペインの電話にかけるよ。スペインの国を表す番号は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "プラス49",
+       "is_correct": false
+      },
+      {
+       "label": "プラス34",
+       "is_correct": true
+      },
+      {
+       "label": "プラス39",
+       "is_correct": false
+      },
+      {
+       "label": "プラス33",
+       "is_correct": false
+      }
+     ],
+     "explanation": "外国からかけるときは、スペインの番号の前に国を表す「＋34」をつけるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 23,
+   "theme_key": "geography",
+   "theme_name": "自治州と主な都市",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES03-M-001",
+     "type": "multiple_choice",
+     "prompt": "マドリード州の州都は、国の首都でもあるよ。どの町？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アルカラ・デ・エナレス",
+       "is_correct": false
+      },
+      {
+       "label": "トレド",
+       "is_correct": false
+      },
+      {
+       "label": "アランフエス",
+       "is_correct": false
+      },
+      {
+       "label": "マドリード",
+       "is_correct": true
+      }
+     ],
+     "explanation": "マドリードは、国の首都で、マドリード州の州都でもあるよ。"
+    },
+    {
+     "key": "ES03-M-002",
+     "type": "multiple_choice",
+     "prompt": "トレドとクエンカへ行くよ。二つの町をいっしょにしょうかいするのは、どの州の本？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カスティーリャ・ラ・マンチャ州",
+       "is_correct": true
+      },
+      {
+       "label": "アンダルシア州",
+       "is_correct": false
+      },
+      {
+       "label": "カスティーリャ・イ・レオン州",
+       "is_correct": false
+      },
+      {
+       "label": "エストレマドゥーラ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "どちらも本土の内がわにある、カスティーリャ・ラ・マンチャ州の町だよ。"
+    },
+    {
+     "key": "ES03-M-003",
+     "type": "multiple_choice",
+     "prompt": "スペインの北の海べを西から東へ旅するよ。ガリシアから、つぎに入る州は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アストゥリアス州",
+       "is_correct": true
+      },
+      {
+       "label": "カタルーニャ州",
+       "is_correct": false
+      },
+      {
+       "label": "バスク州",
+       "is_correct": false
+      },
+      {
+       "label": "カンタブリア州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガリシアのすぐ東で、海ぞいにつながるのはアストゥリアス州だよ。"
+    },
+    {
+     "key": "ES03-M-004",
+     "type": "multiple_choice",
+     "prompt": "カンタブリア州のラレドで、ラ・サルベのすなはまを歩くよ。顔を海に向けると、目の前に広がるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カンタブリア海",
+       "is_correct": true
+      },
+      {
+       "label": "アルボラン海",
+       "is_correct": false
+      },
+      {
+       "label": "バレアレス海",
+       "is_correct": false
+      },
+      {
+       "label": "地中海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ラレドは本土の北の海に面した町だよ。すなはまにそって長い道があるよ。"
+    },
+    {
+     "key": "ES03-M-005",
+     "type": "multiple_choice",
+     "prompt": "カタルーニャ州のあんないで、州都のページを開いたよ。出てくる町は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リェイダ",
+       "is_correct": false
+      },
+      {
+       "label": "タラゴナ",
+       "is_correct": false
+      },
+      {
+       "label": "バルセロナ",
+       "is_correct": true
+      },
+      {
+       "label": "ジローナ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カタルーニャ州にはこの四つの町があるよ。州都はバルセロナだよ。"
+    },
+    {
+     "key": "ES03-M-006",
+     "type": "multiple_choice",
+     "prompt": "グラン・カナリア島のラス・カンテラスでは、岸の少しおきに長い岩場があるよ。海べでどんな役に立つ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "大きな波を弱くする",
+       "is_correct": true
+      },
+      {
+       "label": "すなをおきへ運び出す",
+       "is_correct": false
+      },
+      {
+       "label": "海の水をあたためる",
+       "is_correct": false
+      },
+      {
+       "label": "しおの満ち引きを止める",
+       "is_correct": false
+      }
+     ],
+     "explanation": "おきの岩場が波を受けるので、その内がわにおだやかな水面ができるよ。"
+    },
+    {
+     "key": "ES03-M-007",
+     "type": "multiple_choice",
+     "prompt": "サラゴサの町の中を大きな川が流れるよ。ピエドラ橋がかかる川の名は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "エブロ川",
+       "is_correct": true
+      },
+      {
+       "label": "タホ川",
+       "is_correct": false
+      },
+      {
+       "label": "セグラ川",
+       "is_correct": false
+      },
+      {
+       "label": "ドゥエロ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サラゴサの石の橋、ピエドラ橋が、エブロ川の両岸をむすんでいるよ。"
+    },
+    {
+     "key": "ES03-M-008",
+     "type": "multiple_choice",
+     "prompt": "セビリアは、どの州の州都としてしょうかいされている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ガリシア州",
+       "is_correct": false
+      },
+      {
+       "label": "ナバラ州",
+       "is_correct": false
+      },
+      {
+       "label": "アラゴン州",
+       "is_correct": false
+      },
+      {
+       "label": "アンダルシア州",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アンダルシア州の中心になる町がセビリアだよ。"
+    },
+    {
+     "key": "ES03-M-009",
+     "type": "multiple_choice",
+     "prompt": "ロンダでは、古い町と新しい町の間にヌエボ橋がかかっているよ。橋の下に見えるのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "広い湖",
+       "is_correct": false
+      },
+      {
+       "label": "大きな入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "深い谷",
+       "is_correct": true
+      },
+      {
+       "label": "せまい海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "川がけずった谷が町を二つに分けていて、高い橋が両がわをむすぶよ。"
+    },
+    {
+     "key": "ES03-M-010",
+     "type": "multiple_choice",
+     "prompt": "ビルバオとサン・セバスティアン。この二つの町をめぐる旅で歩く州は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アラゴン州",
+       "is_correct": false
+      },
+      {
+       "label": "ナバラ州",
+       "is_correct": false
+      },
+      {
+       "label": "バスク州",
+       "is_correct": true
+      },
+      {
+       "label": "ラ・リオハ州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ビルバオもサン・セバスティアンも、スペイン北部のバスク州にあるよ。"
+    },
+    {
+     "key": "ES03-M-011",
+     "type": "multiple_choice",
+     "prompt": "アリカンテと同じ州にあって、州と同じ名前をもつ州都は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ムルシア",
+       "is_correct": false
+      },
+      {
+       "label": "バレンシア",
+       "is_correct": true
+      },
+      {
+       "label": "マドリード",
+       "is_correct": false
+      },
+      {
+       "label": "サンタンデル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アリカンテはバレンシア州の町。州都は本土の東がわにあるバレンシアだよ。"
+    },
+    {
+     "key": "ES03-M-012",
+     "type": "multiple_choice",
+     "prompt": "アラゴン州から北へ進み、ピレネーの山をこえるよ。州のすぐ向こうはどの国？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ポルトガル",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア",
+       "is_correct": false
+      },
+      {
+       "label": "アンドラ",
+       "is_correct": false
+      },
+      {
+       "label": "フランス",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アラゴン州の北のはしには、フランスとの国ざかいがあるよ。"
+    },
+    {
+     "key": "ES03-M-013",
+     "type": "multiple_choice",
+     "prompt": "セゴビアで広場を見上げると、高い石のアーチが何だんもつづいているよ。むかし、その上を町にむけて運んだのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "麦",
+       "is_correct": false
+      },
+      {
+       "label": "石炭",
+       "is_correct": false
+      },
+      {
+       "label": "水",
+       "is_correct": true
+      },
+      {
+       "label": "木ざい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "土地に高い所とひくい所があっても、水が流れるように作った水道橋だよ。"
+    },
+    {
+     "key": "ES03-M-014",
+     "type": "multiple_choice",
+     "prompt": "海べのヒホンから、同じアストゥリアス州の州都へ。海をはなれて、どの町に向かう？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ブルゴス",
+       "is_correct": false
+      },
+      {
+       "label": "オビエド",
+       "is_correct": true
+      },
+      {
+       "label": "レオン",
+       "is_correct": false
+      },
+      {
+       "label": "ルーゴ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "州都のオビエドは内りくにあるよ。ヒホンと同じ州の町だよ。"
+    },
+    {
+     "key": "ES03-M-015",
+     "type": "multiple_choice",
+     "prompt": "サン・セバスティアンのラ・コンチャのすなはまは、わんにそってのびているよ。どんな形？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "二またの川の形",
+       "is_correct": false
+      },
+      {
+       "label": "とじた四角の形",
+       "is_correct": false
+      },
+      {
+       "label": "まっすぐな線の形",
+       "is_correct": false
+      },
+      {
+       "label": "丸く曲がった形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "貝がらのふちのような曲線をえがいて、すなはまがつづくよ。"
+    },
+    {
+     "key": "ES03-M-016",
+     "type": "multiple_choice",
+     "prompt": "サラマンカとセゴビアは、同じ州にある。この二つの町がのっている州の名は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "カスティーリャ・ラ・マンチャ州",
+       "is_correct": false
+      },
+      {
+       "label": "エストレマドゥーラ州",
+       "is_correct": false
+      },
+      {
+       "label": "カンタブリア州",
+       "is_correct": false
+      },
+      {
+       "label": "カスティーリャ・イ・レオン州",
+       "is_correct": true
+      }
+     ],
+     "explanation": "二つの町は、どちらも本土の内りくのカスティーリャ・イ・レオン州にあるよ。"
+    },
+    {
+     "key": "ES03-M-017",
+     "type": "multiple_choice",
+     "prompt": "ナバラ州の州都に手紙を出すよ。あて先の町は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ウエスカ",
+       "is_correct": false
+      },
+      {
+       "label": "ビトリア",
+       "is_correct": false
+      },
+      {
+       "label": "パンプローナ",
+       "is_correct": true
+      },
+      {
+       "label": "ログローニョ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ナバラ州の州都はパンプローナだよ。"
+    },
+    {
+     "key": "ES03-M-018",
+     "type": "multiple_choice",
+     "prompt": "カルタヘナでは、山にかこまれた入りえを、船のためにどう使ってきた？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "船を運ぶ川にした",
+       "is_correct": false
+      },
+      {
+       "label": "船を通すほりにした",
+       "is_correct": false
+      },
+      {
+       "label": "船を上げるさかにした",
+       "is_correct": false
+      },
+      {
+       "label": "船をとめる港にした",
+       "is_correct": true
+      }
+     ],
+     "explanation": "りくが入りえをかこみ、船が風や波をさけやすい港になっているよ。"
+    },
+    {
+     "key": "ES03-M-019",
+     "type": "multiple_choice",
+     "prompt": "サンタ・クルス・デ・テネリフェと、アレシフェ。いずれもどの島々にある町？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "バレアレスしょ島",
+       "is_correct": false
+      },
+      {
+       "label": "アゾレスしょ島",
+       "is_correct": false
+      },
+      {
+       "label": "カナリアしょ島",
+       "is_correct": true
+      },
+      {
+       "label": "マデイラしょ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "一つはテネリフェ島、もう一つはランサローテ島にある町だよ。"
+    },
+    {
+     "key": "ES03-M-020",
+     "type": "multiple_choice",
+     "prompt": "サラゴサを州都とするのは、次のうちどの州？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アラゴン州",
+       "is_correct": true
+      },
+      {
+       "label": "ナバラ州",
+       "is_correct": false
+      },
+      {
+       "label": "マドリード州",
+       "is_correct": false
+      },
+      {
+       "label": "ムルシア州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "本土の北東にあるアラゴン州の州都がサラゴサだよ。"
+    },
+    {
+     "key": "ES03-M-021",
+     "type": "multiple_choice",
+     "prompt": "ルーゴの古い町をかこむ、ローマ時代の石のかべ。その上の道をずっと歩くと、どうなる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "山の上にぬける",
+       "is_correct": false
+      },
+      {
+       "label": "川のむこう岸に出る",
+       "is_correct": false
+      },
+      {
+       "label": "町の中心に着く",
+       "is_correct": false
+      },
+      {
+       "label": "町をひと回りできる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "かべが今もとぎれずにつながっていて、古い町のまわりを歩けるよ。"
+    },
+    {
+     "key": "ES03-M-022",
+     "type": "multiple_choice",
+     "prompt": "サンティアゴ・デ・コンポステーラから、州都の絵はがきがとどいたよ。どの州からかな？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ガリシア州",
+       "is_correct": true
+      },
+      {
+       "label": "エストレマドゥーラ州",
+       "is_correct": false
+      },
+      {
+       "label": "カンタブリア州",
+       "is_correct": false
+      },
+      {
+       "label": "アストゥリアス州",
+       "is_correct": false
+      }
+     ],
+     "explanation": "本土の北西にあるガリシア州の州都だよ。"
+    },
+    {
+     "key": "ES03-M-023",
+     "type": "multiple_choice",
+     "prompt": "メリダの古いローマ橋をわたるよ。下を流れている川は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "グアダレーテ川",
+       "is_correct": false
+      },
+      {
+       "label": "グアダルキビル川",
+       "is_correct": false
+      },
+      {
+       "label": "グアダルメディナ川",
+       "is_correct": false
+      },
+      {
+       "label": "グアディアナ川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "メリダでは、たくさんの石のアーチがグアディアナ川の上にならんでいるよ。"
+    },
+    {
+     "key": "ES03-M-024",
+     "type": "multiple_choice",
+     "prompt": "バレアレスしょ島州の州都へお出かけ。どの町を行き先にすればいい？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "イビサ",
+       "is_correct": false
+      },
+      {
+       "label": "パルマ",
+       "is_correct": true
+      },
+      {
+       "label": "マオン",
+       "is_correct": false
+      },
+      {
+       "label": "ソーリェル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いくつもの島からなる州で、州都パルマはマヨルカ島にあるよ。"
+    },
+    {
+     "key": "ES03-M-025",
+     "type": "multiple_choice",
+     "prompt": "カディスの古い町のまわりには、三方に海が見えるよ。どんな土地の先にある町？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "山にかこまれた平地",
+       "is_correct": false
+      },
+      {
+       "label": "川にはさまれた中州",
+       "is_correct": false
+      },
+      {
+       "label": "海につき出た半島",
+       "is_correct": true
+      },
+      {
+       "label": "湖につき出た半島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カディスは大西洋に向かってつき出した土地にあるよ。"
+    },
+    {
+     "key": "ES03-M-026",
+     "type": "multiple_choice",
+     "prompt": "アルメリアとコルドバの二つの町に、どちらも当てはまることは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "同じ川口にある",
+       "is_correct": false
+      },
+      {
+       "label": "同じ島にある",
+       "is_correct": false
+      },
+      {
+       "label": "同じ海べにある",
+       "is_correct": false
+      },
+      {
+       "label": "同じ州にある",
+       "is_correct": true
+      }
+     ],
+     "explanation": "どちらもアンダルシア州にあるよ。アルメリアは海べ、コルドバは内りくの町だよ。"
+    },
+    {
+     "key": "ES03-M-027",
+     "type": "multiple_choice",
+     "prompt": "ラ・リオハ州のカラオラは、二つの川の間にある町だよ。古い町からまわりを見おろせるのはどうして？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "谷のそこにあるから",
+       "is_correct": false
+      },
+      {
+       "label": "海べのすな地にあるから",
+       "is_correct": false
+      },
+      {
+       "label": "入りえの中にあるから",
+       "is_correct": false
+      },
+      {
+       "label": "高台の上にあるから",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カラオラは、シダコス川とエブロ川の間の平地を見わたす高台にあるよ。"
+    },
+    {
+     "key": "ES03-M-028",
+     "type": "multiple_choice",
+     "prompt": "ジローナで川べに色とりどりの家がならぶのを、橋から見たよ。この川は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "セグレ川",
+       "is_correct": false
+      },
+      {
+       "label": "アルガ川",
+       "is_correct": false
+      },
+      {
+       "label": "オニャル川",
+       "is_correct": true
+      },
+      {
+       "label": "トルメス川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジローナのオニャル川では、水面に家の色がうつって見えるよ。"
+    },
+    {
+     "key": "ES03-M-029",
+     "type": "true_false",
+     "prompt": "ムルシア市からカルタヘナ市へ行くと、べつの州に入る。",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "二つともムルシア州の町だよ。海べにあるのはカルタヘナだよ。"
+    },
+    {
+     "key": "ES03-M-030",
+     "type": "multiple_choice",
+     "prompt": "エストレマドゥーラ州にはバダホス、カセレス、メリダなどの町があるよ。州都は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "カセレス",
+       "is_correct": false
+      },
+      {
+       "label": "プラセンシア",
+       "is_correct": false
+      },
+      {
+       "label": "メリダ",
+       "is_correct": true
+      },
+      {
+       "label": "バダホス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "州都はメリダだよ。カセレスやバダホスも同じ州の大きな町だよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 24,
+   "theme_key": "heritage",
+   "theme_name": "祝日・行事・くらし・スポーツ",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES04-M-001",
+     "type": "multiple_choice",
+     "prompt": "スペインで12月6日にある、国のきまりのもとになる文書を記ねんする日は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "けんぽう記ねん日",
+       "is_correct": true
+      },
+      {
+       "label": "メーデー",
+       "is_correct": false
+      },
+      {
+       "label": "国みんの日",
+       "is_correct": false
+      },
+      {
+       "label": "元日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "スペインでは、けんぽうを記ねんする日を12月6日としているよ。"
+    },
+    {
+     "key": "ES04-M-002",
+     "type": "multiple_choice",
+     "prompt": "スペインでは、夏休みが終わって新しい学年が始まるのは、ふつう何月ごろ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "9月",
+       "is_correct": true
+      },
+      {
+       "label": "7月",
+       "is_correct": false
+      },
+      {
+       "label": "4月",
+       "is_correct": false
+      },
+      {
+       "label": "1月",
+       "is_correct": false
+      }
+     ],
+     "explanation": "多くの学校で9月に新しい学年が始まるよ。始まる日は地方によってちがうよ。"
+    },
+    {
+     "key": "ES04-M-003",
+     "type": "multiple_choice",
+     "prompt": "夏のまつりに出かけるよ。ラ・トマティーナを見たいときの行き先は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カディス",
+       "is_correct": false
+      },
+      {
+       "label": "バレンシア市",
+       "is_correct": false
+      },
+      {
+       "label": "コルドバ",
+       "is_correct": false
+      },
+      {
+       "label": "ブニョール",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バレンシア地方にあるブニョールの町で開かれるよ。"
+    },
+    {
+     "key": "ES04-M-005",
+     "type": "multiple_choice",
+     "prompt": "スペインで、歩いたり自転車で走ったりできる「ビアス・ベルデス」。何のための道を生かしたもの？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひこうきのかっ走路",
+       "is_correct": false
+      },
+      {
+       "label": "鉄道のための道",
+       "is_correct": true
+      },
+      {
+       "label": "船を通す水路",
+       "is_correct": false
+      },
+      {
+       "label": "車の高速道路",
+       "is_correct": false
+      }
+     ],
+     "explanation": "鉄道用に作られた道が、のんびり歩いたり自転車に乗ったりできる道になったよ。"
+    },
+    {
+     "key": "ES04-M-006",
+     "type": "multiple_choice",
+     "prompt": "バレンシアで、絵のような人形の作品に火をつけてまつりをしめくくるよ。何月のまつり？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "8月",
+       "is_correct": false
+      },
+      {
+       "label": "5月",
+       "is_correct": false
+      },
+      {
+       "label": "3月",
+       "is_correct": true
+      },
+      {
+       "label": "1月",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ファリャスは3月のまつり。さいごの夜に人形に火をつけるよ。",
+     "image": "/quiz/es/es04-fallas.webp"
+    },
+    {
+     "key": "ES04-M-007",
+     "type": "multiple_choice",
+     "prompt": "スペインでサッカーを見たよ。ボールが横の線の外に出てスローイン。せん手はどうやってボールを入れる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "足のこうでけり上げる",
+       "is_correct": false
+      },
+      {
+       "label": "頭だけで打ち返す",
+       "is_correct": false
+      },
+      {
+       "label": "かた手で下からなげる",
+       "is_correct": false
+      },
+      {
+       "label": "両手で頭の後ろからなげる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "横の線から、両手で頭の上を通してピッチにボールをもどすよ。"
+    },
+    {
+     "key": "ES04-M-008",
+     "type": "multiple_choice",
+     "prompt": "三人の王さまのパレードがあるのは、1月6日の三王の日から見て、いつ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "前の日の夕方",
+       "is_correct": true
+      },
+      {
+       "label": "一週間前の朝",
+       "is_correct": false
+      },
+      {
+       "label": "つぎの日の朝",
+       "is_correct": false
+      },
+      {
+       "label": "一週間あとの夜",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1月5日の夕方から、町の通りをパレードが進むよ。"
+    },
+    {
+     "key": "ES04-M-009",
+     "type": "multiple_choice",
+     "prompt": "ブエルタの自転車レースで、ここまでの時間を合わせて一番のせん手が着るシャツは何色？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "青",
+       "is_correct": false
+      },
+      {
+       "label": "白",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": true
+      },
+      {
+       "label": "緑",
+       "is_correct": false
+      }
+     ],
+     "explanation": "全部の日の走りを合わせて先頭に立つと、赤いジャージを着るよ。"
+    },
+    {
+     "key": "ES04-M-010",
+     "type": "true_false",
+     "prompt": "スペインのレストランで、夜ごはんは夕方の5時ごろにはおしまいになるのがふつうだ。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "夜8時ごろから夕食を出す店も多いよ。食べる時こくは店や家によってちがうよ。"
+    },
+    {
+     "key": "ES04-M-011",
+     "type": "multiple_choice",
+     "prompt": "スペインの小学校で、絵をかいたり音を楽しんだりする時間。ほかにどんなことを学ぶ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "音楽に合わせておどる",
+       "is_correct": true
+      },
+      {
+       "label": "ボールを遠くへなげる",
+       "is_correct": false
+      },
+      {
+       "label": "小数の計算をする",
+       "is_correct": false
+      },
+      {
+       "label": "水の温度をはかる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "色や形で表すことも、音や体の動きで表すことも学ぶよ。"
+    },
+    {
+     "key": "ES04-M-012",
+     "type": "multiple_choice",
+     "prompt": "カディスのカーニバルで、同じようないしょうを着た組が通りで人をわらわせているよ。何を聞かせるのがとくい？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "おもしろい歌",
+       "is_correct": true
+      },
+      {
+       "label": "ふえだけの曲",
+       "is_correct": false
+      },
+      {
+       "label": "たいこだけの曲",
+       "is_correct": false
+      },
+      {
+       "label": "すずだけの曲",
+       "is_correct": false
+      }
+     ],
+     "explanation": "できごとをおもしろく歌にして、みんなの前でひろうするよ。"
+    },
+    {
+     "key": "ES04-M-013",
+     "type": "multiple_choice",
+     "prompt": "スペインで5月1日は、はたらく人にちなんだ国のいわいの日。どの名前で知られる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "国みんの日",
+       "is_correct": false
+      },
+      {
+       "label": "三王の日",
+       "is_correct": false
+      },
+      {
+       "label": "メーデー",
+       "is_correct": true
+      },
+      {
+       "label": "本の日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "5月1日は、はたらく人の日として、スペインでもお休みになるよ。"
+    },
+    {
+     "key": "ES04-M-015",
+     "type": "multiple_choice",
+     "prompt": "ビルバオの近くのビスカヤ橋では、人や車を何にのせて川のむこう岸へ運ぶ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "川べにしいた動く歩道",
+       "is_correct": false
+      },
+      {
+       "label": "水にうかべたいかだ",
+       "is_correct": false
+      },
+      {
+       "label": "川の下を走る列車",
+       "is_correct": false
+      },
+      {
+       "label": "橋からつったゴンドラ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "橋の上のほうからつった乗り場が、川を横切って動くよ。"
+    },
+    {
+     "key": "ES04-M-016",
+     "type": "multiple_choice",
+     "prompt": "三王の日に家族で切り分けるパンがし「ロスコン」。切る前はどんな形？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "星の形の板",
+       "is_correct": false
+      },
+      {
+       "label": "四角い山形",
+       "is_correct": false
+      },
+      {
+       "label": "細長いぼう",
+       "is_correct": false
+      },
+      {
+       "label": "まん中があいたわ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大きなわの形をしたパンがしを、みんなで切り分けて食べるよ。"
+    },
+    {
+     "key": "ES04-M-017",
+     "type": "multiple_choice",
+     "prompt": "バスク地方の球ぎ「ペロタ」を手で打つとき、ボールをどこに当てて打ち合う？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "相手のゴール",
+       "is_correct": false
+      },
+      {
+       "label": "高いかご",
+       "is_correct": false
+      },
+      {
+       "label": "コートのかべ",
+       "is_correct": true
+      },
+      {
+       "label": "地面のまと",
+       "is_correct": false
+      }
+     ],
+     "explanation": "正面の大きなかべに向かって打ち、はね返るボールを相手が打つよ。"
+    },
+    {
+     "key": "ES04-M-018",
+     "type": "multiple_choice",
+     "prompt": "マドリード州では、本だながならぶバスが町を回るよ。バスがとまっている間に、住む人は何ができる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "手紙を出す",
+       "is_correct": false
+      },
+      {
+       "label": "本をかりる",
+       "is_correct": true
+      },
+      {
+       "label": "町まで乗って行く",
+       "is_correct": false
+      },
+      {
+       "label": "古本を売る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "本を運ぶバスが、決まった場所で小さな図書かんになるよ。"
+    },
+    {
+     "key": "ES04-M-019",
+     "type": "multiple_choice",
+     "prompt": "セビリアの春まつりで、会場にたつ「カセタ」というテントでは、人が集まって何を楽しむ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "きょう走やリレー",
+       "is_correct": false
+      },
+      {
+       "label": "水泳や水遊び",
+       "is_correct": false
+      },
+      {
+       "label": "スケートやそり",
+       "is_correct": false
+      },
+      {
+       "label": "食事やおどり",
+       "is_correct": true
+      }
+     ],
+     "explanation": "まつりの間、テントは食事をしたり話したり、おどったりする集まりの場だよ。"
+    },
+    {
+     "key": "ES04-M-020",
+     "type": "true_false",
+     "prompt": "スペインの学校では、夏休みのほかに、クリスマスから年明けにかけてのお休みもある。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "冬にもお休みがあるよ。いつからいつまでかは、学校のこよみでわかるよ。"
+    },
+    {
+     "key": "ES04-M-021",
+     "type": "multiple_choice",
+     "prompt": "ブエルタは、何日にも分けて走る自転車レースだよ。その日の分のゴールに着いたらどうなる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "つぎの区間はべつの日に走る",
+       "is_correct": true
+      },
+      {
+       "label": "全員そこでレースを終える",
+       "is_correct": false
+      },
+      {
+       "label": "つぎからは二人乗りで走る",
+       "is_correct": false
+      },
+      {
+       "label": "夜の間もそのまま走る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "日ごとにスタートとゴールがある、一つひとつの区間を走っていくよ。"
+    },
+    {
+     "key": "ES04-M-022",
+     "type": "multiple_choice",
+     "prompt": "カタルーニャで本や花の店が通りにならぶサン・ジョルディの日。スペインの本の日でもあるのはいつ？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "4月23日",
+       "is_correct": true
+      },
+      {
+       "label": "12月6日",
+       "is_correct": false
+      },
+      {
+       "label": "10月12日",
+       "is_correct": false
+      },
+      {
+       "label": "5月1日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "4月23日には、本をおくったり、人が集まって本を読み合ったりするよ。"
+    },
+    {
+     "key": "ES04-M-023",
+     "type": "multiple_choice",
+     "prompt": "テニスとパデルのラケットを見くらべたよ。パデルのラケットの、ボールを打つ面には何がある？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "板にあいたたくさんのあな",
+       "is_correct": true
+      },
+      {
+       "label": "糸を組んだあみ目",
+       "is_correct": false
+      },
+      {
+       "label": "すき間のないゴムのシート",
+       "is_correct": false
+      },
+      {
+       "label": "はりめぐらせた細い金あみ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パデルのラケットには、打つ面に小さな丸いあながたくさんあいているよ。"
+    },
+    {
+     "key": "ES04-M-024",
+     "type": "multiple_choice",
+     "prompt": "海水よくを手つだう人が、はばの広いタイヤとうきのついたいすを海べに運んできたよ。このいすは何のため？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "すなはまから海に入るため",
+       "is_correct": true
+      },
+      {
+       "label": "波のおくで魚をとるため",
+       "is_correct": false
+      },
+      {
+       "label": "すなを集めて運ぶため",
+       "is_correct": false
+      },
+      {
+       "label": "海のそこで石をはかるため",
+       "is_correct": false
+      }
+     ],
+     "explanation": "歩いて海に入るのがむずかしい人も、水につかるのを楽しめるいすだよ。"
+    },
+    {
+     "key": "ES04-M-025",
+     "type": "multiple_choice",
+     "prompt": "スペインの12月28日。家族や友だちをにっこりさせるためにする、昔からのならわしは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "楽しいいたずらをする",
+       "is_correct": true
+      },
+      {
+       "label": "花を一本おくる",
+       "is_correct": false
+      },
+      {
+       "label": "本をこうかんする",
+       "is_correct": false
+      },
+      {
+       "label": "年こしのかねを聞く",
+       "is_correct": false
+      }
+     ],
+     "explanation": "この日は、たがいに楽しいいたずらをしかける日として知られているよ。"
+    },
+    {
+     "key": "ES04-M-026",
+     "type": "multiple_choice",
+     "prompt": "マドリードの市、エル・ラストロで、古い品に新しい持ち主が見つかるよ。どんな物を売る市として知られる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "朝の畑でとれたやさい",
+       "is_correct": false
+      },
+      {
+       "label": "だれかが前に使った物",
+       "is_correct": true
+      },
+      {
+       "label": "船からおろしたばかりの魚",
+       "is_correct": false
+      },
+      {
+       "label": "その朝やいたパン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "通りに店が出て、古道具や古本など、前に使われていた物を買えるよ。"
+    },
+    {
+     "key": "ES04-M-027",
+     "type": "multiple_choice",
+     "prompt": "春の中庭まつりで、コルドバの人が家の門を開けているよ。まつりの間、中庭はどんな場所になる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "絵をかく人だけが入る場所",
+       "is_correct": false
+      },
+      {
+       "label": "たずねた人も入って楽しめる場所",
+       "is_correct": true
+      },
+      {
+       "label": "花屋さんだけが入る場所",
+       "is_correct": false
+      },
+      {
+       "label": "家の人だけが入る場所",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ふだんは家の中にある中庭を、花を見に来た人にも見せてくれるよ。",
+     "image": "/quiz/es/es04-patio.webp"
+    }
+   ]
+  },
+  {
+   "stage_number": 25,
+   "theme_key": "heritage",
+   "theme_name": "食べ物・名物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES05-M-001",
+     "type": "multiple_choice",
+     "prompt": "パエリアが名物の地方をたずねるよ。スペインの東がわ、地中海に面したどの地方？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ナバーラ",
+       "is_correct": false
+      },
+      {
+       "label": "バレンシア",
+       "is_correct": true
+      },
+      {
+       "label": "アストゥリアス",
+       "is_correct": false
+      },
+      {
+       "label": "ガリシア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バレンシアの海に近い土地では米が育ち、パエリアが親しまれているよ。"
+    },
+    {
+     "key": "ES05-M-002",
+     "type": "multiple_choice",
+     "prompt": "スペインのお店で昼ごはんを食べたい。昼の食事の時間としてよくあんないされるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "午前10時ごろ",
+       "is_correct": false
+      },
+      {
+       "label": "午後7時ごろ",
+       "is_correct": false
+      },
+      {
+       "label": "午後2時ごろ",
+       "is_correct": true
+      },
+      {
+       "label": "午前7時ごろ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "昼ごはんは、日本よりおそめの午後に食べる人が多いよ。"
+    },
+    {
+     "key": "ES05-M-003",
+     "type": "multiple_choice",
+     "prompt": "「クロケタ」の中に入れる具をえらぶよ。スペインで昔からよく使う肉の具は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ローストビーフ",
+       "is_correct": false
+      },
+      {
+       "label": "やきぶた",
+       "is_correct": false
+      },
+      {
+       "label": "生ハム",
+       "is_correct": true
+      },
+      {
+       "label": "あいがも肉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "クロケタはスペインのコロッケ。きざんだ生ハム入りが親しまれているよ。"
+    },
+    {
+     "key": "ES05-M-004",
+     "type": "multiple_choice",
+     "prompt": "ラ・マンチャ地方で作るマンチェゴ。ミルクを分けてくれるどうぶつは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "うま",
+       "is_correct": false
+      },
+      {
+       "label": "ひつじ",
+       "is_correct": true
+      },
+      {
+       "label": "やぎ",
+       "is_correct": false
+      },
+      {
+       "label": "水牛",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マンチェガという、この地方のひつじのミルクを使うよ。"
+    },
+    {
+     "key": "ES05-M-005",
+     "type": "multiple_choice",
+     "prompt": "コルドバの赤いスープ「サルモレホ」。とろみを出すため、トマトに何をまぜこむ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "じゃがいも",
+       "is_correct": false
+      },
+      {
+       "label": "ゆでた豆",
+       "is_correct": false
+      },
+      {
+       "label": "パン",
+       "is_correct": true
+      },
+      {
+       "label": "米のこな",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パンにトマトのしるをすわせて、いっしょになめらかにするよ。"
+    },
+    {
+     "key": "ES05-M-006",
+     "type": "multiple_choice",
+     "prompt": "トリハスを作る台所に、少しかたくなったパンがあるよ。牛にゅうにひたすとどうなる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "水分がぬけてかるくなる",
+       "is_correct": false
+      },
+      {
+       "label": "しるをすってやわらかくなる",
+       "is_correct": true
+      },
+      {
+       "label": "まわりがパリッとやける",
+       "is_correct": false
+      },
+      {
+       "label": "表面がこおってかたまる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パンにあまい牛にゅうをすわせ、ときたまごをつけてあげるよ。"
+    },
+    {
+     "key": "ES05-M-007",
+     "type": "multiple_choice",
+     "prompt": "じゃがいもにつける白いソース「アリオリ」。油と組み合わせる、かおりの強い野さいは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "セロリ",
+       "is_correct": false
+      },
+      {
+       "label": "ねぎ",
+       "is_correct": false
+      },
+      {
+       "label": "しょうが",
+       "is_correct": false
+      },
+      {
+       "label": "にんにく",
+       "is_correct": true
+      }
+     ],
+     "explanation": "オリーブ油とにんにくは、アリオリのもとになるよ。"
+    },
+    {
+     "key": "ES05-M-008",
+     "type": "multiple_choice",
+     "prompt": "じゃがいも入りのトルティージャ。下の面がやけたあと、平らなふたを当てるのはなぜ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "まるくうすくのばすため",
+       "is_correct": false
+      },
+      {
+       "label": "形をくずさずうらがえすため",
+       "is_correct": true
+      },
+      {
+       "label": "しるだけをこしとるため",
+       "is_correct": false
+      },
+      {
+       "label": "まん中にあなをあけるため",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ふたにのせて返し、もう一方の面にも火を通すよ。"
+    },
+    {
+     "key": "ES05-M-009",
+     "type": "multiple_choice",
+     "prompt": "バレンシアで作る白いのみ物オルチャータ。水やさとうと合わせる、この土地の作物は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "バニラ豆",
+       "is_correct": false
+      },
+      {
+       "label": "コーヒー豆",
+       "is_correct": false
+      },
+      {
+       "label": "チュファ",
+       "is_correct": true
+      },
+      {
+       "label": "カカオ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "チュファは土の中で育つ、小さなつぶのような作物だよ。"
+    },
+    {
+     "key": "ES05-M-010",
+     "type": "multiple_choice",
+     "prompt": "北のアストゥリアスで、白い豆とソーセージをにこんだよ。この地方の名物はどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エスカリバーダ",
+       "is_correct": false
+      },
+      {
+       "label": "ガスパチョ",
+       "is_correct": false
+      },
+      {
+       "label": "ファバダ",
+       "is_correct": true
+      },
+      {
+       "label": "フィデウア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ファバダは、大つぶの白い豆に肉の味がしみたにこみりょう理だよ。"
+    },
+    {
+     "key": "ES05-M-011",
+     "type": "multiple_choice",
+     "prompt": "スペインの黒いごはん「アロス・ネグロ」。米を黒くそめる海のめぐみは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "こんぶのだし",
+       "is_correct": false
+      },
+      {
+       "label": "うにの身",
+       "is_correct": false
+      },
+      {
+       "label": "いかのすみ",
+       "is_correct": true
+      },
+      {
+       "label": "のりのこな",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いかやこういかのすみを使うと、米まで黒くなるよ。"
+    },
+    {
+     "key": "ES05-M-012",
+     "type": "multiple_choice",
+     "prompt": "オルチャータにそえる「ファルトン」は、どんな食べ物？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "小さくて丸いチーズ",
+       "is_correct": false
+      },
+      {
+       "label": "細長いあまいパン",
+       "is_correct": true
+      },
+      {
+       "label": "平たくてしおからいハム",
+       "is_correct": false
+      },
+      {
+       "label": "四角いくだものゼリー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ファルトンは、オルチャータといっしょに食べる細長いパンだよ。"
+    },
+    {
+     "key": "ES05-M-013",
+     "type": "multiple_choice",
+     "prompt": "トレド名物のマサパン。さとうといっしょにねって、小さな形を作るのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "つぶした白い豆",
+       "is_correct": false
+      },
+      {
+       "label": "ひいたアーモンド",
+       "is_correct": true
+      },
+      {
+       "label": "ひいたピーナッツ",
+       "is_correct": false
+      },
+      {
+       "label": "ひいたくり",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アーモンドを細かくしてさとうとねり、手で形をととのえるよ。"
+    },
+    {
+     "key": "ES05-M-014",
+     "type": "multiple_choice",
+     "prompt": "「ベジョータ」とよばれる生ハムにかかわる木の実。イベリコぶたが林で食べるのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ぎんなん",
+       "is_correct": false
+      },
+      {
+       "label": "とちの実",
+       "is_correct": false
+      },
+      {
+       "label": "どんぐり",
+       "is_correct": true
+      },
+      {
+       "label": "くるみ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "木から落ちたどんぐりは、秋から冬にかけてぶたのえさになるよ。"
+    },
+    {
+     "key": "ES05-M-015",
+     "type": "multiple_choice",
+     "prompt": "マオンという名を持つチーズは、どの島の名物？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "テネリフェ島",
+       "is_correct": false
+      },
+      {
+       "label": "メノルカ島",
+       "is_correct": true
+      },
+      {
+       "label": "イビサ島",
+       "is_correct": false
+      },
+      {
+       "label": "ランサローテ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マオンは、地中海にあるメノルカ島で作られるチーズだよ。"
+    },
+    {
+     "key": "ES05-M-016",
+     "type": "multiple_choice",
+     "prompt": "マドリードのボカディージョ・デ・カラマレス。パンの間の、わっかの形のフライは何？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "たら",
+       "is_correct": false
+      },
+      {
+       "label": "いか",
+       "is_correct": true
+      },
+      {
+       "label": "ほたて",
+       "is_correct": false
+      },
+      {
+       "label": "たこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いかをわ切りにしてあげ、パンにはさんだサンドイッチだよ。"
+    },
+    {
+     "key": "ES05-M-017",
+     "type": "multiple_choice",
+     "prompt": "白いスープ「アホブランコ」。にんにくといっしょにすりつぶす木の実は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "アーモンド",
+       "is_correct": true
+      },
+      {
+       "label": "くるみ",
+       "is_correct": false
+      },
+      {
+       "label": "ヘーゼルナッツ",
+       "is_correct": false
+      },
+      {
+       "label": "ピスタチオ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "皮をむいたアーモンドとにんにくを使う、白くてつめたいスープだよ。"
+    },
+    {
+     "key": "ES05-M-018",
+     "type": "multiple_choice",
+     "prompt": "カナリアしょ島のパパス・アルガーダス。小さなじゃがいもの外がわは、どんな見た目？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "赤いころもがある",
+       "is_correct": false
+      },
+      {
+       "label": "皮にしわがある",
+       "is_correct": true
+      },
+      {
+       "label": "こげたチーズがある",
+       "is_correct": false
+      },
+      {
+       "label": "青いソースのしまがある",
+       "is_correct": false
+      }
+     ],
+     "explanation": "皮ごとしお水でゆで、水分をとばすと、皮にしわがよるよ。"
+    },
+    {
+     "key": "ES05-M-019",
+     "type": "multiple_choice",
+     "prompt": "ウエボス・ア・ラ・フラメンカでは、野さいなどを入れたうつわにたまごをわるよ。たまごはどう仕上がる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "うすい皮のようにまく",
+       "is_correct": false
+      },
+      {
+       "label": "細かいつぶにほぐれる",
+       "is_correct": false
+      },
+      {
+       "label": "糸のようにほぐれる",
+       "is_correct": false
+      },
+      {
+       "label": "白身と黄身が見える",
+       "is_correct": true
+      }
+     ],
+     "explanation": "たまごをときまぜずにのせ、オーブンで火を通す作り方があるよ。"
+    },
+    {
+     "key": "ES05-M-020",
+     "type": "multiple_choice",
+     "prompt": "パエリアに黄色い色とかおりをつけるため、少しだけ入れるものは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ローリエ",
+       "is_correct": false
+      },
+      {
+       "label": "サフラン",
+       "is_correct": true
+      },
+      {
+       "label": "黒こしょう",
+       "is_correct": false
+      },
+      {
+       "label": "シナモン",
+       "is_correct": false
+      }
+     ],
+     "explanation": "細い糸のようなサフランを使うと、ごはんが黄色く色づくよ。"
+    },
+    {
+     "key": "ES05-M-021",
+     "type": "multiple_choice",
+     "prompt": "アロス・コン・レチェは、米をあまくやわらかくにたおやつ。いっしょににるものは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "牛にゅう",
+       "is_correct": true
+      },
+      {
+       "label": "ぶどうのしる",
+       "is_correct": false
+      },
+      {
+       "label": "りんごのしる",
+       "is_correct": false
+      },
+      {
+       "label": "オレンジのしる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "米を牛にゅうでゆっくりにて、シナモンなどでかおりをつけるよ。"
+    },
+    {
+     "key": "ES05-M-022",
+     "type": "multiple_choice",
+     "prompt": "マヨルカ島で親しまれるソブラサーダ。パンにぬりやすいのは、どんなとくちょうがあるから？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "中身が大つぶに分かれる",
+       "is_correct": false
+      },
+      {
+       "label": "中身が細い糸にさける",
+       "is_correct": false
+      },
+      {
+       "label": "中身がうすいそうになる",
+       "is_correct": false
+      },
+      {
+       "label": "中身がペーストのよう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ソブラサーダは、ペーストのようにやわらかい、ぶた肉の名物だよ。"
+    },
+    {
+     "key": "ES05-M-023",
+     "type": "multiple_choice",
+     "prompt": "オリーブ油づくりを見に行くよ。スペイン南部のハエンの畑に広がる風けいはどれ？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "実のなる木がならぶ畑",
+       "is_correct": true
+      },
+      {
+       "label": "土を高くもったいもの列",
+       "is_correct": false
+      },
+      {
+       "label": "つるをたなにからめた列",
+       "is_correct": false
+      },
+      {
+       "label": "水をはった田んぼの列",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ハエンではオリーブの木が広い畑にならんで育っているよ。"
+    },
+    {
+     "key": "ES05-M-024",
+     "type": "multiple_choice",
+     "prompt": "マドリード風のにこみ「コシード」に入れる、先がとがった丸い豆は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ひよこ豆",
+       "is_correct": true
+      },
+      {
+       "label": "えんどう豆",
+       "is_correct": false
+      },
+      {
+       "label": "あずき",
+       "is_correct": false
+      },
+      {
+       "label": "そら豆",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ひよこ豆と肉や野さいを、やわらかくなるまでにるよ。"
+    },
+    {
+     "key": "ES05-M-025",
+     "type": "multiple_choice",
+     "prompt": "カブラレスを切ると、中に色のついたすじがあるよ。どんな色？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "レモンのような黄色",
+       "is_correct": false
+      },
+      {
+       "label": "あざやかな赤色",
+       "is_correct": false
+      },
+      {
+       "label": "青みどり色",
+       "is_correct": true
+      },
+      {
+       "label": "にんじんのようなだいだい色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カブラレスは、中に青みどり色のもようができるブルーチーズだよ。"
+    },
+    {
+     "key": "ES05-M-026",
+     "type": "multiple_choice",
+     "prompt": "ソパ・デ・アホには、うすく切ってやいたパンを使う作り方があるよ。パンをどのように出す？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "小皿にのせてジャムをぬる",
+       "is_correct": false
+      },
+      {
+       "label": "たまごをはさんで出す",
+       "is_correct": false
+      },
+      {
+       "label": "チーズをのせて重ねる",
+       "is_correct": false
+      },
+      {
+       "label": "だしの中で少しにる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "にんにくのスープにパンを入れると、うまみのあるだしがしみるよ。"
+    },
+    {
+     "key": "ES05-M-027",
+     "type": "multiple_choice",
+     "prompt": "スペインのレストランで「メヌー・デル・ディア」をたのむときにえらぶのは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "おやつだけのつめ合わせ",
+       "is_correct": false
+      },
+      {
+       "label": "くだものだけのもり合わせ",
+       "is_correct": false
+      },
+      {
+       "label": "のみ物だけの飲みくらべ",
+       "is_correct": false
+      },
+      {
+       "label": "その日の組み合わせの食事",
+       "is_correct": true
+      }
+     ],
+     "explanation": "前の皿と次の皿などを組み合わせた、その日の定食だよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 26,
+   "theme_key": "heritage",
+   "theme_name": "観光地・都市・文化",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES06-M-001",
+     "type": "multiple_choice",
+     "prompt": "バルセロナのサグラダ・ファミリアで、せっけいを引きついでたてものの形を考えた人は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "アニバル・ゴンサレス",
+       "is_correct": false
+      },
+      {
+       "label": "ドメネク・イ・ムンタネー",
+       "is_correct": false
+      },
+      {
+       "label": "ビリャヌエバ",
+       "is_correct": false
+      },
+      {
+       "label": "ガウディ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ガウディは1883年にせっけいを引きつぎ、木のえだのようなはしらを考えたよ。"
+    },
+    {
+     "key": "ES06-M-002",
+     "type": "multiple_choice",
+     "prompt": "スペインの北のじゅんれいの道。フランスから歩く人も、海べの道を歩く人も、どの町をめざす？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サンタ・クルス・デ・テネリフェ",
+       "is_correct": false
+      },
+      {
+       "label": "サンティアゴ・デ・コンポステーラ",
+       "is_correct": true
+      },
+      {
+       "label": "サン・セバスティアン",
+       "is_correct": false
+      },
+      {
+       "label": "サンティアゴ・デ・ラ・リベラ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "出発する所はいろいろでも、ガリシアのサンティアゴへと道がつづくよ。"
+    },
+    {
+     "key": "ES06-M-003",
+     "type": "multiple_choice",
+     "prompt": "ベラスケスの絵『ラス・メニーナス』で、部屋のまん中に立つ子は、当時どんな人だった？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "町の音楽家",
+       "is_correct": false
+      },
+      {
+       "label": "外国の旅人",
+       "is_correct": false
+      },
+      {
+       "label": "画家のむすめ",
+       "is_correct": false
+      },
+      {
+       "label": "スペインの王女",
+       "is_correct": true
+      }
+     ],
+     "explanation": "明るい色の服を着たマルガリータ王女のまわりに、人々が集まっているよ。"
+    },
+    {
+     "key": "ES06-M-004",
+     "type": "multiple_choice",
+     "prompt": "絵のガラスのたてものは、レティーロ公園にあるよ。はじめは何を見せるための温室だった？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ひろい海にすむ魚",
+       "is_correct": false
+      },
+      {
+       "label": "南の海の貝がら",
+       "is_correct": false
+      },
+      {
+       "label": "山で見つけた石",
+       "is_correct": false
+      },
+      {
+       "label": "遠い島々の植物",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フィリピンの植物を見せるため、光がよく入る温室として作られたよ。",
+     "image": "/quiz/es/es06-crystal.webp"
+    },
+    {
+     "key": "ES06-M-005",
+     "type": "multiple_choice",
+     "prompt": "セビリアのスペイン広場には、土地ごとの絵をそえたベンチがあるよ。その絵を作っているものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "色をそめたぬの",
+       "is_correct": false
+      },
+      {
+       "label": "色をぬった木の板",
+       "is_correct": false
+      },
+      {
+       "label": "色のついた小石",
+       "is_correct": false
+      },
+      {
+       "label": "色をつけたタイル",
+       "is_correct": true
+      }
+     ],
+     "explanation": "広場にそって、スペインのいろいろな土地を表したタイルのベンチがならぶよ。"
+    },
+    {
+     "key": "ES06-M-006",
+     "type": "multiple_choice",
+     "prompt": "スペイン南部でとくに深く根づいた、歌とおどりとギターを組み合わせるげいのうは何？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "フラメンコ",
+       "is_correct": true
+      },
+      {
+       "label": "ポルカ",
+       "is_correct": false
+      },
+      {
+       "label": "ワルツ",
+       "is_correct": false
+      },
+      {
+       "label": "バレエ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アンダルシア地方を中心に、人から人へと受けつがれてきたよ。"
+    },
+    {
+     "key": "ES06-M-007",
+     "type": "multiple_choice",
+     "prompt": "ドン・キホーテが旅に出ようと思うほど、むちゅうで読んでいたのはどんな本？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "昔の町の地図帳",
+       "is_correct": false
+      },
+      {
+       "label": "きしがぼうけんする本",
+       "is_correct": true
+      },
+      {
+       "label": "星の動きをしるした本",
+       "is_correct": false
+      },
+      {
+       "label": "船の作り方の本",
+       "is_correct": false
+      }
+     ],
+     "explanation": "きしの物語をいくつも読み、自分もきしになろうと考えたんだ。"
+    },
+    {
+     "key": "ES06-M-008",
+     "type": "multiple_choice",
+     "prompt": "ラ・マンチャのコンスエグラで、絵のような風車がならんでいるよ。昔の人は、羽が回る力を何に使った？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "畑の土をほりおこす",
+       "is_correct": false
+      },
+      {
+       "label": "こくもつをこなにひく",
+       "is_correct": true
+      },
+      {
+       "label": "ぬのに色をつける",
+       "is_correct": false
+      },
+      {
+       "label": "木をうすくけずる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "風の力で中のしくみを動かして、こくもつからこなを作ったよ。",
+     "image": "/quiz/es/es06-windmill.webp"
+    },
+    {
+     "key": "ES06-M-009",
+     "type": "multiple_choice",
+     "prompt": "スペインへ向かうはせくらつねながたちを、日本から送り出したせん台のとのさまは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "とくがわいえやす",
+       "is_correct": false
+      },
+      {
+       "label": "とよとみひでよし",
+       "is_correct": false
+      },
+      {
+       "label": "おだのぶなが",
+       "is_correct": false
+      },
+      {
+       "label": "だてまさむね",
+       "is_correct": true
+      }
+     ],
+     "explanation": "せん台のだてまさむねが、外国との取り引きなどを話し合うために人を送ったよ。"
+    },
+    {
+     "key": "ES06-M-010",
+     "type": "multiple_choice",
+     "prompt": "グエル公園の広場のふちには、町を見わたせる長いベンチがあるよ。どのようにのびている？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "波のように曲がる",
+       "is_correct": true
+      },
+      {
+       "label": "一本の直線になる",
+       "is_correct": false
+      },
+      {
+       "label": "まん中で十字に交わる",
+       "is_correct": false
+      },
+      {
+       "label": "小さな円に分かれる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "広場のふちにそって、長いベンチがくねくねとつづいているよ。"
+    },
+    {
+     "key": "ES06-M-011",
+     "type": "true_false",
+     "prompt": "エル・グレコの『トレドの風けい』では、町のたてものが目を引くよ。画家はたてものを、じっさいの町と同じ場所にだけかいた。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "画家はいくつかのたてものの場所をかえて、町のすがたを一まいの絵にしたよ。"
+    },
+    {
+     "key": "ES06-M-012",
+     "type": "multiple_choice",
+     "prompt": "絵のライオンのふん水で、石のうつわをささえるライオンを全部数えると何頭？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "4頭",
+       "is_correct": false
+      },
+      {
+       "label": "8頭",
+       "is_correct": false
+      },
+      {
+       "label": "12頭",
+       "is_correct": true
+      },
+      {
+       "label": "16頭",
+       "is_correct": false
+      }
+     ],
+     "explanation": "白い石でできた12頭が、まん中のうつわをぐるりとかこんでいるよ。",
+     "image": "/quiz/es/es06-lions.webp"
+    },
+    {
+     "key": "ES06-M-013",
+     "type": "multiple_choice",
+     "prompt": "スペインでサンティアゴへの道を歩いているよ。進む方をしめすやじるしをさがすなら、何色が目じるし？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "赤色",
+       "is_correct": false
+      },
+      {
+       "label": "白色",
+       "is_correct": false
+      },
+      {
+       "label": "むらさき色",
+       "is_correct": false
+      },
+      {
+       "label": "黄色",
+       "is_correct": true
+      }
+     ],
+     "explanation": "黄色いやじるしやホタテ貝のしるしが、歩く人の道しるべになるよ。"
+    },
+    {
+     "key": "ES06-M-014",
+     "type": "multiple_choice",
+     "prompt": "マドリードにあるデボーのたてものは、外国から石を運んで組み立て直したもの。もともとどの国にあった？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エジプト",
+       "is_correct": true
+      },
+      {
+       "label": "ギリシャ",
+       "is_correct": false
+      },
+      {
+       "label": "トルコ",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ナイル川の流れるエジプトからおくられた、石のたてものだよ。"
+    },
+    {
+     "key": "ES06-M-015",
+     "type": "multiple_choice",
+     "prompt": "バルセロナのカタルーニャ音楽どうでは、ぶたいだけでなく天じょうも見どころだよ。昼の光を入れるのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "開けしめする大戸",
+       "is_correct": false
+      },
+      {
+       "label": "色ガラスの天まど",
+       "is_correct": true
+      },
+      {
+       "label": "石をつんだまるいとう",
+       "is_correct": false
+      },
+      {
+       "label": "細い竹で組んだ屋根",
+       "is_correct": false
+      }
+     ],
+     "explanation": "天じょうの色ガラスが太陽を表し、ホールに外の光をとどけるよ。"
+    },
+    {
+     "key": "ES06-M-016",
+     "type": "multiple_choice",
+     "prompt": "風車に向かうドン・キホーテに「風車だよ」と知らせようとする旅のなかまは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ドゥルシネア",
+       "is_correct": false
+      },
+      {
+       "label": "サンチョ・パンサ",
+       "is_correct": true
+      },
+      {
+       "label": "ドロテア",
+       "is_correct": false
+      },
+      {
+       "label": "サムソン・カラスコ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サンチョ・パンサはロバに乗って、ドン・キホーテについていくよ。"
+    },
+    {
+     "key": "ES06-M-017",
+     "type": "multiple_choice",
+     "prompt": "バルセロナのカサ・ミラを、道からながめたよ。石でできた正面のかべには、どんなとくちょうがある？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "波うつように曲がる",
+       "is_correct": true
+      },
+      {
+       "label": "大きな球の形をしている",
+       "is_correct": false
+      },
+      {
+       "label": "まっすぐ上に細くのびる",
+       "is_correct": false
+      },
+      {
+       "label": "三角形がだんだんに重なる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "石のかべが出たり引っこんだりして、波のような面がつづくよ。"
+    },
+    {
+     "key": "ES06-M-018",
+     "type": "multiple_choice",
+     "prompt": "トレドで、黒っぽい金ぞくに細い線で金色やぎん色のもようをつける工げいを見たよ。線は何でできている？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "色をぬったぬい糸",
+       "is_correct": false
+      },
+      {
+       "label": "金やぎんの細い糸",
+       "is_correct": true
+      },
+      {
+       "label": "ガラスをのばした糸",
+       "is_correct": false
+      },
+      {
+       "label": "木の皮をさいたひも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "細い金ぞくをはめこんで、花や図形のもようをえがくんだよ。"
+    },
+    {
+     "key": "ES06-M-019",
+     "type": "true_false",
+     "prompt": "ピカソが1912年に作った立体作品の『ギター』には、あつ紙や紙が使われている。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピカソは紙を切ったり形を組み合わせたりして、ギターのすがたを作ったよ。"
+    },
+    {
+     "key": "ES06-M-020",
+     "type": "multiple_choice",
+     "prompt": "日本に来たザビエルのふるさと、スペインのナバラ地方で、生まれた場所として見学できるたてものは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "マドリード王きゅう",
+       "is_correct": false
+      },
+      {
+       "label": "ハビエルじょう",
+       "is_correct": true
+      },
+      {
+       "label": "アルハンブラきゅうでん",
+       "is_correct": false
+      },
+      {
+       "label": "ベルベルじょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ザビエルはナバラのハビエルじょうで生まれ、のちに日本に来たよ。"
+    },
+    {
+     "key": "ES06-M-021",
+     "type": "multiple_choice",
+     "prompt": "セビリアのヒラルダのとうの中を上るよ。かねのある所の近くまで、歩いて上れるのはどんな道？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "石のだんがつづく道",
+       "is_correct": false
+      },
+      {
+       "label": "はしごをつないだ道",
+       "is_correct": false
+      },
+      {
+       "label": "らせんのかいだんだけの道",
+       "is_correct": false
+      },
+      {
+       "label": "ゆるくのぼるさか道",
+       "is_correct": true
+      }
+     ],
+     "explanation": "とうの中のさかを何度も曲がりながら、上へとのぼっていくよ。"
+    },
+    {
+     "key": "ES06-M-022",
+     "type": "multiple_choice",
+     "prompt": "サンティアゴへの昔の道ぞいに、宿やびょういんが作られたよ。だれのどんな旅をささえたの？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "高い空をとぶ旅",
+       "is_correct": false
+      },
+      {
+       "label": "海をわたる船の旅",
+       "is_correct": false
+      },
+      {
+       "label": "運がをめぐる船の旅",
+       "is_correct": false
+      },
+      {
+       "label": "長い道を歩く人の旅",
+       "is_correct": true
+      }
+     ],
+     "explanation": "歩く人が休んだり、手当てを受けたりできる場所が道にそってできたよ。"
+    },
+    {
+     "key": "ES06-M-023",
+     "type": "multiple_choice",
+     "prompt": "ギターの頭のところに、げんの先をまきつける糸まきがあるよ。糸まきを回すと、何を合わせられる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "音が出る時こく",
+       "is_correct": false
+      },
+      {
+       "label": "音の高さ",
+       "is_correct": true
+      },
+      {
+       "label": "曲の長さ",
+       "is_correct": false
+      },
+      {
+       "label": "音の数",
+       "is_correct": false
+      }
+     ],
+     "explanation": "げんのはり方がかわると音の高さもかわるので、音を合わせられるよ。"
+    },
+    {
+     "key": "ES06-M-024",
+     "type": "multiple_choice",
+     "prompt": "スペインの図書かんで、原作の『ドン・キホーテ』を作者の名前からさがすよ。どの作家をさがす？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ロペ・デ・ベガ",
+       "is_correct": false
+      },
+      {
+       "label": "セルバンテス",
+       "is_correct": true
+      },
+      {
+       "label": "カルデロン",
+       "is_correct": false
+      },
+      {
+       "label": "ケベド",
+       "is_correct": false
+      }
+     ],
+     "explanation": "セルバンテスが書いた、ラ・マンチャのきしと旅のなかまの物語だよ。"
+    },
+    {
+     "key": "ES06-M-025",
+     "type": "multiple_choice",
+     "prompt": "マドリードのアルカラ門を正面から見たよ。まん中の三つは上が丸いアーチ。両はしの二つの通り口は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "上がとがった三角",
+       "is_correct": false
+      },
+      {
+       "label": "上が波うつ形",
+       "is_correct": false
+      },
+      {
+       "label": "上が平らな四角",
+       "is_correct": true
+      },
+      {
+       "label": "上が半分開いた丸",
+       "is_correct": false
+      }
+     ],
+     "explanation": "五つの通り口があって、まん中と両はしの形がちがうよ。"
+    },
+    {
+     "key": "ES06-M-026",
+     "type": "multiple_choice",
+     "prompt": "メリダの古代ローマのたてものに、半円形の客せきと、はしらのならぶぶたいがあるよ。何を楽しむ場所？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "人がえんじるおしばい",
+       "is_correct": true
+      },
+      {
+       "label": "まっすぐな道の馬車のきょう走",
+       "is_correct": false
+      },
+      {
+       "label": "人が集まってする買い物",
+       "is_correct": false
+      },
+      {
+       "label": "水べのボートのきょう走",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ぶたいをたくさんの人が見られるように作られた、古代のげき場だよ。"
+    },
+    {
+     "key": "ES06-M-027",
+     "type": "multiple_choice",
+     "prompt": "ピカソが生まれたスペイン南部の町には、ピカソの作品を見られる美じゅつかんがあるよ。どの町？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "コルドバ",
+       "is_correct": false
+      },
+      {
+       "label": "セビリア",
+       "is_correct": false
+      },
+      {
+       "label": "マラガ",
+       "is_correct": true
+      },
+      {
+       "label": "グラナダ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピカソが生まれたマラガでは、絵や立体の作品を見て回れるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 27,
+   "theme_key": "geography",
+   "theme_name": "自然・動物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES07-M-001",
+     "type": "multiple_choice",
+     "prompt": "ピレネーのオルデサの谷は、大きな氷が通ったあとにできたよ。この谷は、どんな形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "一方にだけかべがあるＬ字形",
+       "is_correct": false
+      },
+      {
+       "label": "そこが細いＶ字形",
+       "is_correct": false
+      },
+      {
+       "label": "まん中で交わるＸ字形",
+       "is_correct": false
+      },
+      {
+       "label": "そこが広いＵ字形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "大きな氷が動き、そこが広く、両わきが立ち上がった谷ができたよ。"
+    },
+    {
+     "key": "ES07-M-002",
+     "type": "multiple_choice",
+     "prompt": "イビサ島のポシドニアは、長い葉をのばして草原のように広がるよ。どこに広がっている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "川べの畑",
+       "is_correct": false
+      },
+      {
+       "label": "海のそこ",
+       "is_correct": true
+      },
+      {
+       "label": "さかの上",
+       "is_correct": false
+      },
+      {
+       "label": "海べの林",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポシドニアは海のそこに根をはり、葉を水の中へのばすよ。"
+    },
+    {
+     "key": "ES07-M-003",
+     "type": "multiple_choice",
+     "prompt": "ドニャーナの水べで、絵のようにピンク色の体と曲がったくちばしの鳥を見たよ。何という鳥？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サギ",
+       "is_correct": false
+      },
+      {
+       "label": "ツル",
+       "is_correct": false
+      },
+      {
+       "label": "フラミンゴ",
+       "is_correct": true
+      },
+      {
+       "label": "コウノトリ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピンク色の体と、下に曲がった太いくちばしが目じるしだよ。",
+     "image": "/quiz/es/es07-flamingo.webp"
+    },
+    {
+     "key": "ES07-M-004",
+     "type": "multiple_choice",
+     "prompt": "スペインのとなりの国で、コルクがしが多く見られるのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "イタリア",
+       "is_correct": false
+      },
+      {
+       "label": "アンドラ",
+       "is_correct": false
+      },
+      {
+       "label": "フランス",
+       "is_correct": false
+      },
+      {
+       "label": "ポルトガル",
+       "is_correct": true
+      }
+     ],
+     "explanation": "コルクがしは、スペインの南西部やポルトガルに多く見られるよ。"
+    },
+    {
+     "key": "ES07-M-005",
+     "type": "multiple_choice",
+     "prompt": "スペインの山から流れ出し、ポルトガルのリスボンの近くで大西洋に出る長い川は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "エブロ川",
+       "is_correct": false
+      },
+      {
+       "label": "グアディアナ川",
+       "is_correct": false
+      },
+      {
+       "label": "ドゥエロ川",
+       "is_correct": false
+      },
+      {
+       "label": "タホ川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "タホ川は二つの国を流れる、イベリア半島で一番長い川だよ。"
+    },
+    {
+     "key": "ES07-M-006",
+     "type": "multiple_choice",
+     "prompt": "スペインで地中海せいの気こうの土地を見に行くよ。夏のお天気には、ふつうどんなとくちょうがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "朝だけあつく毎日雨がふる",
+       "is_correct": false
+      },
+      {
+       "label": "くもりがちで雨が多い",
+       "is_correct": false
+      },
+      {
+       "label": "日ざしが強く雨が少ない",
+       "is_correct": true
+      },
+      {
+       "label": "昼でもさむく雪が多い",
+       "is_correct": false
+      }
+     ],
+     "explanation": "夏はあつくかわく日が多くて、雨は夏いがいのきせつにふりやすいよ。"
+    },
+    {
+     "key": "ES07-M-007",
+     "type": "multiple_choice",
+     "prompt": "高いテイデ山で、テイデスミレが地面にさく場所をさがすよ。どんな所で見つかる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海水が入る岩場",
+       "is_correct": false
+      },
+      {
+       "label": "山すそに広がる畑",
+       "is_correct": false
+      },
+      {
+       "label": "高い山の火山岩の間",
+       "is_correct": true
+      },
+      {
+       "label": "波がよせるすな地",
+       "is_correct": false
+      }
+     ],
+     "explanation": "テイデスミレは、高い所にある火山の石がまじった地面で育つよ。"
+    },
+    {
+     "key": "ES07-M-008",
+     "type": "multiple_choice",
+     "prompt": "春や秋に長い旅をする鳥にとって、ドニャーナのしっ地はどんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "海の深い所までもぐる場所",
+       "is_correct": false
+      },
+      {
+       "label": "と中で休んで食べる場所",
+       "is_correct": true
+      },
+      {
+       "label": "氷の下にすを作る場所",
+       "is_correct": false
+      },
+      {
+       "label": "木の実だけを土にうめる場所",
+       "is_correct": false
+      }
+     ],
+     "explanation": "わたり鳥が立ちより、水べで休んだり食べ物をさがしたりするよ。"
+    },
+    {
+     "key": "ES07-M-009",
+     "type": "multiple_choice",
+     "prompt": "白いコウノトリが、すの上で「カタカタ」と音を出したよ。何を打ち合わせた音？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "右と左の羽の先",
+       "is_correct": false
+      },
+      {
+       "label": "上と下のくちばし",
+       "is_correct": true
+      },
+      {
+       "label": "くちばしと木のえだ",
+       "is_correct": false
+      },
+      {
+       "label": "足の前とうしろのゆび",
+       "is_correct": false
+      }
+     ],
+     "explanation": "上下のくちばしをすばやく打ち合わせて音を出すよ。"
+    },
+    {
+     "key": "ES07-M-010",
+     "type": "multiple_choice",
+     "prompt": "ピコス・デ・エウロパの岩山には、どうくつや深いあながあるよ。水に少しずつとけて地形を作る岩は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "せっかい岩",
+       "is_correct": true
+      },
+      {
+       "label": "げんぶ岩",
+       "is_correct": false
+      },
+      {
+       "label": "さがん",
+       "is_correct": false
+      },
+      {
+       "label": "花こう岩",
+       "is_correct": false
+      }
+     ],
+     "explanation": "せっかい岩が水に少しずつとけると、岩の下にもすき間ができるよ。"
+    },
+    {
+     "key": "ES07-M-011",
+     "type": "multiple_choice",
+     "prompt": "マヨルカ島のトラムンタナ山みゃくで、さかに石のかべを作り、その上をせまい畑にしたよ。どんな畑？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "谷の川にうかぶ畑",
+       "is_correct": false
+      },
+      {
+       "label": "どうくつにかくれた畑",
+       "is_correct": false
+      },
+      {
+       "label": "山の上の丸い畑",
+       "is_correct": false
+      },
+      {
+       "label": "だんのようにならぶ畑",
+       "is_correct": true
+      }
+     ],
+     "explanation": "急なさかでも作物をそだてられるよう、平らな場所をだんだんに作ったよ。"
+    },
+    {
+     "key": "ES07-M-012",
+     "type": "multiple_choice",
+     "prompt": "2021年にふん火が始まった島を、スペイン国土地理院のしりょうで調べたよ。どの島だった？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ラ・ゴメラ島",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・パルマ島",
+       "is_correct": true
+      },
+      {
+       "label": "ランサローテ島",
+       "is_correct": false
+      },
+      {
+       "label": "テネリフェ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カナリアしょ島のラ・パルマ島で、2021年にふん火が始まったよ。"
+    },
+    {
+     "key": "ES07-M-013",
+     "type": "multiple_choice",
+     "prompt": "北部のカンタブリア海ぞい。スペインの地中海せいの気こうの土地とくらべ、夏にも見られやすいのはどんな日？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "すずしめで雨のふる日",
+       "is_correct": true
+      },
+      {
+       "label": "夜まであつさがのこる日",
+       "is_correct": false
+      },
+      {
+       "label": "雪が長くのこる日",
+       "is_correct": false
+      },
+      {
+       "label": "雨がふらず強くかわく日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "北の海べには、夏にも雨がふり、すずしい日がある所があるよ。"
+    },
+    {
+     "key": "ES07-M-014",
+     "type": "multiple_choice",
+     "prompt": "テイデ国立公園で、タヒナステという植物の花がさくと、細長く上にのびて目立つよ。どんな花の集まり？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "丸い青い花が木のえだにさがる",
+       "is_correct": false
+      },
+      {
+       "label": "小さな赤い花がとうの形に集まる",
+       "is_correct": true
+      },
+      {
+       "label": "細い黄色い花が土の中にかくれる",
+       "is_correct": false
+      },
+      {
+       "label": "大きな白い花が地面に広がる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "赤い小さな花がたくさん集まって、高いとうのように見えるよ。"
+    },
+    {
+     "key": "ES07-M-015",
+     "type": "multiple_choice",
+     "prompt": "ピコス・デ・エウロパの岩がごつごつした山で、ひづめで足をかけて上る動物は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "テン",
+       "is_correct": false
+      },
+      {
+       "label": "シャモア",
+       "is_correct": true
+      },
+      {
+       "label": "ノロジカ",
+       "is_correct": false
+      },
+      {
+       "label": "リス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "シャモアはカモシカににた動物で、高い岩場にも上れるよ。"
+    },
+    {
+     "key": "ES07-M-016",
+     "type": "multiple_choice",
+     "prompt": "エブロ川の川口ちかくに、水をはった畑が広がるよ。その水田でそだつ作物は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "糸になるワタ",
+       "is_correct": false
+      },
+      {
+       "label": "米になるイネ",
+       "is_correct": true
+      },
+      {
+       "label": "パンになる小麦",
+       "is_correct": false
+      },
+      {
+       "label": "油になるヒマワリ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エブロ川の三角州では、水をはった水田が水べの生き物のよりどころにもなるよ。"
+    },
+    {
+     "key": "ES07-M-017",
+     "type": "multiple_choice",
+     "prompt": "タブラス・デ・ダイミエルでは、二つの川が出会い、水が岸からあふれて広がると、どんな場所ができる？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "風で高くなるすなの山",
+       "is_correct": false
+      },
+      {
+       "label": "水が落ちこむ深い谷",
+       "is_correct": false
+      },
+      {
+       "label": "氷で表面がとじた池",
+       "is_correct": false
+      },
+      {
+       "label": "水べの草が生えるしっ地",
+       "is_correct": true
+      }
+     ],
+     "explanation": "二つの川が出会い、あふれた水が平らな土地に広がるよ。"
+    },
+    {
+     "key": "ES07-M-018",
+     "type": "multiple_choice",
+     "prompt": "グアダラマ山みゃくのペニャララで、山のくぼみに小さな湖があるよ。昔、くぼみを作ったのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "長い間そこにあった氷",
+       "is_correct": true
+      },
+      {
+       "label": "秋にふく強い風",
+       "is_correct": false
+      },
+      {
+       "label": "近くの森から落ちた木",
+       "is_correct": false
+      },
+      {
+       "label": "海からよせた大波",
+       "is_correct": false
+      }
+     ],
+     "explanation": "昔の氷が山の岩をけずり、氷がなくなったあとに水がたまったよ。"
+    },
+    {
+     "key": "ES07-M-019",
+     "type": "true_false",
+     "prompt": "地中海に近いトレビエハのしぜん公園では、二つの湖の水はどちらもしおからい。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピンク色に見える湖と緑色に見える湖があるけれど、どちらにもしお分があるよ。"
+    },
+    {
+     "key": "ES07-M-020",
+     "type": "multiple_choice",
+     "prompt": "スペインで大雨のあと、水が道路をおおっているよ。この水に出会ったら、どうする？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "車なら水の中をそのまま進む",
+       "is_correct": false
+      },
+      {
+       "label": "深さをたしかめに歩いて入る",
+       "is_correct": false
+      },
+      {
+       "label": "水に入らず安全な道をさがす",
+       "is_correct": true
+      },
+      {
+       "label": "水の流れにそってひくい方へ行く",
+       "is_correct": false
+      }
+     ],
+     "explanation": "深さや流れは外からわかりにくいよ。水につかった道は通らないようにするよ。"
+    },
+    {
+     "key": "ES07-M-021",
+     "type": "multiple_choice",
+     "prompt": "ランサローテ島のクエバ・デ・ロス・ベルデス。中を歩けるどうくつを作ったのは何の流れ？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "火山から来たよう岩",
+       "is_correct": true
+      },
+      {
+       "label": "雨でふえた川",
+       "is_correct": false
+      },
+      {
+       "label": "海から来た大波",
+       "is_correct": false
+      },
+      {
+       "label": "山から来た大きな氷",
+       "is_correct": false
+      }
+     ],
+     "explanation": "よう岩の流れが、島の岩の下に長いトンネルをのこしたよ。"
+    },
+    {
+     "key": "ES07-M-022",
+     "type": "multiple_choice",
+     "prompt": "絵のコルクがしから、木を切らずにコルクをとったよ。そのあとも木が育つと、みきはどうなる？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "外がわの皮がまたできる",
+       "is_correct": true
+      },
+      {
+       "label": "葉がすべてとげにかわる",
+       "is_correct": false
+      },
+      {
+       "label": "土の中から花がさきはじめる",
+       "is_correct": false
+      },
+      {
+       "label": "みきが空になって水がたまる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "木を切りたおさずに皮をとると、外がわにまたコルクのそうが育つよ。",
+     "image": "/quiz/es/es07-cork.webp"
+    },
+    {
+     "key": "ES07-M-023",
+     "type": "multiple_choice",
+     "prompt": "ピレネーにもいるヒゲワシは、大きなほねを小さくして食べるよ。空からどこに落とす？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "岩のかたい面",
+       "is_correct": true
+      },
+      {
+       "label": "森の木の葉の上",
+       "is_correct": false
+      },
+      {
+       "label": "雪のやわらかい面",
+       "is_correct": false
+      },
+      {
+       "label": "しっ地の水面",
+       "is_correct": false
+      }
+     ],
+     "explanation": "かたい岩の上にほねを落として、小さなかけらにするよ。"
+    },
+    {
+     "key": "ES07-M-024",
+     "type": "multiple_choice",
+     "prompt": "アンダルシアの白い村で、かべを白くぬるために昔から使う物は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "せっかい",
+       "is_correct": true
+      },
+      {
+       "label": "鉄のこな",
+       "is_correct": false
+      },
+      {
+       "label": "木の皮",
+       "is_correct": false
+      },
+      {
+       "label": "黒い土",
+       "is_correct": false
+      }
+     ],
+     "explanation": "石をもとにした白いせっかいをかべにぬるので、村が白く見えるよ。"
+    },
+    {
+     "key": "ES07-M-025",
+     "type": "multiple_choice",
+     "prompt": "タホ川は国ざかいをこえ、ポルトガルではテージョ川ともよばれるよ。この二つの名は何を表す？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "同じ山から出る二つの川",
+       "is_correct": false
+      },
+      {
+       "label": "海につながる二つの運が",
+       "is_correct": false
+      },
+      {
+       "label": "一つの大きな湖と小さな川",
+       "is_correct": false
+      },
+      {
+       "label": "国をまたぐ一つの川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "国をこえると名前のよび方はかわるけれど、水は同じ川を流れているよ。"
+    },
+    {
+     "key": "ES07-M-026",
+     "type": "multiple_choice",
+     "prompt": "シエスしょ島の白いロダス海岸のうらに、水のたまった場所があるよ。海の水とくらべると、どんな水？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "いつもあまい味がする",
+       "is_correct": false
+      },
+      {
+       "label": "同じようにしおけがある",
+       "is_correct": true
+      },
+      {
+       "label": "雨水だけのようにうすい",
+       "is_correct": false
+      },
+      {
+       "label": "川の水のようにしおけがない",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海岸のうらの入りえにも、海から来たしお水がたまっているよ。"
+    },
+    {
+     "key": "ES07-M-027",
+     "type": "true_false",
+     "prompt": "ドニャーナには水べとすなの山の両方があるけれど、どちらも海から遠い高い山の上にある。",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ドニャーナはグアダルキビル川が海に出る場所のそば。海に近い、ひくい土地だよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 28,
+   "theme_key": "heritage",
+   "theme_name": "歴史・産業・科学",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "ES08-M-001",
+     "type": "multiple_choice",
+     "prompt": "1492年、コロンブスのけいかくを後おししたのは、だれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "イングランドの女王さま",
+       "is_correct": false
+      },
+      {
+       "label": "アラゴンの王とカスティーリャの女王",
+       "is_correct": true
+      },
+      {
+       "label": "フランスの王さま",
+       "is_correct": false
+      },
+      {
+       "label": "ポルトガルの王さま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アラゴンの王とカスティーリャの女王が後おしし、一行はパロスの港から出たよ。"
+    },
+    {
+     "key": "ES08-M-002",
+     "type": "multiple_choice",
+     "prompt": "スペインのカハールは、体の小さなさいぼうを調べたよ。とくに調べたのは、体のどこで合図をつたえるさいぼう？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "しんけい",
+       "is_correct": true
+      },
+      {
+       "label": "ほね",
+       "is_correct": false
+      },
+      {
+       "label": "つめ",
+       "is_correct": false
+      },
+      {
+       "label": "歯",
+       "is_correct": false
+      }
+     ],
+     "explanation": "しんけいのさいぼうの形や、どのように合図がつたわるかを調べたよ。"
+    },
+    {
+     "key": "ES08-M-003",
+     "type": "multiple_choice",
+     "prompt": "アルタミラで、昔の人の食べ物を知るために、どうくつの入り口近くを調べたよ。どんな物が手がかりになる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "絵に使った赤い石",
+       "is_correct": false
+      },
+      {
+       "label": "こすると鳴る丸い石",
+       "is_correct": false
+      },
+      {
+       "label": "動物のほねや貝がら",
+       "is_correct": true
+      },
+      {
+       "label": "細くとがった石の道具",
+       "is_correct": false
+      }
+     ],
+     "explanation": "動物のほねや貝がらがたまっていたよ。昔の人のくらしを知る手がかりだよ。"
+    },
+    {
+     "key": "ES08-M-004",
+     "type": "multiple_choice",
+     "prompt": "アルハンブラの水路を上の方にたどると、グラナダを流れる川から水を引いていたと分かったよ。川の名は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "エブロ川",
+       "is_correct": false
+      },
+      {
+       "label": "ダロ川",
+       "is_correct": true
+      },
+      {
+       "label": "ピスエルガ川",
+       "is_correct": false
+      },
+      {
+       "label": "タホ川",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ダロ川から水を取り入れ、へネラリフェの方へ流したよ。"
+    },
+    {
+     "key": "ES08-M-005",
+     "type": "multiple_choice",
+     "prompt": "島のぶどうばたけで、絵のように黒い地面をくぼませ、ぶどうの木をそだてるよ。場所はどこ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "メノルカ島",
+       "is_correct": false
+      },
+      {
+       "label": "ランサローテ島",
+       "is_correct": true
+      },
+      {
+       "label": "イビサ島",
+       "is_correct": false
+      },
+      {
+       "label": "マヨルカ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ランサローテ島のラ・ヘリアでは、火山の土地でぶどうをそだててきたよ。",
+     "image": "/quiz/es/es08-geria.webp"
+    },
+    {
+     "key": "ES08-M-006",
+     "type": "multiple_choice",
+     "prompt": "古代ローマのメリダにのこる円形げき場。上から見ると、客せきが取りかこむまん中の広場はどんな形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "三角",
+       "is_correct": false
+      },
+      {
+       "label": "上下左右が同じまん丸",
+       "is_correct": false
+      },
+      {
+       "label": "たまごのように長い丸",
+       "is_correct": true
+      },
+      {
+       "label": "四角",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まん中にたまご形の広場があり、そのまわりに客せきがならんだよ。"
+    },
+    {
+     "key": "ES08-M-007",
+     "type": "multiple_choice",
+     "prompt": "ザビエルが日本に上りくした1549年と、はせくらつねながたちが日本を出た1613年。先に起きたのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ザビエルの日本への旅",
+       "is_correct": true
+      },
+      {
+       "label": "二つは同じ年",
+       "is_correct": false
+      },
+      {
+       "label": "使いの人たちの出発",
+       "is_correct": false
+      },
+      {
+       "label": "使いの人たちの帰国",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ザビエルが来たのが先。日本からスペインへ向かう使せつは、そのあとだよ。"
+    },
+    {
+     "key": "ES08-M-008",
+     "type": "multiple_choice",
+     "prompt": "ナバラの山にのぼると、発電の風車の羽を近くから見ることができるよ。よく使われる風車は羽が何まいついている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "4まい",
+       "is_correct": false
+      },
+      {
+       "label": "5まい",
+       "is_correct": false
+      },
+      {
+       "label": "3まい",
+       "is_correct": true
+      },
+      {
+       "label": "2まい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "風力発電の風車には、同じ形の大きな羽が3まいついた物が多いよ。"
+    },
+    {
+     "key": "ES08-M-009",
+     "type": "multiple_choice",
+     "prompt": "1519年、マゼランの船だんがスペインを出たよ。1522年に一回りして帰ってきたビクトリア号をひきいていた人は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "エンリケ",
+       "is_correct": false
+      },
+      {
+       "label": "マゼラン",
+       "is_correct": false
+      },
+      {
+       "label": "エルカーノ",
+       "is_correct": true
+      },
+      {
+       "label": "ピガフェッタ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "出発した船だんはマゼランがひきいたよ。帰った船の指きはエルカーノだよ。"
+    },
+    {
+     "key": "ES08-M-010",
+     "type": "multiple_choice",
+     "prompt": "バレンシアやムルシアの畑では、何人もの人が同じ水路を使うよ。水路を使う人たちの昔からの話し合いでは、何を決める？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "畑に水を分けるきまり",
+       "is_correct": true
+      },
+      {
+       "label": "売るみかんのねだん",
+       "is_correct": false
+      },
+      {
+       "label": "畑に入る鳥の数",
+       "is_correct": false
+      },
+      {
+       "label": "やさいを入れる箱の大きさ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水を使うじゅん番などで問題があれば、話し合って決めるよ。"
+    },
+    {
+     "key": "ES08-M-011",
+     "type": "true_false",
+     "prompt": "アルタミラでは、絵の具でかいた絵だけでなく、岩の表面をけずって作った線も見つかった。",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "色をぬるほか、岩に線をほって動物などの形を表すこともあったんだ。"
+    },
+    {
+     "key": "ES08-M-012",
+     "type": "multiple_choice",
+     "prompt": "トーレス・ケベードがビルバオで船をはなれた所から動かして見せたとき、船に合図をとどけるために使ったのは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "水の流れ",
+       "is_correct": false
+      },
+      {
+       "label": "風の向き",
+       "is_correct": false
+      },
+      {
+       "label": "声のひびき",
+       "is_correct": false
+      },
+      {
+       "label": "電波",
+       "is_correct": true
+      }
+     ],
+     "explanation": "目には見えない電波で合図を送り、乗らずに船をそうさしたよ。"
+    },
+    {
+     "key": "ES08-M-013",
+     "type": "multiple_choice",
+     "prompt": "ラス・メドゥラスでは、ローマの時代に山に水の道を作って地面をほったよ。何を見つけるためにほった？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "ぎん",
+       "is_correct": false
+      },
+      {
+       "label": "鉄",
+       "is_correct": false
+      },
+      {
+       "label": "金",
+       "is_correct": true
+      },
+      {
+       "label": "スズ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "金をとるため、切り開いた水路で遠くから水を運んだよ。"
+    },
+    {
+     "key": "ES08-M-014",
+     "type": "multiple_choice",
+     "prompt": "バレンシア地方の名産として知られるくだものは？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "もも",
+       "is_correct": false
+      },
+      {
+       "label": "オレンジ",
+       "is_correct": true
+      },
+      {
+       "label": "バナナ",
+       "is_correct": false
+      },
+      {
+       "label": "りんご",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バレンシアの畑には、オレンジなどのかんきつの木があるよ。"
+    },
+    {
+     "key": "ES08-M-015",
+     "type": "multiple_choice",
+     "prompt": "メディナ・アサーラの町は、さかのある土地につくられたよ。たてものをならべる場所を、どんなふうに作った？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "川の中にうかべてならべた",
+       "is_correct": false
+      },
+      {
+       "label": "大きなあなの中だけに作った",
+       "is_correct": false
+      },
+      {
+       "label": "高さのちがうだんに分けた",
+       "is_correct": true
+      },
+      {
+       "label": "屋根の上に道をならべた",
+       "is_correct": false
+      }
+     ],
+     "explanation": "さかをいくつかの高さに分け、そこに町やきゅうでんを作ったよ。"
+    },
+    {
+     "key": "ES08-M-016",
+     "type": "multiple_choice",
+     "prompt": "スペインなどをめざした日本の使いの人たち。太平洋をわたるときに乗った船の名は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "サンタ・マリア号",
+       "is_correct": false
+      },
+      {
+       "label": "ビクトリア号",
+       "is_correct": false
+      },
+      {
+       "label": "サン・アントニオ号",
+       "is_correct": false
+      },
+      {
+       "label": "サン・ファン・バウティスタ号",
+       "is_correct": true
+      }
+     ],
+     "explanation": "サン・ファン・バウティスタ号は、日本と太平洋の向こう岸の間を行き来した船だよ。"
+    },
+    {
+     "key": "ES08-M-018",
+     "type": "multiple_choice",
+     "prompt": "マゼランの船だんは、南アメリカの南にある細い海の道をぬけたよ。大西洋のつぎに進んだ大きな海は？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "南きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "北きょく海",
+       "is_correct": false
+      },
+      {
+       "label": "太平洋",
+       "is_correct": true
+      },
+      {
+       "label": "インド洋",
+       "is_correct": false
+      }
+     ],
+     "explanation": "南アメリカの南の細い海を通ると、大西洋から太平洋へ出られるよ。"
+    },
+    {
+     "key": "ES08-M-019",
+     "type": "multiple_choice",
+     "prompt": "アルタミラの天じょうの絵が知られるきっかけになった話に出てくる、マリアはどんな人？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "どうくつに来た子ども",
+       "is_correct": true
+      },
+      {
+       "label": "どうくつに絵をかいた人",
+       "is_correct": false
+      },
+      {
+       "label": "船からおりたこうかいし",
+       "is_correct": false
+      },
+      {
+       "label": "絵を売りに来た大人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マリアはお父さんとどうくつに入り、上にある絵に気づいたといわれているよ。"
+    },
+    {
+     "key": "ES08-M-020",
+     "type": "multiple_choice",
+     "prompt": "ルーゴの古い石のかべが、町を守るために作られたのは、どの時代？",
+     "grade": 3,
+     "choices": [
+      {
+       "label": "大こうかいの時代",
+       "is_correct": false
+      },
+      {
+       "label": "古代ローマの時代",
+       "is_correct": true
+      },
+      {
+       "label": "テレビの時代",
+       "is_correct": false
+      },
+      {
+       "label": "じょう気きかん車の時代",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマの時代に、町をかこむかべを作って、そこにすむ人たちを守ったよ。"
+    },
+    {
+     "key": "ES08-M-021",
+     "type": "multiple_choice",
+     "prompt": "エルチェでは、畑のように分けた土地にせの高い木がならぶよ。古くから水を引いて育てた木は？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "オレンジ",
+       "is_correct": false
+      },
+      {
+       "label": "ナツメヤシ",
+       "is_correct": true
+      },
+      {
+       "label": "コルクがし",
+       "is_correct": false
+      },
+      {
+       "label": "オリーブ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "長い葉を広げるナツメヤシの林を、畑の水路とともに守ってきたよ。"
+    },
+    {
+     "key": "ES08-M-022",
+     "type": "multiple_choice",
+     "prompt": "スペインのペラルがせっけいした船は、海の下でも進める船だったよ。動かすために使ったのは？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "電気のモーター",
+       "is_correct": true
+      },
+      {
+       "label": "風を受けるほ",
+       "is_correct": false
+      },
+      {
+       "label": "海の波を受ける羽",
+       "is_correct": false
+      },
+      {
+       "label": "人がこぐオール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ペラルは、電気で動くモーターを使った船をせっけいしたよ。"
+    },
+    {
+     "key": "ES08-M-023",
+     "type": "multiple_choice",
+     "prompt": "昔のモトリルでさとうを作るとき、切ったサトウキビをローラーの間に通したよ。ローラーで何をした？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "サトウキビの外にしおをつけた",
+       "is_correct": false
+      },
+      {
+       "label": "サトウキビを土ごとほり出した",
+       "is_correct": false
+      },
+      {
+       "label": "サトウキビを長いまま箱につめた",
+       "is_correct": false
+      },
+      {
+       "label": "サトウキビをつぶしてしるを取った",
+       "is_correct": true
+      }
+     ],
+     "explanation": "まわるローラーではさみ、中のあまいしるをしぼり出したよ。"
+    },
+    {
+     "key": "ES08-M-024",
+     "type": "multiple_choice",
+     "prompt": "アルハンブラの庭には、水の入れ物がついた回る水車があったよ。何のために使った？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "小麦のつぶをひく",
+       "is_correct": false
+      },
+      {
+       "label": "石を細かくくだく",
+       "is_correct": false
+      },
+      {
+       "label": "水を高い所に上げる",
+       "is_correct": true
+      },
+      {
+       "label": "木の板をうすくけずる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水車で水を高い所に上げると、そこから庭に水を配りやすくなるよ。"
+    },
+    {
+     "key": "ES08-M-025",
+     "type": "multiple_choice",
+     "prompt": "ローマの人が、はせくらつねながたちの旅にかかわる文書を出したよ。日本で今ものこるのはどんな文書？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "つねながをローマの町の一員とみとめた文書",
+       "is_correct": true
+      },
+      {
+       "label": "つねながに船をかすと知らせた文書",
+       "is_correct": false
+      },
+      {
+       "label": "ローマに住む人の名前を集めた文書",
+       "is_correct": false
+      },
+      {
+       "label": "つねながにローマの土地を売った文書",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマがつねながに町の人と同じけんりをみとめたことをしめす文書だよ。"
+    },
+    {
+     "key": "ES08-M-026",
+     "type": "multiple_choice",
+     "prompt": "ビルバオの川口では、船がこう石を運びやすいよう、川のそこをさらったり港を作ったりしたよ。運んだのはおもに何のこう石？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "金",
+       "is_correct": false
+      },
+      {
+       "label": "どう",
+       "is_correct": false
+      },
+      {
+       "label": "アルミニウム",
+       "is_correct": false
+      },
+      {
+       "label": "鉄",
+       "is_correct": true
+      }
+     ],
+     "explanation": "近くの山でとれた鉄のこう石を、港からよその土地に運んだよ。"
+    },
+    {
+     "key": "ES08-M-027",
+     "type": "multiple_choice",
+     "prompt": "今は古い文書が集まっているセビリアのインディアス文書館のたてもの。はじめは、どんな人たちの仕事の場だった？",
+     "grade": 4,
+     "choices": [
+      {
+       "label": "しばいをれんしゅうする人",
+       "is_correct": false
+      },
+      {
+       "label": "星や雲を調べる人",
+       "is_correct": false
+      },
+      {
+       "label": "海をこえる取り引きをする商人",
+       "is_correct": true
+      },
+      {
+       "label": "絵やちょうこくを作る人",
+       "is_correct": false
+      }
+     ],
+     "explanation": "海の向こうと品物を取り引きする商人のために作ったたてものだよ。"
+    }
+   ]
+  }
+ ]
+}
