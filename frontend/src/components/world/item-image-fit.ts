@@ -5,6 +5,15 @@ export const ITEM_IMAGE_FIT: Partial<Record<string, ItemImageFit>> = {
   // 細い塔は絵の幅が狭く、そのままだと低く見える。高さを五重塔(約146)・ビッグ・ベンに合わせる(2026-10-12)
   tower: { scale: 1.386 },
   liberty: { scale: 1.25 },
+  // 敷地(1×1・2×2)からはみ出す絵を、収まる大きさに縮める(2026-12-08 Ownerの指示。小川は、あとで「水の地形」に切り替える)
+  stream: { scale: 0.7 },
+  stream_curve: { scale: 0.55 },
+  stream_pool: { scale: 0.6 },
+  spring: { scale: 0.8 },
+  willow: { scale: 0.88 },
+  sailboat: { scale: 0.9 },
+  small_pond: { scale: 0.9 },
+  spru_house_lv3: { scale: 0.95 },
   // 2×2の家(新しい絵 spru-house/spru_house_lv1_01。2026-10-19 Ownerの指定。大きさ・角度はSpra Worldの試作と同じ)。
   // 試作は、見える部分の真ん中を、敷地の真ん中より左に 49px(1254px の絵で。1マスの幅64に合わせると約5.7)ずらしている
   spru_house: { dx: -5.7 },
