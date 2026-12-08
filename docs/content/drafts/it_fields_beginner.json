@@ -1,0 +1,5074 @@
+{
+ "country_name": "イタリア",
+ "country_code": "IT",
+ "difficulty": "初級",
+ "stages": [
+  {
+   "stage_number": 21,
+   "theme_key": "phrase",
+   "theme_name": "イタリア語とマナー",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT01-B-001",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、なかよしに会って「チャオ」と言った。会ったときの何というあいさつに近い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ありがとうございます",
+       "is_correct": false
+      },
+      {
+       "label": "おやすみなさい",
+       "is_correct": false
+      },
+      {
+       "label": "ごちそうさま",
+       "is_correct": false
+      },
+      {
+       "label": "こんにちは",
+       "is_correct": true
+      }
+     ],
+     "explanation": "「チャオ」は、なかよしに会ったときに使えるあいさつだよ。"
+    },
+    {
+     "key": "IT01-B-002",
+     "type": "multiple_choice",
+     "prompt": "イタリアのレストランでいすにすわった。食事の間、口をふくナプキンは、体のどこに広げておく？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "かたの上",
+       "is_correct": false
+      },
+      {
+       "label": "足の先",
+       "is_correct": false
+      },
+      {
+       "label": "頭の上",
+       "is_correct": false
+      },
+      {
+       "label": "ひざの上",
+       "is_correct": true
+      }
+     ],
+     "explanation": "食事の前にナプキンをひざの上に広げるよ。",
+     "image": "/quiz/it/it01-table.webp"
+    },
+    {
+     "key": "IT01-B-003",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェの美じゅつ館で、絵が近くに見えるよ。作品を大切に見学するため、どうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "わくを持ち上げる",
+       "is_correct": false
+      },
+      {
+       "label": "ゆびでさわって見る",
+       "is_correct": false
+      },
+      {
+       "label": "少しはなれて見る",
+       "is_correct": true
+      },
+      {
+       "label": "えのぐの上をなぞる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "作品には手をふれず、少しはなれて見よう。",
+     "image": "/quiz/it/it01-museum.webp"
+    },
+    {
+     "key": "IT01-B-004",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、落とした物をひろってくれた人に「グラッツェ」と言った。どんな気もち？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おやすみ",
+       "is_correct": false
+      },
+      {
+       "label": "またね",
+       "is_correct": false
+      },
+      {
+       "label": "おはよう",
+       "is_correct": false
+      },
+      {
+       "label": "ありがとう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "「グラッツェ」は、ありがとうをつたえることばだよ。"
+    },
+    {
+     "key": "IT01-B-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアの子どもに、はじめて会ったよ。自分のことを知ってもらうため、はじめにつたえるとよいのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "自分の名前",
+       "is_correct": true
+      },
+      {
+       "label": "学校の名前",
+       "is_correct": false
+      },
+      {
+       "label": "住んでいる町の名前",
+       "is_correct": false
+      },
+      {
+       "label": "会う人の名前",
+       "is_correct": false
+      }
+     ],
+     "explanation": "はじめのあいさつといっしょに、名前をつたえると分かりやすいよ。"
+    },
+    {
+     "key": "IT01-B-006",
+     "type": "multiple_choice",
+     "prompt": "イタリア語から来た音楽のことば「ピアノ」が、音の強さを表すしるしとしてついている。どんな音でえんそうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "強い音で",
+       "is_correct": false
+      },
+      {
+       "label": "弱い音で",
+       "is_correct": true
+      },
+      {
+       "label": "だんだん強くなる音で",
+       "is_correct": false
+      },
+      {
+       "label": "一つずつ切る音で",
+       "is_correct": false
+      }
+     ],
+     "explanation": "音の強さを表す「ピアノ」は、弱くえんそうするしるしだよ。"
+    },
+    {
+     "key": "IT01-B-007",
+     "type": "multiple_choice",
+     "prompt": "朝、イタリアのお店で「ブオンジョルノ」と声をかけられた。朝の何というあいさつに近い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "こんばんは",
+       "is_correct": false
+      },
+      {
+       "label": "おはようございます",
+       "is_correct": true
+      },
+      {
+       "label": "おやすみなさい",
+       "is_correct": false
+      },
+      {
+       "label": "さようなら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ブオンジョルノ」は、朝や昼に使えるあいさつだよ。"
+    },
+    {
+     "key": "IT01-B-008",
+     "type": "multiple_choice",
+     "prompt": "イタリアの小さなお店に入ると、店の人と目が合った。品物をたずねる前に、まず何をする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "入り口で先にお金をはらう",
+       "is_correct": false
+      },
+      {
+       "label": "入り口で友だちだけと話す",
+       "is_correct": false
+      },
+      {
+       "label": "売り場へすぐあん内してもらう",
+       "is_correct": false
+      },
+      {
+       "label": "店の人にあいさつする",
+       "is_correct": true
+      }
+     ],
+     "explanation": "小さなお店では、先にあいさつしてから話しかけるといいよ。",
+     "image": "/quiz/it/it01-shop.webp"
+    },
+    {
+     "key": "IT01-B-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアで家にまねかれて食事をするよ。自分のりょう理は来たけれど、まねいてくれた人はまだじゅんび中。どうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "まねいてくれた人の合図を待つ",
+       "is_correct": true
+      },
+      {
+       "label": "先に食べ終えてせきを立つ",
+       "is_correct": false
+      },
+      {
+       "label": "前の人のおさらからもらう",
+       "is_correct": false
+      },
+      {
+       "label": "自分の分だけ先に食べる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "まねいてくれた人が食べ始めるか、すすめてくれるまで待とう。",
+     "image": "/quiz/it/it01-table.webp"
+    },
+    {
+     "key": "IT01-B-010",
+     "type": "multiple_choice",
+     "prompt": "夕方おそくに会った人が、イタリア語で「ブオナセーラ」と言った。日本語ではどれに近い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "こんばんは",
+       "is_correct": true
+      },
+      {
+       "label": "ごちそうさま",
+       "is_correct": false
+      },
+      {
+       "label": "おはよう",
+       "is_correct": false
+      },
+      {
+       "label": "おめでとう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ブオナセーラ」は、夕方や夜に会ったときのあいさつだよ。"
+    },
+    {
+     "key": "IT01-B-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアの電車で、ドアの近くに、立つのが大へんな人のためのせきがある。目の前の人がせきをひつようとしているときは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "その人にせきをゆずる",
+       "is_correct": true
+      },
+      {
+       "label": "かばんを前のせきにおく",
+       "is_correct": false
+      },
+      {
+       "label": "かばんをせきにおく",
+       "is_correct": false
+      },
+      {
+       "label": "友だちの分までせきを取る",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゆう先のせきは、ひつようとしている人にゆずろう。",
+     "image": "/quiz/it/it01-transit.webp"
+    },
+    {
+     "key": "IT01-B-012",
+     "type": "multiple_choice",
+     "prompt": "日本でも使う「ラザニア」というりょう理の名前は、どこのことばから来た？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フランス語",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア語",
+       "is_correct": true
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": false
+      },
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ラザニア」はイタリア語から来た、りょう理の名前だよ。"
+    },
+    {
+     "key": "IT01-B-013",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお店で、会計を待つ人が一列にならんでいるよ。来たばかりなら、どこで待つ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "列の外のレジ前",
+       "is_correct": false
+      },
+      {
+       "label": "列のまん中",
+       "is_correct": false
+      },
+      {
+       "label": "列の一番後ろ",
+       "is_correct": true
+      },
+      {
+       "label": "列の一番前",
+       "is_correct": false
+      }
+     ],
+     "explanation": "先に来た人からじゅん番に買えるよう、列の後ろにならぼう。",
+     "image": "/quiz/it/it01-shop.webp"
+    },
+    {
+     "key": "IT01-B-014",
+     "type": "multiple_choice",
+     "prompt": "イタリア語でも、相手に合わせた話し方をするよ。なかよくつき合う友だちには、ふつうどんな話し方？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うちとけた話し方",
+       "is_correct": true
+      },
+      {
+       "label": "みんなに聞こえるような大声",
+       "is_correct": false
+      },
+      {
+       "label": "店の放送と同じ話し方",
+       "is_correct": false
+      },
+      {
+       "label": "式で話すようなかたい話し方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリア語には、親しい友だちに使う気がるな話し方があるよ。"
+    },
+    {
+     "key": "IT01-B-015",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、お店の人とわかれるときに「アッリヴェデルチ」と言った。どんなあいさつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "おはよう",
+       "is_correct": false
+      },
+      {
+       "label": "ただいま",
+       "is_correct": false
+      },
+      {
+       "label": "さようなら",
+       "is_correct": true
+      },
+      {
+       "label": "おめでとう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「アッリヴェデルチ」は、わかれるときに使うあいさつだよ。"
+    },
+    {
+     "key": "IT01-B-016",
+     "type": "multiple_choice",
+     "prompt": "イタリアのレストランで食べ終わった。いくらはらうかを、店の人にテーブルで聞きたい。何をたのむ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "水のおかわり",
+       "is_correct": false
+      },
+      {
+       "label": "お会計",
+       "is_correct": true
+      },
+      {
+       "label": "次のりょう理",
+       "is_correct": false
+      },
+      {
+       "label": "前さい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "食事が終わってから、お会計をたのめるよ。"
+    },
+    {
+     "key": "IT01-B-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアの町の電車が駅についた。ドアから出る人と乗る人がいる。乗る人は、いつ進む？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "おりる人と同じとき",
+       "is_correct": false
+      },
+      {
+       "label": "ドアがしまる直前",
+       "is_correct": false
+      },
+      {
+       "label": "おりる人が立つ前",
+       "is_correct": false
+      },
+      {
+       "label": "おりる人が出てから",
+       "is_correct": true
+      }
+     ],
+     "explanation": "おりる人を先に通すと、ドアのそばが通りやすくなるよ。",
+     "image": "/quiz/it/it01-transit.webp"
+    },
+    {
+     "key": "IT01-B-018",
+     "type": "multiple_choice",
+     "prompt": "夜、もうねる前に、イタリア語で「ブオナノッテ」と声をかけるよ。日本語のどれに近い？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "いただきます",
+       "is_correct": false
+      },
+      {
+       "label": "ありがとう",
+       "is_correct": false
+      },
+      {
+       "label": "おやすみなさい",
+       "is_correct": true
+      },
+      {
+       "label": "こんにちは",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「ブオナノッテ」は、夜にわかれるときやねる前のあいさつだよ。"
+    },
+    {
+     "key": "IT01-B-019",
+     "type": "multiple_choice",
+     "prompt": "イタリアのコースりょう理で、主なりょう理を食べ終えたよ。そのあと、しめくくりに出るあまい皿はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "前さい",
+       "is_correct": false
+      },
+      {
+       "label": "デザート",
+       "is_correct": true
+      },
+      {
+       "label": "スープ",
+       "is_correct": false
+      },
+      {
+       "label": "つけ合わせ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "りょう理のしめくくりに、あまいデザートが出ることがあるよ。"
+    },
+    {
+     "key": "IT01-B-020",
+     "type": "multiple_choice",
+     "prompt": "楽ふに「フォルテ」とある。日本でも使う音楽のことばだよ。どんな音でえんそうする？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "少しずつ弱く",
+       "is_correct": false
+      },
+      {
+       "label": "弱い音で",
+       "is_correct": false
+      },
+      {
+       "label": "強い音で",
+       "is_correct": true
+      },
+      {
+       "label": "音を切って",
+       "is_correct": false
+      }
+     ],
+     "explanation": "「フォルテ」は、強くえんそうするしるしだよ。"
+    },
+    {
+     "key": "IT01-B-021",
+     "type": "multiple_choice",
+     "prompt": "イタリアの市場で、いろいろなくだものがならんでいるよ。買う前に、ねだんを見てくらべたい。見るものは何？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ねだんのふだ",
+       "is_correct": true
+      },
+      {
+       "label": "品物の名前のふだ",
+       "is_correct": false
+      },
+      {
+       "label": "市場の開く時間の表",
+       "is_correct": false
+      },
+      {
+       "label": "お店のならぶ場所の地図",
+       "is_correct": false
+      }
+     ],
+     "explanation": "品物のねだんは、そばのふだでたしかめられるよ。"
+    },
+    {
+     "key": "IT01-B-022",
+     "type": "true_false",
+     "prompt": "イタリアで、人に会ったときのあいさつと、わかれるときのあいさつは、かならず同じことばにする。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "会ったときとわかれるときで、ちがうことばを使うこともあるよ。"
+    },
+    {
+     "key": "IT01-B-023",
+     "type": "multiple_choice",
+     "prompt": "イタリアの駅の時計が「15:00」になった。お昼をすぎたいつの時こく？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "午後10時",
+       "is_correct": false
+      },
+      {
+       "label": "午前3時",
+       "is_correct": false
+      },
+      {
+       "label": "午後5時",
+       "is_correct": false
+      },
+      {
+       "label": "午後3時",
+       "is_correct": true
+      }
+     ],
+     "explanation": "一日を24時間で表すと、15時は午後3時だよ。"
+    },
+    {
+     "key": "IT01-B-024",
+     "type": "true_false",
+     "prompt": "イタリアのウフィツィ美じゅつ館に来たよ。絵を見る部屋の中では、立ったままおやつを食べてよい。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "見学する部屋では、食べ物はしまって作品を見よう。",
+     "image": "/quiz/it/it01-museum.webp"
+    },
+    {
+     "key": "IT01-B-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアでいっしょにごはんを食べている。口に食べ物が入っているときに、となりの人から話しかけられた。どう答える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "食べ物をのみこんでから答える",
+       "is_correct": true
+      },
+      {
+       "label": "口に入れたまま小声で答える",
+       "is_correct": false
+      },
+      {
+       "label": "口の前に手を当ててすぐ答える",
+       "is_correct": false
+      },
+      {
+       "label": "次のひと口を食べてすぐ答える",
+       "is_correct": false
+      }
+     ],
+     "explanation": "口の中の食べ物をのみこんでから話そう。"
+    }
+   ]
+  },
+  {
+   "stage_number": 22,
+   "theme_key": "geography",
+   "theme_name": "イタリアの基本情報",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT02-B-001",
+     "type": "multiple_choice",
+     "prompt": "イタリア、フランス、ドイツを、世界の大きなくくりで同じグループに入れるよ。どのグループ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "南アメリカ",
+       "is_correct": false
+      },
+      {
+       "label": "アジア",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカ",
+       "is_correct": false
+      },
+      {
+       "label": "ヨーロッパ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアは、フランスやドイツと同じヨーロッパにあるよ。"
+    },
+    {
+     "key": "IT02-B-002",
+     "type": "multiple_choice",
+     "prompt": "イタリアの半島の形を、はき物にたとえてみよう。足の上のほうまでかくれる、どんなはき物ににている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "草ぞうり",
+       "is_correct": false
+      },
+      {
+       "label": "サンダル",
+       "is_correct": false
+      },
+      {
+       "label": "スリッパ",
+       "is_correct": false
+      },
+      {
+       "label": "長ぐつ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海につき出すイタリア半島の形は、長ぐつにたとえられるよ。"
+    },
+    {
+     "key": "IT02-B-003",
+     "type": "multiple_choice",
+     "prompt": "イタリアの国きに使う三つの色を色紙でそろえるよ。えらぶ組み合わせは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "黒・き色・赤",
+       "is_correct": false
+      },
+      {
+       "label": "青・白・赤",
+       "is_correct": false
+      },
+      {
+       "label": "みどり・白・青",
+       "is_correct": false
+      },
+      {
+       "label": "みどり・白・赤",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアの国きには、みどり、白、赤を使うよ。"
+    },
+    {
+     "key": "IT02-B-004",
+     "type": "multiple_choice",
+     "prompt": "ローマは、イタリアの国会がある町だよ。イタリア全体の中心の町として、何とよばれる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "みなと町",
+       "is_correct": false
+      },
+      {
+       "label": "工場の多い町",
+       "is_correct": false
+      },
+      {
+       "label": "おしろの町",
+       "is_correct": false
+      },
+      {
+       "label": "首都",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ローマは、イタリアという国の首都だよ。"
+    },
+    {
+     "key": "IT02-B-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアでパンを買うとき、ねだんの数字といっしょに書かれるお金の名は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ポンド",
+       "is_correct": false
+      },
+      {
+       "label": "円",
+       "is_correct": false
+      },
+      {
+       "label": "ユーロ",
+       "is_correct": true
+      },
+      {
+       "label": "ドル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアで使うお金の名前はユーロだよ。"
+    },
+    {
+     "key": "IT02-B-006",
+     "type": "multiple_choice",
+     "prompt": "イタリアきょうわ国のしるしを見てみよう。まん中にある白い形は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "星",
+       "is_correct": true
+      },
+      {
+       "label": "山",
+       "is_correct": false
+      },
+      {
+       "label": "月",
+       "is_correct": false
+      },
+      {
+       "label": "雲",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアきょうわ国のしるしには、まん中に星があるよ。",
+     "image": "/quiz/it/it02-emblem.webp"
+    },
+    {
+     "key": "IT02-B-007",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、町の人がべつべつの土地から集まったときにも広く使う、国のきょう通の言葉は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フランス語",
+       "is_correct": false
+      },
+      {
+       "label": "ドイツ語",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア語",
+       "is_correct": true
+      },
+      {
+       "label": "スペイン語",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの国のきょう通の言葉はイタリア語だよ。"
+    },
+    {
+     "key": "IT02-B-008",
+     "type": "multiple_choice",
+     "prompt": "イタリアは、ヨーロッパの国ぐにがいっしょに考えたり、力を合わせたりするグループに入っている。その名は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "南アジアの国ぐにの集まり",
+       "is_correct": false
+      },
+      {
+       "label": "ヨーロッパれんごう",
+       "is_correct": true
+      },
+      {
+       "label": "南アメリカの国ぐにの集まり",
+       "is_correct": false
+      },
+      {
+       "label": "アフリカれんごう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヨーロッパれんごうは、ヨーロッパの国ぐにが力を合わせるしくみだよ。"
+    },
+    {
+     "key": "IT02-B-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアには、大とうりょうという役目があるよ。何を代表する役目？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "イタリアの国会だけ",
+       "is_correct": false
+      },
+      {
+       "label": "ローマの町だけ",
+       "is_correct": false
+      },
+      {
+       "label": "イタリアの一つの州だけ",
+       "is_correct": false
+      },
+      {
+       "label": "イタリアの国全体",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアの大とうりょうは、国の代表になる役目だよ。"
+    },
+    {
+     "key": "IT02-B-010",
+     "type": "true_false",
+     "prompt": "日本には、国のしくみを決めた「けんぽう」がある。イタリアにも「けんぽう」がある。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアにも、国のしくみなどを決めたけんぽうがあるよ。"
+    },
+    {
+     "key": "IT02-B-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお金にも、日本のお金と同じように、手で持ってはらう形が二つある。絵にある、かたい方のお金は何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "レシート",
+       "is_correct": false
+      },
+      {
+       "label": "こうか",
+       "is_correct": true
+      },
+      {
+       "label": "きっぷ",
+       "is_correct": false
+      },
+      {
+       "label": "紙へい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "金ぞくでできたお金をこうかというよ。イタリアにもあるね。",
+     "image": "/quiz/it/it02-cash.webp"
+    },
+    {
+     "key": "IT02-B-012",
+     "type": "multiple_choice",
+     "prompt": "シチリア島とサルデーニャ島は、長ぐつににた半島の外にある。この二つがどちらも入る国は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "フランス",
+       "is_correct": false
+      },
+      {
+       "label": "イタリア",
+       "is_correct": true
+      },
+      {
+       "label": "スペイン",
+       "is_correct": false
+      },
+      {
+       "label": "ギリシャ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "半島の外にあるこの二つの島も、イタリアの一部だよ。"
+    },
+    {
+     "key": "IT02-B-013",
+     "type": "multiple_choice",
+     "prompt": "地球のまん中に引いた赤道で、地球を北と南に分けるよ。ヨーロッパにあるイタリアは、赤道のどちらがわ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北がわ",
+       "is_correct": true
+      },
+      {
+       "label": "北と南の両がわ",
+       "is_correct": false
+      },
+      {
+       "label": "南がわ",
+       "is_correct": false
+      },
+      {
+       "label": "赤道の真上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアは赤道より北にある、北半球の国だよ。"
+    },
+    {
+     "key": "IT02-B-014",
+     "type": "multiple_choice",
+     "prompt": "絵のイタリアきょうわ国のしるし。星の後ろの丸い形は、まわりがギザギザしているよ。どんな道具の形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "歯車",
+       "is_correct": true
+      },
+      {
+       "label": "コンパス",
+       "is_correct": false
+      },
+      {
+       "label": "いと車",
+       "is_correct": false
+      },
+      {
+       "label": "さいころ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "星の後ろに、ふちがギザギザした歯車があるよ。",
+     "image": "/quiz/it/it02-emblem.webp"
+    },
+    {
+     "key": "IT02-B-015",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、国の人がえらんだ人たちが集まり、国のきまりなどを話し合うところは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "市の図書館",
+       "is_correct": false
+      },
+      {
+       "label": "こうばん",
+       "is_correct": false
+      },
+      {
+       "label": "町のさいばん所",
+       "is_correct": false
+      },
+      {
+       "label": "国会",
+       "is_correct": true
+      }
+     ],
+     "explanation": "国会では、国のきまりなどについて話し合うよ。"
+    },
+    {
+     "key": "IT02-B-016",
+     "type": "multiple_choice",
+     "prompt": "イタリアといっしょに、ヨーロッパれんごうに入っている国をもう一つさがそう。どの国？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ポルトガル",
+       "is_correct": true
+      },
+      {
+       "label": "ノルウェー",
+       "is_correct": false
+      },
+      {
+       "label": "イギリス",
+       "is_correct": false
+      },
+      {
+       "label": "アイスランド",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポルトガルも、イタリアと同じヨーロッパれんごうに入っているよ。"
+    },
+    {
+     "key": "IT02-B-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお金を二つの形でえがいたよ。紙へいの方は、どんな形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うすい正方形",
+       "is_correct": false
+      },
+      {
+       "label": "うすい円の形",
+       "is_correct": false
+      },
+      {
+       "label": "うすい三角形",
+       "is_correct": false
+      },
+      {
+       "label": "うすい長方形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ユーロの紙へいは、手に持てるうすい長方形だよ。",
+     "image": "/quiz/it/it02-cash.webp"
+    },
+    {
+     "key": "IT02-B-018",
+     "type": "true_false",
+     "prompt": "2024年のとう計で、日本はおよそ38万平方キロメートル。イタリアはおよそ30万平方キロメートルで、日本より広い。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "同じ年のとう計でくらべると、日本の方が広いよ。"
+    },
+    {
+     "key": "IT02-B-019",
+     "type": "multiple_choice",
+     "prompt": "イタリアのりくの国ざかいは、南の海べより、おもにどちらの方に集まる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "半島のまん中",
+       "is_correct": false
+      },
+      {
+       "label": "北の山の方",
+       "is_correct": true
+      },
+      {
+       "label": "南の海の方",
+       "is_correct": false
+      },
+      {
+       "label": "南の島の中",
+       "is_correct": false
+      }
+     ],
+     "explanation": "となりの国につながるりくは、おもにイタリアの北にあるよ。"
+    },
+    {
+     "key": "IT02-B-020",
+     "type": "multiple_choice",
+     "prompt": "イタリアの国歌をしらべたよ。この曲には「イタリアの兄弟」というよび方もある。もう一つよく知られる名前は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "マメーリのさん歌",
+       "is_correct": true
+      },
+      {
+       "label": "星のかがやくはた",
+       "is_correct": false
+      },
+      {
+       "label": "ラ・マルセイエーズ",
+       "is_correct": false
+      },
+      {
+       "label": "よろこびの歌",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの国歌は「マメーリのさん歌」ともよばれるよ。"
+    },
+    {
+     "key": "IT02-B-021",
+     "type": "multiple_choice",
+     "prompt": "イタリアのお金の「1ユーロ」を、小さなたんいの「セント」で表すといくつ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "10セント",
+       "is_correct": false
+      },
+      {
+       "label": "50セント",
+       "is_correct": false
+      },
+      {
+       "label": "100セント",
+       "is_correct": true
+      },
+      {
+       "label": "20セント",
+       "is_correct": false
+      }
+     ],
+     "explanation": "1ユーロは100セントと同じ金がくだよ。"
+    },
+    {
+     "key": "IT02-B-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアには王がいなくて、大とうりょうが国を代表する。今のイタリアは、どんな国のしくみ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "きょうわ国",
+       "is_correct": true
+      },
+      {
+       "label": "こう国",
+       "is_correct": false
+      },
+      {
+       "label": "王国",
+       "is_correct": false
+      },
+      {
+       "label": "てい国",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアはけんぽうで、きょうわ国と決まっているよ。"
+    },
+    {
+     "key": "IT02-B-023",
+     "type": "true_false",
+     "prompt": "イタリアの言葉を、ヨーロッパれんごうで使う公の言葉のリストにさがした。イタリア語は、そのリストに入っている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリア語は、ヨーロッパれんごうで使う公の言葉の一つだよ。"
+    },
+    {
+     "key": "IT02-B-024",
+     "type": "multiple_choice",
+     "prompt": "イタリアにぐるりとかこまれた、バチカン市国とサンマリノ。国の地図では、この二つをどう分ける？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "イタリアの二つの町",
+       "is_correct": false
+      },
+      {
+       "label": "イタリアの二つの島",
+       "is_correct": false
+      },
+      {
+       "label": "イタリアの二つの州",
+       "is_correct": false
+      },
+      {
+       "label": "それぞれべつの国",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バチカン市国とサンマリノは、どちらもイタリアとはべつの国だよ。"
+    },
+    {
+     "key": "IT02-B-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアなどの国ぐにが、ヨーロッパで力を合わせるしくみを作った。国がちがっても、何をいっしょに決めることがある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "家で食べる夜ごはん",
+       "is_correct": false
+      },
+      {
+       "label": "みんなの家の名前",
+       "is_correct": false
+      },
+      {
+       "label": "みんなで使うきまり",
+       "is_correct": true
+      },
+      {
+       "label": "一人ずつの休む時間",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヨーロッパれんごうでは、国ぐににまたがるきまりをいっしょに作るよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 23,
+   "theme_key": "geography",
+   "theme_name": "州と主な都市",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT03-B-001",
+     "type": "multiple_choice",
+     "prompt": "ミラノをイタリアの北・中・南に分けてみよう。どのあたりにある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北の方",
+       "is_correct": true
+      },
+      {
+       "label": "中ほど",
+       "is_correct": false
+      },
+      {
+       "label": "半島からはなれた島",
+       "is_correct": false
+      },
+      {
+       "label": "南の方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ミラノは、イタリアの北の方にある町だよ。"
+    },
+    {
+     "key": "IT03-B-002",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの古い町は、一つの大きなりく地にまとまっていないよ。どんな場所に広がる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "海から遠い広い平地",
+       "is_correct": false
+      },
+      {
+       "label": "小さな島が集まる場所",
+       "is_correct": true
+      },
+      {
+       "label": "大きな湖にうかぶ島",
+       "is_correct": false
+      },
+      {
+       "label": "川の上流にある谷",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェネツィアの古い町は、海べの小さな島が集まる場所にあるよ。"
+    },
+    {
+     "key": "IT03-B-003",
+     "type": "multiple_choice",
+     "prompt": "ナポリの港から、海の向こうのカプリ島へ行くよ。港で待つのは、どの乗り物？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "バス",
+       "is_correct": false
+      },
+      {
+       "label": "電車",
+       "is_correct": false
+      },
+      {
+       "label": "船",
+       "is_correct": true
+      },
+      {
+       "label": "地下鉄",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ナポリの港から船に乗ると、カプリ島へ行けるよ。"
+    },
+    {
+     "key": "IT03-B-004",
+     "type": "multiple_choice",
+     "prompt": "イタリアの北・中・南のどこに、フィレンツェの名前を書こう？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "北部",
+       "is_correct": false
+      },
+      {
+       "label": "南部",
+       "is_correct": false
+      },
+      {
+       "label": "半島からはなれた島",
+       "is_correct": false
+      },
+      {
+       "label": "中部",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フィレンツェは、イタリアの中部にある町だよ。"
+    },
+    {
+     "key": "IT03-B-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアのシチリア島に、パレルモとカターニアがあるよ。二つの名前は、何の名前？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "島の中にある町",
+       "is_correct": true
+      },
+      {
+       "label": "島の中にある山",
+       "is_correct": false
+      },
+      {
+       "label": "島の中にある川",
+       "is_correct": false
+      },
+      {
+       "label": "島の中にある湖",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パレルモもカターニアも、シチリア島の町だよ。"
+    },
+    {
+     "key": "IT03-B-006",
+     "type": "true_false",
+     "prompt": "ボローニャはイタリアの北の方にある町だよ。ボローニャの町の中心は、海に面している。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ボローニャの中心はりくの内がわにあって、海べからはなれているよ。"
+    },
+    {
+     "key": "IT03-B-007",
+     "type": "multiple_choice",
+     "prompt": "イタリア北西部で、海から来た大きな船がつく港町に行くよ。四つの町のうち、どの町に向かう？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "トリノ",
+       "is_correct": false
+      },
+      {
+       "label": "ボローニャ",
+       "is_correct": false
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "ジェノヴァ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ジェノヴァは、イタリア北西部の海に面する港町だよ。"
+    },
+    {
+     "key": "IT03-B-008",
+     "type": "multiple_choice",
+     "prompt": "ローマは、イタリアの長ぐつのような半島のどのあたりにある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "半島からはなれた島",
+       "is_correct": false
+      },
+      {
+       "label": "北の国ざかいに近い所",
+       "is_correct": false
+      },
+      {
+       "label": "南のつま先に近い所",
+       "is_correct": false
+      },
+      {
+       "label": "まん中に近い所",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ローマは、イタリア半島のまん中に近い、ラツィオ州の町だよ。"
+    },
+    {
+     "key": "IT03-B-009",
+     "type": "multiple_choice",
+     "prompt": "カリアリは、イタリアの大きな島の南の海べにある町。どの島にある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "シチリア島",
+       "is_correct": false
+      },
+      {
+       "label": "カプリ島",
+       "is_correct": false
+      },
+      {
+       "label": "サルデーニャ島",
+       "is_correct": true
+      },
+      {
+       "label": "エルバ島",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カリアリは、サルデーニャ島の南の海べにあるよ。"
+    },
+    {
+     "key": "IT03-B-010",
+     "type": "multiple_choice",
+     "prompt": "トリノは、イタリアを北・中・南に分けると北部にある。北部の中では、どちらよりにある町？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "南西より",
+       "is_correct": false
+      },
+      {
+       "label": "北東より",
+       "is_correct": false
+      },
+      {
+       "label": "南東より",
+       "is_correct": false
+      },
+      {
+       "label": "西より",
+       "is_correct": true
+      }
+     ],
+     "explanation": "トリノは、イタリアの北西の方にあるよ。"
+    },
+    {
+     "key": "IT03-B-011",
+     "type": "true_false",
+     "prompt": "ナポリのある所を「イタリアの北部」と「イタリアの南部」のどちらかに入れると、北部に入る。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ナポリは、イタリアの南部にあるよ。"
+    },
+    {
+     "key": "IT03-B-012",
+     "type": "multiple_choice",
+     "prompt": "ピサの町の中では、川の両がわに道や家がならんでいる。ピサを流れるその川は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "アディジェ川",
+       "is_correct": false
+      },
+      {
+       "label": "テヴェレ川",
+       "is_correct": false
+      },
+      {
+       "label": "ポー川",
+       "is_correct": false
+      },
+      {
+       "label": "アルノ川",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アルノ川はピサの町を通ってから、海へ向かうよ。"
+    },
+    {
+     "key": "IT03-B-013",
+     "type": "multiple_choice",
+     "prompt": "イタリアの土地は、いくつかの「州」に分かれているよ。州を全部合わせると、いくつ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "40",
+       "is_correct": false
+      },
+      {
+       "label": "30",
+       "is_correct": false
+      },
+      {
+       "label": "10",
+       "is_correct": false
+      },
+      {
+       "label": "20",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアには、20の州があるよ。"
+    },
+    {
+     "key": "IT03-B-014",
+     "type": "multiple_choice",
+     "prompt": "ミラノのナヴィリ地区には、人がほって作った水の通り道がある。何という場所？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "みずうみ",
+       "is_correct": false
+      },
+      {
+       "label": "わき水",
+       "is_correct": false
+      },
+      {
+       "label": "うんが",
+       "is_correct": true
+      }
+     ],
+     "explanation": "人が作った水の道をうんがというよ。ミラノにもあるよ。"
+    },
+    {
+     "key": "IT03-B-015",
+     "type": "true_false",
+     "prompt": "サッサリからオルビアまで車で行くよ。二つともサルデーニャ島にあるので、海をわたらなくても行ける。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サッサリとオルビアは、同じサルデーニャ島の町だよ。"
+    },
+    {
+     "key": "IT03-B-016",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのメストレ地区と古い町は、長い橋でつながるよ。島にある古い町から橋をわたると、メストレはどんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "りくつづきの町",
+       "is_correct": true
+      },
+      {
+       "label": "湖の中にある小さな島",
+       "is_correct": false
+      },
+      {
+       "label": "海にうかぶ小さな島",
+       "is_correct": false
+      },
+      {
+       "label": "山のてっぺんの町",
+       "is_correct": false
+      }
+     ],
+     "explanation": "メストレ地区は、海べからそのままりくがつづく方にあるよ。"
+    },
+    {
+     "key": "IT03-B-017",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェからピサへ行く。二つの町は同じトスカーナ州にあるよ。海に近い方の町を先におとずれるなら？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "二つとも同じ遠さ",
+       "is_correct": false
+      },
+      {
+       "label": "フィレンツェを先にする",
+       "is_correct": false
+      },
+      {
+       "label": "ピサを先にする",
+       "is_correct": true
+      },
+      {
+       "label": "二つとも海べの町",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピサの方が、フィレンツェよりも海に近いよ。"
+    },
+    {
+     "key": "IT03-B-018",
+     "type": "multiple_choice",
+     "prompt": "ジェノヴァには、港の近くに古い町があるよ。海と町の反たいがわ、家がならぶ後ろには、どんな土地が広がる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "島が集まる水べ",
+       "is_correct": false
+      },
+      {
+       "label": "海の中のさんごしょう",
+       "is_correct": false
+      },
+      {
+       "label": "山がちな土地",
+       "is_correct": true
+      },
+      {
+       "label": "広いすなはま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジェノヴァの町は、海とうしろがわの山の間に広がっているよ。"
+    },
+    {
+     "key": "IT03-B-019",
+     "type": "multiple_choice",
+     "prompt": "バーリの古い町を歩くと、りくの一部が海につき出している。そのずっと先に広がる海は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リグーリア海",
+       "is_correct": false
+      },
+      {
+       "label": "アドリア海",
+       "is_correct": true
+      },
+      {
+       "label": "イオニア海",
+       "is_correct": false
+      },
+      {
+       "label": "ティレニア海",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バーリは、イタリアの南東でアドリア海に面しているよ。"
+    },
+    {
+     "key": "IT03-B-020",
+     "type": "multiple_choice",
+     "prompt": "北イタリアのポー川にかかる橋を、町の中でわたるよ。四つのうち、どの町でこの橋をわたれる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ジェノヴァ",
+       "is_correct": false
+      },
+      {
+       "label": "トリノ",
+       "is_correct": true
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "ボローニャ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トリノの町では、ポー川にかかる橋をわたれるよ。"
+    },
+    {
+     "key": "IT03-B-021",
+     "type": "multiple_choice",
+     "prompt": "シチリア島には海の近くの町があるよ。パレルモの港は、島のどちらがわにある？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "島のまん中",
+       "is_correct": false
+      },
+      {
+       "label": "南がわの海べ",
+       "is_correct": false
+      },
+      {
+       "label": "東がわの海べ",
+       "is_correct": false
+      },
+      {
+       "label": "北がわの海べ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "パレルモの港は、シチリア島の北がわにあるよ。"
+    },
+    {
+     "key": "IT03-B-022",
+     "type": "multiple_choice",
+     "prompt": "アルプスの南に、北イタリアの広い平地があるよ。そこにあるミラノの町を歩くと、地面はどんな感じ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "さか道が多い",
+       "is_correct": false
+      },
+      {
+       "label": "海に近いすなはまが多い",
+       "is_correct": false
+      },
+      {
+       "label": "平らな所が多い",
+       "is_correct": true
+      },
+      {
+       "label": "高い山の上が多い",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ミラノは、アルプスの南の広い平地にあるよ。"
+    },
+    {
+     "key": "IT03-B-023",
+     "type": "multiple_choice",
+     "prompt": "ナポリの町は、海がりくに大きく入りこんだ所に面している。こうした海べを何とよぶ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "島の海べ",
+       "is_correct": false
+      },
+      {
+       "label": "川のきし",
+       "is_correct": false
+      },
+      {
+       "label": "入りえ",
+       "is_correct": true
+      },
+      {
+       "label": "海のがけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ナポリは、大きな入りえになったナポリわんに面しているよ。"
+    },
+    {
+     "key": "IT03-B-024",
+     "type": "multiple_choice",
+     "prompt": "ローマ市には、オスティアという海べの地区もある。ローマの町の中心を出て、オスティアへ向かうと何が見える？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "山の上の雪",
+       "is_correct": false
+      },
+      {
+       "label": "海の水べ",
+       "is_correct": true
+      },
+      {
+       "label": "広い湖",
+       "is_correct": false
+      },
+      {
+       "label": "火山の火口",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オスティアへ行くと、ローマ市の海べに出られるよ。"
+    },
+    {
+     "key": "IT03-B-025",
+     "type": "multiple_choice",
+     "prompt": "海べからはなれたサルデーニャ島のまん中の方に、ヌオーロという町がある。その近くに広がるのは、どんな地形？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "山やおか",
+       "is_correct": true
+      },
+      {
+       "label": "広い海の入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "遠あさの海",
+       "is_correct": false
+      },
+      {
+       "label": "長いすなはま",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヌオーロは、サルデーニャ島の山地にある町だよ。"
+    },
+    {
+     "key": "IT03-B-026",
+     "type": "multiple_choice",
+     "prompt": "ボローニャからイタリア中部へ南に向かうよ。町の南にある、山がならんでつづく場所の名は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ポー川の川口",
+       "is_correct": false
+      },
+      {
+       "label": "アルプスの山地",
+       "is_correct": false
+      },
+      {
+       "label": "リグーリア海",
+       "is_correct": false
+      },
+      {
+       "label": "アペニンの山地",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ボローニャとトスカーナ州の間には、アペニンの山地があるよ。"
+    },
+    {
+     "key": "IT03-B-027",
+     "type": "true_false",
+     "prompt": "ヴェネツィアのリド島では、海に面した海べのすべてが岩のがけになっている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "リド島には、海に面した長いすなはまがあるよ。"
+    },
+    {
+     "key": "IT03-B-028",
+     "type": "multiple_choice",
+     "prompt": "トリノのポー川をわたって東がわに出るよ。その先に見えるでこぼこした土地はどれ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "島がならぶ入りえ",
+       "is_correct": false
+      },
+      {
+       "label": "海ぞいのすなはま",
+       "is_correct": false
+      },
+      {
+       "label": "おかがつづく土地",
+       "is_correct": true
+      },
+      {
+       "label": "山の上の雪原",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポー川の東がわに、トリノのおかが広がっているよ。"
+    },
+    {
+     "key": "IT03-B-029",
+     "type": "multiple_choice",
+     "prompt": "ピサの近くに「マリーナ・ディ・ピサ」という海べがあるよ。その海べはイタリア半島の何がわ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "西がわ",
+       "is_correct": true
+      },
+      {
+       "label": "北の山の方",
+       "is_correct": false
+      },
+      {
+       "label": "東がわ",
+       "is_correct": false
+      },
+      {
+       "label": "つま先の方",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マリーナ・ディ・ピサは、イタリア半島の西の海べにあるよ。"
+    },
+    {
+     "key": "IT03-B-030",
+     "type": "multiple_choice",
+     "prompt": "バーリの古い町は、海へつき出した土地にある。そのすぐとなりに、人や荷物が海をわたるための場所があるよ。どんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "長い列車が集まる駅",
+       "is_correct": false
+      },
+      {
+       "label": "山に入っていくトンネル",
+       "is_correct": false
+      },
+      {
+       "label": "船が出入りする港",
+       "is_correct": true
+      },
+      {
+       "label": "ひこうきが着く空港",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バーリには、古い町のすぐそばに船が出入りする港があるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 24,
+   "theme_key": "heritage",
+   "theme_name": "祝日・行事・くらし・スポーツ",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT04-B-001",
+     "type": "multiple_choice",
+     "prompt": "冬の行事に出てくる、ベファーナのお話だよ。おばあさんが空をとぶとき、何に乗る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "かさ",
+       "is_correct": false
+      },
+      {
+       "label": "ほうき",
+       "is_correct": true
+      },
+      {
+       "label": "ちりとり",
+       "is_correct": false
+      },
+      {
+       "label": "じゅうたん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "お話の中のベファーナは、ほうきに乗って空をとぶよ。",
+     "image": "/quiz/it/it04-befana.webp"
+    },
+    {
+     "key": "IT04-B-002",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、ボールを足で運び、相手のゴールをねらうスポーツを見たよ。何というスポーツ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "バレーボール",
+       "is_correct": false
+      },
+      {
+       "label": "サッカー",
+       "is_correct": true
+      },
+      {
+       "label": "バスケットボール",
+       "is_correct": false
+      },
+      {
+       "label": "テニス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サッカーでは、足などでボールを運んでゴールをねらうよ。"
+    },
+    {
+     "key": "IT04-B-003",
+     "type": "multiple_choice",
+     "prompt": "イタリアの学校では、暑いきせつに長いお休みがあるよ。何休み？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "夏休み",
+       "is_correct": true
+      },
+      {
+       "label": "冬休み",
+       "is_correct": false
+      },
+      {
+       "label": "春休み",
+       "is_correct": false
+      },
+      {
+       "label": "秋休み",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの学校には、夏に長いお休みがあるよ。"
+    },
+    {
+     "key": "IT04-B-004",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの水の道で、人を乗せるバスを見た。道を走るバスとくらべて、どの上を行く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "線ろの上",
+       "is_correct": false
+      },
+      {
+       "label": "高い空の上",
+       "is_correct": false
+      },
+      {
+       "label": "水の上",
+       "is_correct": true
+      },
+      {
+       "label": "石の道の上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェネツィアの水上バスは、人を乗せて水の上を進むよ。",
+     "image": "/quiz/it/it04-waterbus.webp"
+    },
+    {
+     "key": "IT04-B-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアでは、6月2日に国のきねん日をおいわいする。どのきねん日？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "元日",
+       "is_correct": false
+      },
+      {
+       "label": "かいほうきねん日",
+       "is_correct": false
+      },
+      {
+       "label": "はたらく人たちの日",
+       "is_correct": false
+      },
+      {
+       "label": "きょうわ国きねん日",
+       "is_correct": true
+      }
+     ],
+     "explanation": "6月2日は、イタリアのきょうわ国きねん日だよ。"
+    },
+    {
+     "key": "IT04-B-006",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのカーニバルのかそうで、おでこや目のまわりをかくしているものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スカーフ",
+       "is_correct": false
+      },
+      {
+       "label": "ぼうし",
+       "is_correct": false
+      },
+      {
+       "label": "えりかざり",
+       "is_correct": false
+      },
+      {
+       "label": "お面",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カーニバルでは、顔にお面をつけてかそうする人がいるよ。",
+     "image": "/quiz/it/it04-mask.webp"
+    },
+    {
+     "key": "IT04-B-007",
+     "type": "multiple_choice",
+     "prompt": "イタリアのクリスマスのかざり。えだのある木をたてて、色のついた玉や光るかざりをつける。何を作っている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "クリスマスの星かざり",
+       "is_correct": false
+      },
+      {
+       "label": "クリスマスツリー",
+       "is_correct": true
+      },
+      {
+       "label": "クリスマスリース",
+       "is_correct": false
+      },
+      {
+       "label": "クリスマスの花たば",
+       "is_correct": false
+      }
+     ],
+     "explanation": "クリスマスツリーには、えだにかざりをつけるよ。"
+    },
+    {
+     "key": "IT04-B-008",
+     "type": "multiple_choice",
+     "prompt": "ローマで、広場に小さな店がならぶ日。くだものややさいを、いくつもの店で見くらべて買える場所は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "駅の売店",
+       "is_correct": false
+      },
+      {
+       "label": "食どう",
+       "is_correct": false
+      },
+      {
+       "label": "市場",
+       "is_correct": true
+      },
+      {
+       "label": "学校の売店",
+       "is_correct": false
+      }
+     ],
+     "explanation": "広場の市場では、ならんだ店を回って買い物ができるよ。"
+    },
+    {
+     "key": "IT04-B-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアの「ジロ・デ・イタリア」。せん手は、二つの車りんがついた乗り物を足でこいで進むよ。何のレース？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スケートのレース",
+       "is_correct": false
+      },
+      {
+       "label": "自転車のレース",
+       "is_correct": true
+      },
+      {
+       "label": "ボートのレース",
+       "is_correct": false
+      },
+      {
+       "label": "自動車のレース",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジロ・デ・イタリアは、自転車の大きなレースだよ。",
+     "image": "/quiz/it/it04-cycle.webp"
+    },
+    {
+     "key": "IT04-B-010",
+     "type": "true_false",
+     "prompt": "イタリアでも、1月1日は、新しい年のはじめの日としておいわいする。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアでも1月1日を、新しい年のはじめの日としていわうよ。"
+    },
+    {
+     "key": "IT04-B-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアの町をむすぶ高速列車に乗るよ。この乗り物が走るのは、何の上？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "線ろの上",
+       "is_correct": true
+      },
+      {
+       "label": "自転車の道の上",
+       "is_correct": false
+      },
+      {
+       "label": "車道の上",
+       "is_correct": false
+      },
+      {
+       "label": "歩道の上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "高速で走る列車も、線ろの上を走るよ。"
+    },
+    {
+     "key": "IT04-B-012",
+     "type": "multiple_choice",
+     "prompt": "イタリアのバールに入ったよ。立ったままコーヒーを飲む人は、よくお店のどこに行く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "カウンター",
+       "is_correct": true
+      },
+      {
+       "label": "まどのそばのテーブル",
+       "is_correct": false
+      },
+      {
+       "label": "入り口の長いす",
+       "is_correct": false
+      },
+      {
+       "label": "外のテーブル",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バールでは、カウンターで立ってコーヒーを飲む人もいるよ。"
+    },
+    {
+     "key": "IT04-B-013",
+     "type": "multiple_choice",
+     "prompt": "ベファーナのお話に出てくる家で、子どもがおかしを入れてもらうために、つるして待つものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "手ぶくろ",
+       "is_correct": false
+      },
+      {
+       "label": "くつ下",
+       "is_correct": true
+      },
+      {
+       "label": "ぼうし",
+       "is_correct": false
+      },
+      {
+       "label": "かたかけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ベファーナのお話では、つるしたくつ下におかしが入るよ。",
+     "image": "/quiz/it/it04-befana.webp"
+    },
+    {
+     "key": "IT04-B-014",
+     "type": "multiple_choice",
+     "prompt": "イタリアの町の道で、自動車と同じ道を通り、道にうめこまれた線ろを走る乗り物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ろ面電車",
+       "is_correct": true
+      },
+      {
+       "label": "地下鉄",
+       "is_correct": false
+      },
+      {
+       "label": "長きょりバス",
+       "is_correct": false
+      },
+      {
+       "label": "路線バス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "町の通りの線ろを走る電車を、ろ面電車というよ。"
+    },
+    {
+     "key": "IT04-B-015",
+     "type": "multiple_choice",
+     "prompt": "ヴィアレッジョのおまつりでは、大きな人形をのせた車が通りを進む。見に来た人の前を通る、こんな行列を何とよぶ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "スポーツ大会",
+       "is_correct": false
+      },
+      {
+       "label": "コンサート",
+       "is_correct": false
+      },
+      {
+       "label": "えいが会",
+       "is_correct": false
+      },
+      {
+       "label": "パレード",
+       "is_correct": true
+      }
+     ],
+     "explanation": "カーニバルでは、大きな人形をのせた車がパレードするよ。"
+    },
+    {
+     "key": "IT04-B-016",
+     "type": "multiple_choice",
+     "prompt": "イタリアには、はたらく人たちの日があるよ。カレンダーの何日にしるしをつける？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "5月31日",
+       "is_correct": false
+      },
+      {
+       "label": "5月15日",
+       "is_correct": false
+      },
+      {
+       "label": "5月1日",
+       "is_correct": true
+      },
+      {
+       "label": "5月5日",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアでは、5月1日がはたらく人たちの日だよ。"
+    },
+    {
+     "key": "IT04-B-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアのチームのし合いを見た。コートのまん中にネットがあり、手でボールを打って、相手がわに返す。どんなスポーツ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サッカー",
+       "is_correct": false
+      },
+      {
+       "label": "バスケットボール",
+       "is_correct": false
+      },
+      {
+       "label": "バレーボール",
+       "is_correct": true
+      },
+      {
+       "label": "ハンドボール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "バレーボールは、ネットごしにボールを打ち合うよ。"
+    },
+    {
+     "key": "IT04-B-018",
+     "type": "multiple_choice",
+     "prompt": "イタリアでは、夏のまん中ごろに「フェラゴスト」をむかえるよ。カレンダーでは何月？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "10月",
+       "is_correct": false
+      },
+      {
+       "label": "6月",
+       "is_correct": false
+      },
+      {
+       "label": "8月",
+       "is_correct": true
+      },
+      {
+       "label": "12月",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フェラゴストは、8月15日の夏の行事だよ。"
+    },
+    {
+     "key": "IT04-B-019",
+     "type": "multiple_choice",
+     "prompt": "イタリアの町で、道が集まるところに出た。たて物の間が広く開いていて、人が待ち合わせたり、立ち話をしたりしている。どんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "広場",
+       "is_correct": true
+      },
+      {
+       "label": "ほ道",
+       "is_correct": false
+      },
+      {
+       "label": "車道",
+       "is_correct": false
+      },
+      {
+       "label": "ろ地",
+       "is_correct": false
+      }
+     ],
+     "explanation": "町の広場では、待ち合わせをしたり立ち話をしたりできるよ。"
+    },
+    {
+     "key": "IT04-B-020",
+     "type": "multiple_choice",
+     "prompt": "イタリアで長い夏休みが明けたあと、学校の新しい一年が始まるころは、どの月？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "9月",
+       "is_correct": true
+      },
+      {
+       "label": "1月",
+       "is_correct": false
+      },
+      {
+       "label": "4月",
+       "is_correct": false
+      },
+      {
+       "label": "6月",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの学校では、ふつう9月ごろに新しい一年が始まるよ。"
+    },
+    {
+     "key": "IT04-B-021",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアの水上バスに乗るよ。行き先が合う船を待つのはどこ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "地下鉄のホーム",
+       "is_correct": false
+      },
+      {
+       "label": "水上バスの乗り場",
+       "is_correct": true
+      },
+      {
+       "label": "ろ面電車の乗り場",
+       "is_correct": false
+      },
+      {
+       "label": "列車のホーム",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水上バスは、決まった水べの乗り場から乗るよ。",
+     "image": "/quiz/it/it04-waterbus.webp"
+    },
+    {
+     "key": "IT04-B-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアのサッカーのし合い。ゴールの前で、相手のシュートを止める役目の人は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "レフェリー",
+       "is_correct": false
+      },
+      {
+       "label": "センターフォワード",
+       "is_correct": false
+      },
+      {
+       "label": "ゴールキーパー",
+       "is_correct": true
+      },
+      {
+       "label": "ディフェンダー",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゴールキーパーは、ゴールにボールが入るのをふせぐ役目だよ。"
+    },
+    {
+     "key": "IT04-B-023",
+     "type": "multiple_choice",
+     "prompt": "大みそかにイタリアで年がかわるのを待つよ。新しい年が始まる時計の時こくは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "夜の9時",
+       "is_correct": false
+      },
+      {
+       "label": "朝の6時",
+       "is_correct": false
+      },
+      {
+       "label": "夜中の0時",
+       "is_correct": true
+      },
+      {
+       "label": "お昼の12時",
+       "is_correct": false
+      }
+     ],
+     "explanation": "夜中の0時に日づけがかわり、新しい年になるよ。"
+    },
+    {
+     "key": "IT04-B-024",
+     "type": "true_false",
+     "prompt": "ヴェネツィアのカーニバルは、夏休みの8月ごろの行事だ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ヴェネツィアのカーニバルは、冬から春に近づくころの行事だよ。"
+    },
+    {
+     "key": "IT04-B-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアのトリノでひらかれた冬のオリンピック。音楽に合わせ、こおりの上で回ったりジャンプしたりするスポーツは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カーリング",
+       "is_correct": false
+      },
+      {
+       "label": "フィギュアスケート",
+       "is_correct": true
+      },
+      {
+       "label": "アイスホッケー",
+       "is_correct": false
+      },
+      {
+       "label": "スピードスケート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フィギュアスケートのせん手は、音楽に合わせ、こおりの上でわざを見せるよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 25,
+   "theme_key": "heritage",
+   "theme_name": "食べ物・名物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT05-B-001",
+     "type": "multiple_choice",
+     "prompt": "絵のピッツァには、赤いソースと白いチーズがのっているよ。赤いソースに使うやさいは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "にんじん",
+       "is_correct": false
+      },
+      {
+       "label": "赤ピーマン",
+       "is_correct": false
+      },
+      {
+       "label": "トマト",
+       "is_correct": true
+      },
+      {
+       "label": "かぼちゃ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トマトは、マルゲリータの赤いソースのもとになるよ。",
+     "image": "/quiz/it/it05-pizza.webp"
+    },
+    {
+     "key": "IT05-B-002",
+     "type": "multiple_choice",
+     "prompt": "まん中をつまんだようなパスタ「ファルファッレ」。絵の形は、どんな虫ににている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "とんぼ",
+       "is_correct": false
+      },
+      {
+       "label": "かぶと虫",
+       "is_correct": false
+      },
+      {
+       "label": "てんとう虫",
+       "is_correct": false
+      },
+      {
+       "label": "ちょうちょ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ファルファッレは、つばさを広げたちょうちょににているね。",
+     "image": "/quiz/it/it05-bow.webp"
+    },
+    {
+     "key": "IT05-B-003",
+     "type": "multiple_choice",
+     "prompt": "お店でジェラートをコーンにのせてもらったよ。食べると、どんなかんじがする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "あたたかい",
+       "is_correct": false
+      },
+      {
+       "label": "つめたい",
+       "is_correct": true
+      },
+      {
+       "label": "ぬるい",
+       "is_correct": false
+      },
+      {
+       "label": "あつあつ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジェラートは、ひやして作るつめたいおやつだよ。",
+     "image": "/quiz/it/it05-gelato.webp"
+    },
+    {
+     "key": "IT05-B-004",
+     "type": "multiple_choice",
+     "prompt": "絵のペンネをま横から見ると、まん中にあながあるね。どんな物の形に近い？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うすい紙",
+       "is_correct": false
+      },
+      {
+       "label": "短いストロー",
+       "is_correct": true
+      },
+      {
+       "label": "平たいリボン",
+       "is_correct": false
+      },
+      {
+       "label": "小さなボール",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ペンネは、まん中が空いた短いつつの形だよ。",
+     "image": "/quiz/it/it05-penne.webp"
+    },
+    {
+     "key": "IT05-B-005",
+     "type": "multiple_choice",
+     "prompt": "イタリアのリゾットは、つぶのある食べ物をスープでにて作るよ。何を使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "米",
+       "is_correct": true
+      },
+      {
+       "label": "めん",
+       "is_correct": false
+      },
+      {
+       "label": "パン",
+       "is_correct": false
+      },
+      {
+       "label": "いも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "リゾットは、米にスープをすわせながら作るよ。"
+    },
+    {
+     "key": "IT05-B-006",
+     "type": "multiple_choice",
+     "prompt": "トマトと白いモッツァレラをならべるサラダがあるよ。モッツァレラは何のなかま？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ハム",
+       "is_correct": false
+      },
+      {
+       "label": "やさい",
+       "is_correct": false
+      },
+      {
+       "label": "パン",
+       "is_correct": false
+      },
+      {
+       "label": "チーズ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "モッツァレラは、白くてやわらかいチーズだよ。"
+    },
+    {
+     "key": "IT05-B-007",
+     "type": "multiple_choice",
+     "prompt": "絵のラザニアは、パスタとソースが何そうにも見えるよ。どんなふうに作る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "一つにねじる",
+       "is_correct": false
+      },
+      {
+       "label": "かわるがわるかさねる",
+       "is_correct": true
+      },
+      {
+       "label": "小さく丸める",
+       "is_correct": false
+      },
+      {
+       "label": "細長くあむ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "平たいパスタとソースをじゅんにかさねて、オーブンでやくよ。",
+     "image": "/quiz/it/it05-lasagna.webp"
+    },
+    {
+     "key": "IT05-B-008",
+     "type": "multiple_choice",
+     "prompt": "「ピアディーナ」は、うすくやいた丸いパン。中に具を入れて食べるときは、どんな形におることがある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "四角の形",
+       "is_correct": false
+      },
+      {
+       "label": "星の形",
+       "is_correct": false
+      },
+      {
+       "label": "半月の形",
+       "is_correct": true
+      },
+      {
+       "label": "つつの形",
+       "is_correct": false
+      }
+     ],
+     "explanation": "丸くのばしてやいたパンは、具をはさんで半分におれるよ。"
+    },
+    {
+     "key": "IT05-B-009",
+     "type": "multiple_choice",
+     "prompt": "絵のように、木になる実からりょう理に使う油を取り出すよ。何の実？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "さくらんぼ",
+       "is_correct": false
+      },
+      {
+       "label": "オリーブ",
+       "is_correct": true
+      },
+      {
+       "label": "すもも",
+       "is_correct": false
+      },
+      {
+       "label": "ぶどう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オリーブの実には、オリーブ油になる油が入っているよ。",
+     "image": "/quiz/it/it05-olive.webp"
+    },
+    {
+     "key": "IT05-B-010",
+     "type": "multiple_choice",
+     "prompt": "シチリア島のおやつ「カンノーロ」。カリッとした皮の中には、どんな物が入っている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "からいソース",
+       "is_correct": false
+      },
+      {
+       "label": "あまいクリーム",
+       "is_correct": true
+      },
+      {
+       "label": "しおをまぶしたまめ",
+       "is_correct": false
+      },
+      {
+       "label": "すっぱいつけ物",
+       "is_correct": false
+      }
+     ],
+     "explanation": "つつの形の皮に、チーズで作ったあまいクリームをつめるよ。"
+    },
+    {
+     "key": "IT05-B-011",
+     "type": "multiple_choice",
+     "prompt": "ピッツァ・マルゲリータの赤いトマト、白いチーズ。絵に見えるみどりの葉は何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ミント",
+       "is_correct": false
+      },
+      {
+       "label": "バジル",
+       "is_correct": true
+      },
+      {
+       "label": "パセリ",
+       "is_correct": false
+      },
+      {
+       "label": "しそ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルゲリータには、トマトとチーズのほかにバジルものるよ。",
+     "image": "/quiz/it/it05-pizza.webp"
+    },
+    {
+     "key": "IT05-B-012",
+     "type": "multiple_choice",
+     "prompt": "イタリアの食事で「前さい」が運ばれてきたよ。ふつう、食事のどのあたりで食べる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "肉の皿のあと",
+       "is_correct": false
+      },
+      {
+       "label": "はじめのほう",
+       "is_correct": true
+      },
+      {
+       "label": "デザートのあと",
+       "is_correct": false
+      },
+      {
+       "label": "店を出るまぎわ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "前さいは、ほかのりょう理に先がけて食べる一皿だよ。"
+    },
+    {
+     "key": "IT05-B-013",
+     "type": "multiple_choice",
+     "prompt": "「エスプレッソ」をたのむと、小さなカップで出てきた。何を使っていれたのみ物？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "コーヒーまめ",
+       "is_correct": true
+      },
+      {
+       "label": "カカオまめ",
+       "is_correct": false
+      },
+      {
+       "label": "小豆",
+       "is_correct": false
+      },
+      {
+       "label": "大豆",
+       "is_correct": false
+      }
+     ],
+     "explanation": "エスプレッソは、細かくひいたコーヒーまめで作るよ。"
+    },
+    {
+     "key": "IT05-B-014",
+     "type": "multiple_choice",
+     "prompt": "絵のように、お店でジェラートをカップにつけてくれることもあるよ。カップからすくって食べるときに使うのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "細いはし",
+       "is_correct": false
+      },
+      {
+       "label": "みじかいストロー",
+       "is_correct": false
+      },
+      {
+       "label": "小さなスプーン",
+       "is_correct": true
+      },
+      {
+       "label": "小さなフォーク",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カップでも、ジェラートを少しずつすくって食べられるね。",
+     "image": "/quiz/it/it05-gelato.webp"
+    },
+    {
+     "key": "IT05-B-015",
+     "type": "multiple_choice",
+     "prompt": "シチリア島の「アランチーニ」は、米をまとめて作る。外がカリッとするように、パンこなをつけた後はどうする？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "むしきでむす",
+       "is_correct": false
+      },
+      {
+       "label": "スープでにる",
+       "is_correct": false
+      },
+      {
+       "label": "お湯でゆでる",
+       "is_correct": false
+      },
+      {
+       "label": "油であげる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "米をまとめ、パンこなをつけて油であげるよ。"
+    },
+    {
+     "key": "IT05-B-016",
+     "type": "multiple_choice",
+     "prompt": "イタリアのかたいチーズを道具で細かくし、パスタにかけたい。どのやり方がよい？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すりおろす",
+       "is_correct": true
+      },
+      {
+       "label": "水にひたす",
+       "is_correct": false
+      },
+      {
+       "label": "手で丸める",
+       "is_correct": false
+      },
+      {
+       "label": "こおらせる",
+       "is_correct": false
+      }
+     ],
+     "explanation": "パルミジャーノ・レッジャーノなどは、すりおろして使えるよ。"
+    },
+    {
+     "key": "IT05-B-017",
+     "type": "multiple_choice",
+     "prompt": "細長くて、ゆでて食べるスパゲッティ。イタリアで作るかんそうパスタのもとには、ふつうどの作物を使う？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "とうもろこし",
+       "is_correct": false
+      },
+      {
+       "label": "大豆",
+       "is_correct": false
+      },
+      {
+       "label": "米",
+       "is_correct": false
+      },
+      {
+       "label": "小麦",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリアで作るかんそうパスタには、小麦のつぶをひいたこながよく使われるよ。"
+    },
+    {
+     "key": "IT05-B-018",
+     "type": "multiple_choice",
+     "prompt": "き色いこなを水といっしょに火にかけ、まぜて作るポレンタ。よく使うのは、どの作物のこな？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "えんどうまめ",
+       "is_correct": false
+      },
+      {
+       "label": "さつまいも",
+       "is_correct": false
+      },
+      {
+       "label": "とうもろこし",
+       "is_correct": true
+      },
+      {
+       "label": "じゃがいも",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ポレンタには、とうもろこしをひいたこながよく使われるよ。"
+    },
+    {
+     "key": "IT05-B-019",
+     "type": "multiple_choice",
+     "prompt": "シチリア島のブラッドオレンジを切るよ。ふつうのオレンジとくらべると、中にどんな色が目立つ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "むらさき",
+       "is_correct": false
+      },
+      {
+       "label": "赤",
+       "is_correct": true
+      },
+      {
+       "label": "緑",
+       "is_correct": false
+      },
+      {
+       "label": "青",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ブラッドオレンジは、食べるところに赤い色が出るよ。"
+    },
+    {
+     "key": "IT05-B-020",
+     "type": "true_false",
+     "prompt": "ナポリのピッツァを外がわから見ると、ふちがふくらんでいる。ふくらむのは、チーズで作ったふちだ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ふくらんだふちは、やいたピッツァの生地だよ。"
+    },
+    {
+     "key": "IT05-B-021",
+     "type": "multiple_choice",
+     "prompt": "シチリア島の「グラニータ」は、水やさとうなどをこおらせたおやつ。食べると、口の中でどんなかんじ？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "シャリシャリ",
+       "is_correct": true
+      },
+      {
+       "label": "もちもち",
+       "is_correct": false
+      },
+      {
+       "label": "カリカリ",
+       "is_correct": false
+      },
+      {
+       "label": "ふわふわ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "グラニータは、小さな氷のつぶがのこるように作るよ。"
+    },
+    {
+     "key": "IT05-B-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアのコースで、前さいの次にパスタが出たよ。そのあと「第二の皿」として出る組み合わせは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "肉や魚",
+       "is_correct": true
+      },
+      {
+       "label": "ケーキやプリン",
+       "is_correct": false
+      },
+      {
+       "label": "コーヒーやこう茶",
+       "is_correct": false
+      },
+      {
+       "label": "パンやジャム",
+       "is_correct": false
+      }
+     ],
+     "explanation": "第二の皿には、肉や魚のりょう理がよく出るよ。"
+    },
+    {
+     "key": "IT05-B-023",
+     "type": "multiple_choice",
+     "prompt": "イタリアのカップに入った「カプチーノ」。コーヒーに何を合わせると、白いあわがのる？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "オレンジジュース",
+       "is_correct": false
+      },
+      {
+       "label": "オリーブ油",
+       "is_correct": false
+      },
+      {
+       "label": "牛にゅう",
+       "is_correct": true
+      },
+      {
+       "label": "トマトジュース",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カプチーノは、コーヒーに牛にゅうとそのあわを合わせるよ。"
+    },
+    {
+     "key": "IT05-B-024",
+     "type": "true_false",
+     "prompt": "イタリアで作るモッツァレラには、水牛のちちで作るものがある。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "カンパーニアなどでは、水牛のちちを使ったモッツァレラを作るよ。"
+    },
+    {
+     "key": "IT05-B-025",
+     "type": "multiple_choice",
+     "prompt": "ミラノ風リゾットは、米がき色に色づくよ。色をつけるかおりのあるざいりょうは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "サフラン",
+       "is_correct": true
+      },
+      {
+       "label": "バニラ",
+       "is_correct": false
+      },
+      {
+       "label": "シナモン",
+       "is_correct": false
+      },
+      {
+       "label": "ナツメグ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サフランを使うと、リゾットにき色とかおりがつくよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 26,
+   "theme_key": "heritage",
+   "theme_name": "観光地・都市・文化",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT06-B-001",
+     "type": "multiple_choice",
+     "prompt": "白いとうが少しななめに立っているよ。この有名なとうの名前は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "サン・マルコのかねのとう",
+       "is_correct": false
+      },
+      {
+       "label": "アジネッリのとう",
+       "is_correct": false
+      },
+      {
+       "label": "ピサのしゃとう",
+       "is_correct": true
+      },
+      {
+       "label": "ジョットのかねのとう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピサには、かたむいて立つ、かねのとうがあるよ。",
+     "image": "/quiz/it/it06-pisa.webp"
+    },
+    {
+     "key": "IT06-B-002",
+     "type": "multiple_choice",
+     "prompt": "絵のコロッセオを、空から見たときの形に近いのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "たまごのような丸",
+       "is_correct": true
+      },
+      {
+       "label": "正方形",
+       "is_correct": false
+      },
+      {
+       "label": "大きな三角",
+       "is_correct": false
+      },
+      {
+       "label": "ほそ長い四角",
+       "is_correct": false
+      }
+     ],
+     "explanation": "コロッセオは、上から見ると、だ円に近い形だよ。",
+     "image": "/quiz/it/it06-colo.webp"
+    },
+    {
+     "key": "IT06-B-003",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアには、家と家の間に水の道があるよ。むかしから、その道を進むのに使うのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "自転車",
+       "is_correct": false
+      },
+      {
+       "label": "電車",
+       "is_correct": false
+      },
+      {
+       "label": "ふね",
+       "is_correct": true
+      },
+      {
+       "label": "馬車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴェネツィアの水の道は、ふねで通れるよ。",
+     "image": "/quiz/it/it06-canal.webp"
+    },
+    {
+     "key": "IT06-B-004",
+     "type": "multiple_choice",
+     "prompt": "アルベロベッロの石の家を見てみよう。絵にある、とがったところは家のどの部分？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "まど",
+       "is_correct": false
+      },
+      {
+       "label": "入り口",
+       "is_correct": false
+      },
+      {
+       "label": "やね",
+       "is_correct": true
+      },
+      {
+       "label": "ゆか",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アルベロベッロには、とがったやねの石の家があるよ。",
+     "image": "/quiz/it/it06-trullo.webp"
+    },
+    {
+     "key": "IT06-B-005",
+     "type": "multiple_choice",
+     "prompt": "ポンペイは、山から出たものにうもれた古い町。町をおおったものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "川の水",
+       "is_correct": false
+      },
+      {
+       "label": "海のすな",
+       "is_correct": false
+      },
+      {
+       "label": "山の雪",
+       "is_correct": false
+      },
+      {
+       "label": "火山のはい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ポンペイの町は、火山から出たはいなどにおおわれたよ。"
+    },
+    {
+     "key": "IT06-B-006",
+     "type": "multiple_choice",
+     "prompt": "イタリアの本『ピノッキオのぼうけん』で、ジェッペットは何から人形を作った？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "石",
+       "is_correct": false
+      },
+      {
+       "label": "木",
+       "is_correct": true
+      },
+      {
+       "label": "紙",
+       "is_correct": false
+      },
+      {
+       "label": "土",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジェッペットは、木をけずって人形を作ったよ。"
+    },
+    {
+     "key": "IT06-B-007",
+     "type": "multiple_choice",
+     "prompt": "絵の「トレビのいずみ」では、石のぞうの下へ、何が流れ出している？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水",
+       "is_correct": true
+      },
+      {
+       "label": "花びら",
+       "is_correct": false
+      },
+      {
+       "label": "すな",
+       "is_correct": false
+      },
+      {
+       "label": "小さな石",
+       "is_correct": false
+      }
+     ],
+     "explanation": "トレビのいずみでは、水が広い池に流れこんでいるよ。",
+     "image": "/quiz/it/it06-trevi.webp"
+    },
+    {
+     "key": "IT06-B-008",
+     "type": "multiple_choice",
+     "prompt": "ボッティチェリがかいた『ヴィーナスのたん生』を見たよ。まん中の人が、海の上で足をのせているものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小さなふね",
+       "is_correct": false
+      },
+      {
+       "label": "大きな貝",
+       "is_correct": true
+      },
+      {
+       "label": "白い雲",
+       "is_correct": false
+      },
+      {
+       "label": "平たい石",
+       "is_correct": false
+      }
+     ],
+     "explanation": "絵のまん中の人は、海にうかぶ大きな貝の上にいるよ。"
+    },
+    {
+     "key": "IT06-B-009",
+     "type": "multiple_choice",
+     "prompt": "イタリアのオペラで、ぶたいの人たちが音楽に合わせて物語をつたえる。とくに大切なのはどんな声？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "歌う声",
+       "is_correct": true
+      },
+      {
+       "label": "おうえんの声",
+       "is_correct": false
+      },
+      {
+       "label": "電話で話す声",
+       "is_correct": false
+      },
+      {
+       "label": "本を読む声",
+       "is_correct": false
+      }
+     ],
+     "explanation": "オペラでは、歌と音楽にのせて物語が進むよ。"
+    },
+    {
+     "key": "IT06-B-010",
+     "type": "multiple_choice",
+     "prompt": "フィレンツェの大せいどうの絵を見よう。町の上に見える、大きな丸い赤茶色の部分は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "正面のまど",
+       "is_correct": false
+      },
+      {
+       "label": "ドームのやね",
+       "is_correct": true
+      },
+      {
+       "label": "入り口のとびら",
+       "is_correct": false
+      },
+      {
+       "label": "まわりのかべ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フィレンツェの大せいどうには、赤茶色の大きなドームがあるよ。",
+     "image": "/quiz/it/it06-florence.webp"
+    },
+    {
+     "key": "IT06-B-011",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアで水の道の向こうがわへ行きたい。ふねのほかに、歩いてわたるために使えるものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ふねをとめるくい",
+       "is_correct": false
+      },
+      {
+       "label": "家のまど",
+       "is_correct": false
+      },
+      {
+       "label": "かいだんだけ",
+       "is_correct": false
+      },
+      {
+       "label": "はし",
+       "is_correct": true
+      }
+     ],
+     "explanation": "水の道にかかるはしを歩いて、向こうがわへ行けるよ。",
+     "image": "/quiz/it/it06-canal.webp"
+    },
+    {
+     "key": "IT06-B-012",
+     "type": "multiple_choice",
+     "prompt": "マテーラという町には、土地のかたい岩をほって作ったものがある。人はその中を何に使っていた？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水にうくふね",
+       "is_correct": false
+      },
+      {
+       "label": "手でひく車",
+       "is_correct": false
+      },
+      {
+       "label": "すむ家",
+       "is_correct": true
+      },
+      {
+       "label": "かぶるぼうし",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マテーラには、岩をほったところを家にしてきたくらしがあるよ。"
+    },
+    {
+     "key": "IT06-B-013",
+     "type": "multiple_choice",
+     "prompt": "クレモナはバイオリン作りで知られるよ。バイオリンをひくとき、木のゆみでふれるところは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "うらの板",
+       "is_correct": false
+      },
+      {
+       "label": "にぎる所",
+       "is_correct": false
+      },
+      {
+       "label": "もち手の先",
+       "is_correct": false
+      },
+      {
+       "label": "げん",
+       "is_correct": true
+      }
+     ],
+     "explanation": "バイオリンは、ゆみでげんをこすると音が出るよ。"
+    },
+    {
+     "key": "IT06-B-014",
+     "type": "multiple_choice",
+     "prompt": "イタリアのプッチーニが作ったオペラ『ちょうちょうふ人』のお話が始まる、日本の港町は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "はこだて",
+       "is_correct": false
+      },
+      {
+       "label": "神戸",
+       "is_correct": false
+      },
+      {
+       "label": "横はま",
+       "is_correct": false
+      },
+      {
+       "label": "長さき",
+       "is_correct": true
+      }
+     ],
+     "explanation": "『ちょうちょうふ人』の物語の場所は、日本の長さきだよ。"
+    },
+    {
+     "key": "IT06-B-015",
+     "type": "multiple_choice",
+     "prompt": "ポンペイでは、古い町の道が見つかっている。道の表面には、おもに何がならべられた？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "石",
+       "is_correct": true
+      },
+      {
+       "label": "大きな紙",
+       "is_correct": false
+      },
+      {
+       "label": "鉄の板",
+       "is_correct": false
+      },
+      {
+       "label": "木の板",
+       "is_correct": false
+      }
+     ],
+     "explanation": "石をしきつめた道から、昔の町の作り方が分かるよ。"
+    },
+    {
+     "key": "IT06-B-016",
+     "type": "multiple_choice",
+     "prompt": "本の中で、人形のピノッキオがうそをつくと、体のどの部分がのびる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ひざ",
+       "is_correct": false
+      },
+      {
+       "label": "耳",
+       "is_correct": false
+      },
+      {
+       "label": "鼻",
+       "is_correct": true
+      },
+      {
+       "label": "ひじ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピノッキオの鼻がのびる場面が、原作の本にあるよ。"
+    },
+    {
+     "key": "IT06-B-017",
+     "type": "multiple_choice",
+     "prompt": "ミケランジェロの『ダビデぞう』を、横や後ろからも見られるのはなぜ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "紙にかいた絵だから",
+       "is_correct": false
+      },
+      {
+       "label": "石をほって作ったぞうだから",
+       "is_correct": true
+      },
+      {
+       "label": "かべのもようだから",
+       "is_correct": false
+      },
+      {
+       "label": "つくえに広げた地図だから",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『ダビデぞう』は、ぐるりと回って見られるような、立体の作品だよ。"
+    },
+    {
+     "key": "IT06-B-018",
+     "type": "multiple_choice",
+     "prompt": "ローマのナヴォーナ広場へ行くと、ぞうといっしょに水をふき出すものがならんでいる。何がある広場？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "いど",
+       "is_correct": false
+      },
+      {
+       "label": "つりばし",
+       "is_correct": false
+      },
+      {
+       "label": "水車",
+       "is_correct": false
+      },
+      {
+       "label": "ふん水",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ナヴォーナ広場には、石のかざりのついたふん水があるよ。"
+    },
+    {
+     "key": "IT06-B-019",
+     "type": "true_false",
+     "prompt": "ミラノの大せいどうを外から見るよ。やねには細くて先のとがったかざりがたくさん立つ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ミラノの大せいどうは、とがったかざりが空に向かって立っているよ。"
+    },
+    {
+     "key": "IT06-B-020",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアのゴンドラには、船の上に立ってこぐ人がいる。水をおして船を進めるものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "いかり",
+       "is_correct": false
+      },
+      {
+       "label": "はしご",
+       "is_correct": false
+      },
+      {
+       "label": "オール",
+       "is_correct": true
+      },
+      {
+       "label": "ロープ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ゴンドラをこぐ人は、長いオールで水をおして進むよ。"
+    },
+    {
+     "key": "IT06-B-021",
+     "type": "true_false",
+     "prompt": "サン・ジミニャーノでは、れんがや石の高いとうが、町の古い家なみから空へ出ている。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "サン・ジミニャーノには、昔のとうが何本ものこっているよ。"
+    },
+    {
+     "key": "IT06-B-022",
+     "type": "multiple_choice",
+     "prompt": "ミラノのスカラざで、ぶたいの歌とがっきの音をいっしょに聞いたよ。オペラを上えんするスカラざはどんな場所？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "広い市場",
+       "is_correct": false
+      },
+      {
+       "label": "広い運動場",
+       "is_correct": false
+      },
+      {
+       "label": "大きなとしょ館",
+       "is_correct": false
+      },
+      {
+       "label": "大きなげき場",
+       "is_correct": true
+      }
+     ],
+     "explanation": "スカラざは、オペラなどを上えんするミラノのげき場だよ。"
+    },
+    {
+     "key": "IT06-B-023",
+     "type": "multiple_choice",
+     "prompt": "ボッティチェリの絵『春』では、立っている人の足もとに、小さなものがたくさんかかれている。何がかかれている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "いろいろな小石",
+       "is_correct": false
+      },
+      {
+       "label": "いろいろなくだもの",
+       "is_correct": false
+      },
+      {
+       "label": "いろいろな草花",
+       "is_correct": true
+      },
+      {
+       "label": "いろいろな貝がら",
+       "is_correct": false
+      }
+     ],
+     "explanation": "『春』には、人の足もとにさくたくさんの花がかかれているよ。"
+    },
+    {
+     "key": "IT06-B-024",
+     "type": "true_false",
+     "prompt": "フィレンツェのヴェッキオばしの上には、わたるための道と、ふねをとめる場所がならんでいる。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ヴェッキオばしには、人が歩く道と、道にそって店がならんでいるよ。"
+    },
+    {
+     "key": "IT06-B-025",
+     "type": "multiple_choice",
+     "prompt": "『ピノッキオのぼうけん』で、ジェッペットはうわぎを売った。そのお金で、学校へ行く人形に買ったのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "音を出すふえ",
+       "is_correct": false
+      },
+      {
+       "label": "字を学ぶ本",
+       "is_correct": true
+      },
+      {
+       "label": "水を入れるつぼ",
+       "is_correct": false
+      },
+      {
+       "label": "絵を入れるはこ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ジェッペットは、学校へ行く人形に字を学ぶ本を買ったよ。"
+    }
+   ]
+  },
+  {
+   "stage_number": 27,
+   "theme_key": "geography",
+   "theme_name": "自然・動物",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT07-B-001",
+     "type": "multiple_choice",
+     "prompt": "ドロミーティの山の絵を見よう。山の上のほうで目立つのはどんな形？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水にうかぶ小島",
+       "is_correct": false
+      },
+      {
+       "label": "まっ平らなすな地",
+       "is_correct": false
+      },
+      {
+       "label": "横に長いすな山",
+       "is_correct": false
+      },
+      {
+       "label": "空へつき出た岩",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ドロミーティには、空へつき出たような岩山があるよ。",
+     "image": "/quiz/it/it07-dol.webp"
+    },
+    {
+     "key": "IT07-B-002",
+     "type": "multiple_choice",
+     "prompt": "アルプスにすむアイベックス。絵の大人のオスの頭にある、後ろへそったものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "とがった黒いくちばし",
+       "is_correct": false
+      },
+      {
+       "label": "ふさふさした白いしっぽ",
+       "is_correct": false
+      },
+      {
+       "label": "二まいの大きな耳",
+       "is_correct": false
+      },
+      {
+       "label": "二本の長いつの",
+       "is_correct": true
+      }
+     ],
+     "explanation": "アイベックスのオスには、後ろへそった長いつのがあるよ。",
+     "image": "/quiz/it/it07-ibex.webp"
+    },
+    {
+     "key": "IT07-B-003",
+     "type": "multiple_choice",
+     "prompt": "エトナ山の絵で、山の上のほうからあつくとけた岩が出てきたよ。地面の上を流れるこの岩を何という？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "雪どけ水",
+       "is_correct": false
+      },
+      {
+       "label": "よう岩",
+       "is_correct": true
+      },
+      {
+       "label": "すなぼこり",
+       "is_correct": false
+      },
+      {
+       "label": "かれ葉",
+       "is_correct": false
+      }
+     ],
+     "explanation": "火山から出て、地面の上を流れるとけた岩を、よう岩というよ。",
+     "image": "/quiz/it/it07-etna.webp"
+    },
+    {
+     "key": "IT07-B-004",
+     "type": "multiple_choice",
+     "prompt": "カプリ島の「青のどうくつ」の絵を見よう。どうくつの中で、青く光って見えるのは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "空の雲",
+       "is_correct": false
+      },
+      {
+       "label": "岩のてっぺん",
+       "is_correct": false
+      },
+      {
+       "label": "ふねの板",
+       "is_correct": false
+      },
+      {
+       "label": "海の水",
+       "is_correct": true
+      }
+     ],
+     "explanation": "どうくつの海の水は、外から入った光で青く見えるよ。",
+     "image": "/quiz/it/it07-grot.webp"
+    },
+    {
+     "key": "IT07-B-005",
+     "type": "multiple_choice",
+     "prompt": "アマルフィ海岸のレモン畑の絵を見よう。よく育って色づいたレモンは何色？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "き色",
+       "is_correct": true
+      },
+      {
+       "label": "青色",
+       "is_correct": false
+      },
+      {
+       "label": "むらさき色",
+       "is_correct": false
+      },
+      {
+       "label": "しろ色",
+       "is_correct": false
+      }
+     ],
+     "explanation": "よく色づいたレモンは、外がわがき色になるよ。",
+     "image": "/quiz/it/it07-lemon.webp"
+    },
+    {
+     "key": "IT07-B-006",
+     "type": "multiple_choice",
+     "prompt": "水面が広いガルダ湖を、近くの山の上から見おろしたよ。水がたまっているのは、どこ？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "山のてっぺん",
+       "is_correct": false
+      },
+      {
+       "label": "山よりひくい所",
+       "is_correct": true
+      },
+      {
+       "label": "空にかかる雲の上",
+       "is_correct": false
+      },
+      {
+       "label": "山より高い所",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ガルダ湖では、高い山や地面にかこまれたひくい所に水がたまっているよ。"
+    },
+    {
+     "key": "IT07-B-007",
+     "type": "multiple_choice",
+     "prompt": "ローマのテヴェレ川では、水が二手に分かれたあと、また一つになる所がある。その間にある小さな地面は何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "山",
+       "is_correct": false
+      },
+      {
+       "label": "はし",
+       "is_correct": false
+      },
+      {
+       "label": "島",
+       "is_correct": true
+      },
+      {
+       "label": "いけ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "水の流れにかこまれた小さな地面は、川の中の島だよ。"
+    },
+    {
+     "key": "IT07-B-008",
+     "type": "multiple_choice",
+     "prompt": "サルデーニャ島の水べに、絵のような鳥がいる。長い足と首があり、羽がうすいピンク色の鳥は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "カモメ",
+       "is_correct": false
+      },
+      {
+       "label": "フラミンゴ",
+       "is_correct": true
+      },
+      {
+       "label": "コウノトリ",
+       "is_correct": false
+      },
+      {
+       "label": "アオサギ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "フラミンゴは、うすいピンク色の羽と、長い足が目立つよ。",
+     "image": "/quiz/it/it07-flam.webp"
+    },
+    {
+     "key": "IT07-B-009",
+     "type": "multiple_choice",
+     "prompt": "イタリア北部の高いアルプスの山。冬にふって山を白くおおうことがあるものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "花びら",
+       "is_correct": false
+      },
+      {
+       "label": "かれ葉",
+       "is_correct": false
+      },
+      {
+       "label": "雪",
+       "is_correct": true
+      },
+      {
+       "label": "黄すな",
+       "is_correct": false
+      }
+     ],
+     "explanation": "冬の高い山では、雪がつもって白く見えるよ。"
+    },
+    {
+     "key": "IT07-B-010",
+     "type": "multiple_choice",
+     "prompt": "アマルフィ海岸は、山が青い海のすぐ近くまでせまる場所。海べに立つと、りくのほうはどんな形に見える？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "高くなったしゃ面",
+       "is_correct": true
+      },
+      {
+       "label": "平らな広い草地",
+       "is_correct": false
+      },
+      {
+       "label": "水がたまったくぼみ",
+       "is_correct": false
+      },
+      {
+       "label": "長くつづく白いすな地",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アマルフィ海岸では、山のしゃ面が海のすぐそばにあるよ。"
+    },
+    {
+     "key": "IT07-B-011",
+     "type": "multiple_choice",
+     "prompt": "イタリアのアルプスにすむマーモット。山の草地から自分のすへ帰るとき、どこに入る？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水にうかぶ草のす",
+       "is_correct": false
+      },
+      {
+       "label": "高い木の上のす",
+       "is_correct": false
+      },
+      {
+       "label": "地面にほったあな",
+       "is_correct": true
+      },
+      {
+       "label": "がけから下がるす",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マーモットは、地面にあなをほってすを作るよ。"
+    },
+    {
+     "key": "IT07-B-012",
+     "type": "multiple_choice",
+     "prompt": "エトナ山のよう岩が地面に出たあと、さめてかたまると、何になる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水",
+       "is_correct": false
+      },
+      {
+       "label": "雪",
+       "is_correct": false
+      },
+      {
+       "label": "氷",
+       "is_correct": false
+      },
+      {
+       "label": "岩",
+       "is_correct": true
+      }
+     ],
+     "explanation": "とけたよう岩は、さめるとかたい岩になるよ。"
+    },
+    {
+     "key": "IT07-B-013",
+     "type": "multiple_choice",
+     "prompt": "シチリア島のトラーパニでは、海の水をあさい池に入れて日に当てる。水がへっていくと、池に何がのこる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小麦こ",
+       "is_correct": false
+      },
+      {
+       "label": "さとう",
+       "is_correct": false
+      },
+      {
+       "label": "こな雪",
+       "is_correct": false
+      },
+      {
+       "label": "しお",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海の水がへっていくと、海水にとけていたしおがのこるよ。"
+    },
+    {
+     "key": "IT07-B-014",
+     "type": "multiple_choice",
+     "prompt": "アマルフィ海岸のレモンの木。絵では、実とちがうえだに小さな白いものが見える。実ができる前につくものは？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "花",
+       "is_correct": true
+      },
+      {
+       "label": "たね",
+       "is_correct": false
+      },
+      {
+       "label": "葉",
+       "is_correct": false
+      },
+      {
+       "label": "根",
+       "is_correct": false
+      }
+     ],
+     "explanation": "レモンの木では、花がさいた場所に、小さな実ができていくよ。",
+     "image": "/quiz/it/it07-lemon.webp"
+    },
+    {
+     "key": "IT07-B-015",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアで、海の水面がとくに高くなる「アクア・アルタ」。町のひくい場所へ何が入りこむことがある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "火山のはい",
+       "is_correct": false
+      },
+      {
+       "label": "山の雪",
+       "is_correct": false
+      },
+      {
+       "label": "川の石",
+       "is_correct": false
+      },
+      {
+       "label": "海の水",
+       "is_correct": true
+      }
+     ],
+     "explanation": "海の水面が上がると、ひくい道や広場に水が入ることがあるよ。"
+    },
+    {
+     "key": "IT07-B-016",
+     "type": "multiple_choice",
+     "prompt": "北イタリアを流れるポー川に、山から来た小さな川が入っていく。二つの流れは、出会ったところでどうなる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "両方とも上へ流れる",
+       "is_correct": false
+      },
+      {
+       "label": "二つの湖になる",
+       "is_correct": false
+      },
+      {
+       "label": "両方とも止まる",
+       "is_correct": false
+      },
+      {
+       "label": "一つの流れになる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "いくつもの小さな川がポー川に合わさるよ。"
+    },
+    {
+     "key": "IT07-B-017",
+     "type": "multiple_choice",
+     "prompt": "イタリアの海にいるアカウミガメ。おとなのメスが、海から上がって、たまごをうめる場所は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "すなはま",
+       "is_correct": true
+      },
+      {
+       "label": "高い木の上",
+       "is_correct": false
+      },
+      {
+       "label": "海の中の岩",
+       "is_correct": false
+      },
+      {
+       "label": "池の水の上",
+       "is_correct": false
+      }
+     ],
+     "explanation": "アカウミガメは、すなはまのあなにたまごをうむよ。"
+    },
+    {
+     "key": "IT07-B-018",
+     "type": "multiple_choice",
+     "prompt": "イタリアの北がわにあり、フランスやスイスなどにもまたがる山のならびは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "カルパティア山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "アペニン山みゃく",
+       "is_correct": false
+      },
+      {
+       "label": "アルプス山みゃく",
+       "is_correct": true
+      },
+      {
+       "label": "ピレネー山みゃく",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの北には、いくつもの国にまたがるアルプスがあるよ。"
+    },
+    {
+     "key": "IT07-B-019",
+     "type": "multiple_choice",
+     "prompt": "イタリア北部のコモ湖は、北から南へ行くと、二つの細長い部分に分かれる。上から見た形に近いのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "四角いはこのような形",
+       "is_correct": false
+      },
+      {
+       "label": "まるいお皿のような形",
+       "is_correct": false
+      },
+      {
+       "label": "まっすぐなぼうのような形",
+       "is_correct": false
+      },
+      {
+       "label": "木のえだが二つに分かれた形",
+       "is_correct": true
+      }
+     ],
+     "explanation": "コモ湖は、水が細長い二つの部分に分かれた形をしているよ。"
+    },
+    {
+     "key": "IT07-B-020",
+     "type": "true_false",
+     "prompt": "ストロンボリ島は、シチリア島より北の海にある。島にある高い山は火山だ。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ストロンボリ島では、海の上に出たところが火山の島になっているよ。"
+    },
+    {
+     "key": "IT07-B-021",
+     "type": "true_false",
+     "prompt": "アペニンの森などにすむマルシカヒグマは、木の実を一つも食べない。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "マルシカヒグマは、植物や虫など、いろいろなものを食べるよ。"
+    },
+    {
+     "key": "IT07-B-022",
+     "type": "multiple_choice",
+     "prompt": "イタリアの本土は、地中海へ長くつき出している。まわりの多くを海にかこまれ、一方は広いりくとつながる土地を何という？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "島",
+       "is_correct": false
+      },
+      {
+       "label": "湖",
+       "is_correct": false
+      },
+      {
+       "label": "半島",
+       "is_correct": true
+      },
+      {
+       "label": "海きょう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "イタリアの本土の多くは、海へつき出す半島にあるよ。"
+    },
+    {
+     "key": "IT07-B-023",
+     "type": "multiple_choice",
+     "prompt": "フラサッシのどうくつのてんじょうには、つららににた形がある。近くで見ると、氷ではなく何でできている？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "木",
+       "is_correct": false
+      },
+      {
+       "label": "鉄",
+       "is_correct": false
+      },
+      {
+       "label": "石",
+       "is_correct": true
+      },
+      {
+       "label": "土",
+       "is_correct": false
+      }
+     ],
+     "explanation": "どうくつのつららのような形は、水にとけていたものが少しずつたまってできた石だよ。"
+    },
+    {
+     "key": "IT07-B-024",
+     "type": "true_false",
+     "prompt": "イタリアのオリーブ畑を冬に見るよ。オリーブの木は、秋になると葉が全部なくなるという。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "オリーブは、冬もみどりの葉をつけている木だよ。"
+    },
+    {
+     "key": "IT07-B-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアで、地面がゆれるじしんが起きた。高い所から物が落ちることがあるので、家の中でまず守るのは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "まどのガラス",
+       "is_correct": false
+      },
+      {
+       "label": "頭と体",
+       "is_correct": true
+      },
+      {
+       "label": "とだなのしょっき",
+       "is_correct": false
+      },
+      {
+       "label": "ゆかのもよう",
+       "is_correct": false
+      }
+     ],
+     "explanation": "近くのじょうぶなつくえの下などで、頭や体を落ちる物から守ろう。"
+    }
+   ]
+  },
+  {
+   "stage_number": 28,
+   "theme_key": "heritage",
+   "theme_name": "歴史・産業・科学",
+   "is_boss": false,
+   "title_reward": null,
+   "questions": [
+    {
+     "key": "IT08-B-001",
+     "type": "multiple_choice",
+     "prompt": "古代ローマの水道ばしの絵を見よう。町へ水を流した水路は、石のアーチのどのあたりにある？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "アーチの下の地面",
+       "is_correct": false
+      },
+      {
+       "label": "アーチの足もと",
+       "is_correct": false
+      },
+      {
+       "label": "アーチの柱の中",
+       "is_correct": false
+      },
+      {
+       "label": "アーチの上",
+       "is_correct": true
+      }
+     ],
+     "explanation": "石のアーチを作り、その上に水が流れる道を通したよ。",
+     "image": "/quiz/it/it08-aqu.webp"
+    },
+    {
+     "key": "IT08-B-002",
+     "type": "multiple_choice",
+     "prompt": "ローマのはじまりのでんせつ。赤ちゃんのロムルスとレムスに、ちちをあげたといわれる動物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "オオカミ",
+       "is_correct": true
+      },
+      {
+       "label": "クマ",
+       "is_correct": false
+      },
+      {
+       "label": "ヤギ",
+       "is_correct": false
+      },
+      {
+       "label": "ヒツジ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "でんせつでは、オオカミが赤ちゃんの兄弟にちちをあげたよ。"
+    },
+    {
+     "key": "IT08-B-003",
+     "type": "multiple_choice",
+     "prompt": "ガリレオが星を見た道具の絵を見よう。遠くの星をのぞいて見るための道具は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "方いじしん",
+       "is_correct": false
+      },
+      {
+       "label": "すなどけい",
+       "is_correct": false
+      },
+      {
+       "label": "けんびきょう",
+       "is_correct": false
+      },
+      {
+       "label": "ぼうえんきょう",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ガリレオは、遠くがよく見えるぼうえんきょうで空をしらべたよ。",
+     "image": "/quiz/it/it08-tele.webp"
+    },
+    {
+     "key": "IT08-B-004",
+     "type": "multiple_choice",
+     "prompt": "イタリア北部の田んぼを見よう。水を入れた田んぼで育てる作物は何？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "小麦",
+       "is_correct": false
+      },
+      {
+       "label": "とうもろこし",
+       "is_correct": false
+      },
+      {
+       "label": "じゃがいも",
+       "is_correct": false
+      },
+      {
+       "label": "イネ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "イタリア北部にも田んぼがあり、イネを育てて米をとるよ。",
+     "image": "/quiz/it/it08-rice.webp"
+    },
+    {
+     "key": "IT08-B-005",
+     "type": "multiple_choice",
+     "prompt": "ファブリアーノの紙すきの絵では、水にといたせんいを、平たい道具ですくう。何を作っている？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "紙",
+       "is_correct": true
+      },
+      {
+       "label": "うすい鉄板",
+       "is_correct": false
+      },
+      {
+       "label": "れんが",
+       "is_correct": false
+      },
+      {
+       "label": "ガラス",
+       "is_correct": false
+      }
+     ],
+     "explanation": "せんいをうすく広げて、水を切ってかわかすと紙ができるよ。",
+     "image": "/quiz/it/it08-paper.webp"
+    },
+    {
+     "key": "IT08-B-006",
+     "type": "multiple_choice",
+     "prompt": "日本語の名前を、アルファベットで書くよ。日本では、この書き方を何という？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ひらがな",
+       "is_correct": false
+      },
+      {
+       "label": "ローマ字",
+       "is_correct": true
+      },
+      {
+       "label": "かたかな",
+       "is_correct": false
+      },
+      {
+       "label": "漢字",
+       "is_correct": false
+      }
+     ],
+     "explanation": "日本語の音をアルファベットで書くとき、ローマ字とよぶよ。"
+    },
+    {
+     "key": "IT08-B-007",
+     "type": "multiple_choice",
+     "prompt": "ヴォルタが作った道具の絵を見よう。金ぞくの板を重ねて、電気を取り出すための道具は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "はかり",
+       "is_correct": false
+      },
+      {
+       "label": "電池",
+       "is_correct": true
+      },
+      {
+       "label": "温度計",
+       "is_correct": false
+      },
+      {
+       "label": "方いじしん",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ヴォルタが考えた道具は、昔の電池の一つだよ。",
+     "image": "/quiz/it/it08-pile.webp"
+    },
+    {
+     "key": "IT08-B-008",
+     "type": "multiple_choice",
+     "prompt": "ヴェネツィアを出たマルコ・ポーロたち。帰り道で、広い海をわたるときに使った乗り物は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "そり",
+       "is_correct": false
+      },
+      {
+       "label": "二りん車",
+       "is_correct": false
+      },
+      {
+       "label": "船",
+       "is_correct": true
+      },
+      {
+       "label": "馬車",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルコ・ポーロたちは、帰り道で船に乗って海をわたったよ。"
+    },
+    {
+     "key": "IT08-B-009",
+     "type": "multiple_choice",
+     "prompt": "絵のアッピアかい道は、古代ローマの町をつなぐ道だったよ。人や物をのせて進む車を、何が引いた？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "水にうかぶ小さな船",
+       "is_correct": false
+      },
+      {
+       "label": "空にうかぶ気球",
+       "is_correct": false
+      },
+      {
+       "label": "地面を流れる水",
+       "is_correct": false
+      },
+      {
+       "label": "馬などの動物",
+       "is_correct": true
+      }
+     ],
+     "explanation": "古代ローマでは、馬などが車を引いて荷物を運ぶことがあったよ。",
+     "image": "/quiz/it/it08-road.webp"
+    },
+    {
+     "key": "IT08-B-010",
+     "type": "multiple_choice",
+     "prompt": "イタリア北部のノンの谷には、くだものの木がたくさんある。赤やき色の丸い実をつける木は？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "レモン",
+       "is_correct": false
+      },
+      {
+       "label": "リンゴ",
+       "is_correct": true
+      },
+      {
+       "label": "サクランボ",
+       "is_correct": false
+      },
+      {
+       "label": "ブドウ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ノンの谷では、畑でリンゴの木を育てているよ。"
+    },
+    {
+     "key": "IT08-B-011",
+     "type": "multiple_choice",
+     "prompt": "レオナルド・ダ・ヴィンチは、見たことや作りたい道具を、紙に線を引いてのこした。何としてのこる？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "木で作ったかべ",
+       "is_correct": false
+      },
+      {
+       "label": "絵や書きつけ",
+       "is_correct": true
+      },
+      {
+       "label": "石で作ったいす",
+       "is_correct": false
+      },
+      {
+       "label": "糸であんだふくろ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "レオナルドは、紙に絵をかき、思いついたことを書きとめたよ。"
+    },
+    {
+     "key": "IT08-B-012",
+     "type": "multiple_choice",
+     "prompt": "ファエンツァは、土で形を作り、かまでやいた物で知られる町。お皿やつぼなど、どんな物が作られた？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "やき物",
+       "is_correct": true
+      },
+      {
+       "label": "木ぼり",
+       "is_correct": false
+      },
+      {
+       "label": "ぬの",
+       "is_correct": false
+      },
+      {
+       "label": "紙",
+       "is_correct": false
+      }
+     ],
+     "explanation": "土をこねて皿やつぼの形にし、高い温度でやいて作るよ。"
+    },
+    {
+     "key": "IT08-B-013",
+     "type": "true_false",
+     "prompt": "1861年より前、今のイタリアのあたりには、いくつもの国があった。やがて、いくつかがまとまって、イタリア王国という国ができた。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "いくつもの国や土地がまとまり、新しいイタリア王国になったよ。"
+    },
+    {
+     "key": "IT08-B-014",
+     "type": "multiple_choice",
+     "prompt": "ガリレオのじっけんの道具には、かたむいた板と小さな玉がある。板にのせた玉はどう動く？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "坂を上へころがる",
+       "is_correct": false
+      },
+      {
+       "label": "坂の下を地面にもぐる",
+       "is_correct": false
+      },
+      {
+       "label": "坂の上を真上にとぶ",
+       "is_correct": false
+      },
+      {
+       "label": "坂を下へころがる",
+       "is_correct": true
+      }
+     ],
+     "explanation": "玉は、板の高いほうから、ひくいほうへころがるよ。"
+    },
+    {
+     "key": "IT08-B-015",
+     "type": "multiple_choice",
+     "prompt": "ローマのはじまりのでんせつに出るロムルスとレムスは、同じお母さんから一度に生まれた兄弟だよ。こんな兄弟を何という？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "年のはなれた兄弟",
+       "is_correct": false
+      },
+      {
+       "label": "ふたごの兄弟",
+       "is_correct": true
+      },
+      {
+       "label": "おじいさんとまご",
+       "is_correct": false
+      },
+      {
+       "label": "父と子",
+       "is_correct": false
+      }
+     ],
+     "explanation": "でんせつでは、ロムルスとレムスはふたごだよ。"
+    },
+    {
+     "key": "IT08-B-016",
+     "type": "true_false",
+     "prompt": "マルコーニは、はなれた場所に合図をとどけるじっけんをした。送る場所と受け取る場所の間に、長い線をつながずに合図を送った。",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": true
+      },
+      {
+       "label": "まちがい",
+       "is_correct": false
+      }
+     ],
+     "explanation": "マルコーニは、はなれた場所へ線をつながずに合図を送ったよ。"
+    },
+    {
+     "key": "IT08-B-017",
+     "type": "multiple_choice",
+     "prompt": "レオナルド・ダ・ヴィンチは、空をとぶしくみを考えた。空をとぶときのつばさの動きを、何を見てしらべた？",
+     "grade": 1,
+     "choices": [
+      {
+       "label": "ウサギ",
+       "is_correct": false
+      },
+      {
+       "label": "鳥",
+       "is_correct": true
+      },
+      {
+       "label": "魚",
+       "is_correct": false
+      },
+      {
+       "label": "木の実",
+       "is_correct": false
+      }
+     ],
+     "explanation": "レオナルドは、鳥のつばさの動きなどを絵や文にのこしたよ。"
+    },
+    {
+     "key": "IT08-B-018",
+     "type": "multiple_choice",
+     "prompt": "ピエモンテ州の畑では、ひくい場所につるを何本もならべている。つるに実がふさになってできる作物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "リンゴ",
+       "is_correct": false
+      },
+      {
+       "label": "ナシ",
+       "is_correct": false
+      },
+      {
+       "label": "ブドウ",
+       "is_correct": true
+      },
+      {
+       "label": "モモ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ピエモンテ州では、おかのしゃ面などでブドウを育てるよ。"
+    },
+    {
+     "key": "IT08-B-019",
+     "type": "multiple_choice",
+     "prompt": "イタリアのビエッラの工場では、ヒツジの毛などを使って、やわらかい物を作る。おもに作る物の組み合わせは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "くぎやはり金",
+       "is_correct": false
+      },
+      {
+       "label": "お皿やつぼ",
+       "is_correct": false
+      },
+      {
+       "label": "糸やぬの",
+       "is_correct": true
+      },
+      {
+       "label": "紙やえのぐ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ビエッラでは、毛を糸にし、糸を使ってぬのを作っているよ。"
+    },
+    {
+     "key": "IT08-B-020",
+     "type": "true_false",
+     "prompt": "ガリレオは、ぼうえんきょうで月を見た。ガリレオの記ろくでは、月の表面はどこもなめらかだった。",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ただしい",
+       "is_correct": false
+      },
+      {
+       "label": "まちがい",
+       "is_correct": true
+      }
+     ],
+     "explanation": "ガリレオは、月には山やくぼみがあると考えたよ。"
+    },
+    {
+     "key": "IT08-B-021",
+     "type": "multiple_choice",
+     "prompt": "はせくらつねながたちは、日本から外国へ行くとき、大きな海をわたった。日本を出たときに乗ったものは？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "汽車",
+       "is_correct": false
+      },
+      {
+       "label": "大きな船",
+       "is_correct": true
+      },
+      {
+       "label": "自動車",
+       "is_correct": false
+      },
+      {
+       "label": "気球",
+       "is_correct": false
+      }
+     ],
+     "explanation": "はせくらつねながたちは、海を大きな船でわたったよ。"
+    },
+    {
+     "key": "IT08-B-022",
+     "type": "multiple_choice",
+     "prompt": "昔のイタリアで、絵をかく人や、ぞうを作る人がかつやくした「ルネサンス」。とくにさかえた、アルノ川ぞいの町は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "トリノ",
+       "is_correct": false
+      },
+      {
+       "label": "ナポリ",
+       "is_correct": false
+      },
+      {
+       "label": "ミラノ",
+       "is_correct": false
+      },
+      {
+       "label": "フィレンツェ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "フィレンツェは、ルネサンスの美じゅつがさかえた町だよ。"
+    },
+    {
+     "key": "IT08-B-023",
+     "type": "multiple_choice",
+     "prompt": "電池に書かれることがある「ボルト」という名は、電池を作った人の名前から来ている。その人は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "ガリレオ",
+       "is_correct": false
+      },
+      {
+       "label": "マルコーニ",
+       "is_correct": false
+      },
+      {
+       "label": "トリチェリ",
+       "is_correct": false
+      },
+      {
+       "label": "ヴォルタ",
+       "is_correct": true
+      }
+     ],
+     "explanation": "電あつのたんいであるボルトは、ヴォルタの名前にちなんでいるよ。"
+    },
+    {
+     "key": "IT08-B-024",
+     "type": "multiple_choice",
+     "prompt": "古代ローマの数字を、今も時計などで見かける。たての線を一本書く「Ⅰ」は、数のいくつを表す？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "一つ",
+       "is_correct": true
+      },
+      {
+       "label": "三つ",
+       "is_correct": false
+      },
+      {
+       "label": "二つ",
+       "is_correct": false
+      },
+      {
+       "label": "五つ",
+       "is_correct": false
+      }
+     ],
+     "explanation": "ローマ数字の「Ⅰ」は、数の一を表すよ。"
+    },
+    {
+     "key": "IT08-B-025",
+     "type": "multiple_choice",
+     "prompt": "イタリアのモデナのまわりは、乗り物づくりで知られる。道路を速く走るために作る乗り物は？",
+     "grade": 2,
+     "choices": [
+      {
+       "label": "スポーツカー",
+       "is_correct": true
+      },
+      {
+       "label": "旅客列車",
+       "is_correct": false
+      },
+      {
+       "label": "気球",
+       "is_correct": false
+      },
+      {
+       "label": "モーターボート",
+       "is_correct": false
+      }
+     ],
+     "explanation": "モデナのまわりには、スポーツカーを作るところがあるよ。"
+    }
+   ]
+  }
+ ]
+}
