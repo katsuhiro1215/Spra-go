@@ -74,6 +74,30 @@ return [
                 ['key' => 'mont_saint_michel', 'name' => 'モン・サン=ミッシェル', 'condition' => 'boss'],
             ],
         ],
+        [
+            'key' => 'it',
+            'name' => 'イタリア',
+            'country_code' => 'it',
+            'flag' => 'it',
+            'transport' => 'plane',
+            'greeting' => ['text' => 'Benvenuto!', 'reading' => 'ベンヴェヌート'],
+            'souvenirs' => [
+                ['key' => 'pisa_tower', 'name' => 'ピサの斜塔の置物', 'condition' => 'stage'],
+                ['key' => 'colosseum', 'name' => 'コロッセオ', 'condition' => 'boss'],
+            ],
+        ],
+        [
+            'key' => 'es',
+            'name' => 'スペイン',
+            'country_code' => 'es',
+            'flag' => 'es',
+            'transport' => 'plane',
+            'greeting' => ['text' => '¡Bienvenido!', 'reading' => 'ビエンベニード'],
+            'souvenirs' => [
+                ['key' => 'flamenco_dress', 'name' => 'フラメンコのドレス', 'condition' => 'stage'],
+                ['key' => 'sagrada_familia', 'name' => 'サグラダ・ファミリア', 'condition' => 'boss'],
+            ],
+        ],
     ],
 
 ];

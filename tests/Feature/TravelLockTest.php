@@ -112,10 +112,10 @@ it('チケットが0のままなら ticket_earned は false(着いた国がも�
     $this->postJson("/api/stages/{$boss->id}/complete", ['score' => 1])->assertOk()->assertJsonPath('ticket_earned', false);
 });
 
-it('5か国ぜんぶ着いたあとは、ボスを倒しても ticket_earned は false', function () {
+it('7か国ぜんぶ着いたあとは、ボスを倒しても ticket_earned は false', function () {
     $profile = createActiveProfile();
     $boss = beginnerStage(createTravelCountry('jp', '日本'), true);
-    foreach (['id', 'kr', 'us', 'gb', 'fr'] as $key) {
+    foreach (['id', 'kr', 'us', 'gb', 'fr', 'it', 'es'] as $key) {
         landIn($profile, $key);
     }
 

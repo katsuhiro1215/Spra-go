@@ -20,13 +20,13 @@ function arriveAt(UserProfile $profile, string $key): void
     $profile->trips()->create(['destination' => $key, 'arrived_at' => now()]);
 }
 
-it('行き先が5つ設定の順に返り、はじめはどれもまだの国で、チケットは0', function () {
+it('行き先が7つ設定の順に返り、はじめはどれもまだの国で、チケットは0', function () {
     createActiveProfile();
 
     $response = $this->getJson('/api/travel')->assertOk();
 
     $destinations = collect($response->json('destinations'));
-    expect($destinations->pluck('key')->all())->toBe(['id', 'kr', 'us', 'gb', 'fr']);
+    expect($destinations->pluck('key')->all())->toBe(['id', 'kr', 'us', 'gb', 'fr', 'it', 'es']);
     expect($destinations->pluck('state')->unique()->all())->toBe(['unvisited']);
     expect($destinations->pluck('can_depart')->unique()->all())->toBe([false]);
     $response->assertJsonPath('level', 1)
@@ -36,12 +36,12 @@ it('行き先が5つ設定の順に返り、はじめはどれもまだの国で
         ->assertJsonMissingPath('destinations.0.min_level');
 });
 
-it('乗り物は、韓国・インドネシアが船、アメリカ・イギリス・フランスが飛行機', function () {
+it('乗り物は、韓国・インドネシアが船、アメリカ・イギリス・フランス・イタリア・スペインが飛行機', function () {
     createActiveProfile();
 
     $destinations = collect($this->getJson('/api/travel')->assertOk()->json('destinations'))->pluck('transport', 'key');
 
-    expect($destinations->all())->toBe(['id' => 'ship', 'kr' => 'ship', 'us' => 'plane', 'gb' => 'plane', 'fr' => 'plane']);
+    expect($destinations->all())->toBe(['id' => 'ship', 'kr' => 'ship', 'us' => 'plane', 'gb' => 'plane', 'fr' => 'plane', 'it' => 'plane', 'es' => 'plane']);
 });
 
 it('日本の初級のボスを倒すとチケットが1枚になり、どのまだの国へも行ける', function () {
@@ -105,11 +105,11 @@ it('チケットは0より少なくならない(着いた国がもらった数�
     $this->getJson('/api/travel')->assertOk()->assertJsonPath('tickets', 0);
 });
 
-it('5か国ぜんぶ着いたら、チケットは0', function () {
+it('7か国ぜんぶ着いたら、チケットは0', function () {
     $profile = createActiveProfile();
     $japan = createTravelCountry('jp', '日本');
     clearCountryStage($profile, $japan, '初級', true);
-    foreach (['id', 'kr', 'us', 'gb', 'fr'] as $key) {
+    foreach (['id', 'kr', 'us', 'gb', 'fr', 'it', 'es'] as $key) {
         $country = createTravelCountry($key, $key);
         arriveAt($profile, $key);
         clearCountryStage($profile, $country, '初級', true);
