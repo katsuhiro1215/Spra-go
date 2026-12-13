@@ -20,15 +20,17 @@ class GameRollout
         'puzzle-space' => CatchGame::PUZZLE_SPACE_GAME,
     ];
 
-    /** スプララン・スプラスイムは、ほかのミニゲーム(クイズ)と作りが違うので、PATHS(キャッチと同じ道を登録する一覧)には入れない */
+    /** スプララン・スプラスイム・サンタ便は、ほかのミニゲーム(クイズ)と作りが違うので、PATHS(キャッチと同じ道を登録する一覧)には入れない */
     public const RUN_PATH = 'spru-run';
 
     public const SWIM_PATH = 'spru-swim';
 
+    public const SANTA_PATH = 'spru-santa';
+
     /** @return array<string, string> PATHS + スプララン + スプラスイム */
     public static function allPaths(): array
     {
-        return self::PATHS + [self::RUN_PATH => RunGame::GAME, self::SWIM_PATH => SwimGame::GAME];
+        return self::PATHS + [self::RUN_PATH => RunGame::GAME, self::SWIM_PATH => SwimGame::GAME, self::SANTA_PATH => SantaGame::GAME];
     }
 
     /**
@@ -56,7 +58,7 @@ class GameRollout
     {
         $today ??= Garden::today();
         // スプララン・スプラスイムは、今週のゲーム(1.5倍)の順番に入れない
-        $available = array_values(array_diff(self::available($today), [RunGame::GAME, SwimGame::GAME]));
+        $available = array_values(array_diff(self::available($today), [RunGame::GAME, SwimGame::GAME, SantaGame::GAME]));
 
         $seasonal = array_values(array_filter($available, fn (string $game) => self::catalog($game)['season'] !== null));
         if ($seasonal !== []) {

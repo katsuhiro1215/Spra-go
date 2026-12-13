@@ -32,6 +32,7 @@ class ProfileGamePlay extends Model
         'coin_value',
         'coins_earned',
         'swim_seed',
+        'santa_seed',
     ];
 
     protected function casts(): array
@@ -56,6 +57,7 @@ class ProfileGamePlay extends Model
             'coin_value' => 'integer',
             'coins_earned' => 'integer',
             'swim_seed' => 'integer',
+            'santa_seed' => 'integer',
         ];
     }
 

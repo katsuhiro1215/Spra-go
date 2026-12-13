@@ -33,6 +33,12 @@ export const MINI_GAMES = [
     href: "/games/spru-swim",
   },
   {
+    key: "spru-santa",
+    title: "スプラのサンタ便",
+    description: "ソリですべって、プレゼントをとどけよう！ クリスマスだけ",
+    href: "/games/spru-santa",
+  },
+  {
     key: "puzzle-flag",
     title: "スライドパズル（こっき）",
     description: "バラバラの国旗を、スライドして完成させよう！",
