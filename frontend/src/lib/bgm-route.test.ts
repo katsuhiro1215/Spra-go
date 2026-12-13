@@ -29,6 +29,7 @@ describe("bgmForPath: 画面ごとに、どのBGMを鳴らすか", () => {
 
   it("スプラスイムは、専用の曲(ミニゲームの共通曲ではない)", () => {
     expect(bgmForPath("/games/spru-swim")).toBe("swim");
+    expect(bgmForPath("/games/spru-santa")).toBe("santaStart");
   });
 
   it("ログイン・登録・Owner/Adminなどは、BGMなし(鳴っていたら止める)", () => {

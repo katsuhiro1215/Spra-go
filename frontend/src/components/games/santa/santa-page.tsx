@@ -1,10 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 import { AutoFurigana } from "@/components/app/auto-furigana";
 import { Button as AppButton } from "@/components/app/button";
+import { useSound } from "@/components/app/sound-provider";
 
 import { currentScore, deliveredCount, TARGET_COUNT, type SantaState } from "./santa-engine";
 import { SANTA_HINT, SantaGame } from "./santa-game";
@@ -19,6 +20,12 @@ export function SantaPageView() {
   const router = useRouter();
   const [phase, setPhase] = useState<Phase>({ kind: "ready" });
   const [best, setBest] = useState<number | null>(null);
+  const { playBgm } = useSound();
+
+  // 曲: はじめの画面 → 遊んでいる間 → 結果の画面。画面を出るときは、次の画面の曲に BgmRouter が切り替える
+  useEffect(() => {
+    playBgm(phase.kind === "playing" ? "santaPlay" : phase.kind === "result" ? "santaGoal" : "santaStart");
+  }, [phase.kind, playBgm]);
 
   if (phase.kind === "playing") {
     return (
