@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 
 import { LegalLinks } from "@/components/legal/legal-links";
 
@@ -9,6 +12,7 @@ import { AutoFurigana } from "@/components/app/auto-furigana";
 import { LogoMark } from "@/components/app/logo-mark";
 import { SkyPage } from "@/components/app/sky-page";
 import { SPRU_ICONS, STAMP_IMAGES, type StampKey } from "@/components/spru/spru-assets";
+import { seasonGreeting } from "@/components/world/season-greeting";
 
 const SAMPLE_COUNTRIES: { code: StampKey; name: string }[] = [
   { code: "jp", name: "日本" },
@@ -23,13 +27,16 @@ const SAMPLE_COUNTRIES: { code: StampKey; name: string }[] = [
  * 中央にアプリ名と入口ボタン・下部に規約リンク。背景はOwner用意の壁紙(旅立つスプラ)
  */
 export function GuestLanding() {
+  // クリスマスの期間(seasonGreeting と同じ 12/1〜12/25。端末の日付)だけ、夜空の壁紙にする
+  const [christmas] = useState(() => seasonGreeting(new Date())?.costume === "christmas");
+
   return (
     <SkyPage className="items-center">
       {/* スマホの縦長比率で作った壁紙なので、PCなど横長の画面では幅480pxのカードに収め、
           両脇は(写真を引き伸ばさず)SkyPageの空色グラデーションのまま見せる */}
       <div
         className="relative flex w-full max-w-[480px] flex-1 flex-col items-center overflow-hidden px-5 pt-5 pb-8 bg-cover bg-top bg-no-repeat"
-        style={{ backgroundImage: "url(/landing/guest-bg.webp)" }}
+        style={{ backgroundImage: `url(/landing/${christmas ? "guest-bg-christmas" : "guest-bg"}.webp)` }}
       >
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 z-0 h-36 bg-gradient-to-b from-black/35 to-transparent" />
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-64 bg-gradient-to-t from-black/50 to-transparent" />
