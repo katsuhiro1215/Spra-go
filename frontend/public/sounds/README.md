@@ -20,3 +20,5 @@
 | (なし) | beep3.mp3 | (未使用) |
 
 BGM(bgm-*.mp3)は Suno で制作したもの。
+
+| santaStart / santaPlay / santaGoal | bgm-santa-start.mp3 / bgm-santa-play.mp3 / bgm-santa-goal.mp3 | サンタ便のBGM(はじめの画面・遊んでいる間・結果の画面。Sunoで制作、-16 LUFSにそろえた) |

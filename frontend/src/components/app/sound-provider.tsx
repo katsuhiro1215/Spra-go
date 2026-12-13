@@ -57,6 +57,9 @@ const BGM_FILES: Record<BgmKey, string> = {
   minigame: "/sounds/bgm-minigame.mp3",
   swim: "/sounds/bgm-swim.mp3",
   space: "/sounds/bgm-space.mp3",
+  santaStart: "/sounds/bgm-santa-start.mp3",
+  santaPlay: "/sounds/bgm-santa-play.mp3",
+  santaGoal: "/sounds/bgm-santa-goal.mp3",
 };
 
 const BGM_VOLUME = 0.35;
