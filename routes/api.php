@@ -72,6 +72,7 @@ use App\Support\RunSeedShop;
 use App\Support\SpaceCards;
 use App\Support\SpaceMap;
 use App\Support\StageDraw;
+use App\Support\SantaGame;
 use App\Support\SwimCoinShop;
 use App\Support\SwimGame;
 use App\Support\Tane\DashboardSummary;
@@ -2171,6 +2172,54 @@ Route::middleware(['auth:sanctum', EnsureGameAvailable::class.':'.SwimGame::GAME
             $locked = ProfileGamePlay::query()->whereKey($play->id)->lockForUpdate()->firstOrFail();
 
             return SwimGame::finish($locked, $data['distance_m'], $data['coin_value']);
+        });
+    })->name('plays.finish');
+});
+
+// ミニゲーム「スプラのサンタ便」(docs/design/2026-12-05-spru-santa-design.md)。練習はサーバーを使わない。本番だけ。ごほうびはランのタネ
+Route::middleware(['auth:sanctum', EnsureGameAvailable::class.':'.SantaGame::GAME])->prefix('games/spru-santa')->name('games.spru-santa.')->group(function () {
+    Route::get('/', fn (Request $request) => SantaGame::summary(ActiveProfile::require($request)))->name('show');
+
+    Route::get('/ranking', function (Request $request) {
+        $profile = ActiveProfile::require($request);
+        $data = $request->validate([
+            'scope' => ['required', 'in:family,public'],
+            'difficulty' => ['required', 'string', Rule::in([config('games.spru_santa.difficulty')])],
+            'period' => ['required', 'in:week,all'],
+        ]);
+        abort_if($data['scope'] === 'public' && $data['period'] === 'all', 422, 'みんなのランキングは、今週だけです。');
+        abort_if($data['scope'] === 'public' && ! UserSchema::query()->whereKey($profile->user_schema_id)->value('ranking_public'), 403, 'みんなのランキングは、おうちの人がオンにすると見られます。');
+
+        return Ranking::board($profile, SantaGame::GAME, $data['difficulty'], $data['scope'], $data['period']);
+    })->name('ranking');
+
+    Route::post('/plays', function (Request $request) {
+        $profile = ActiveProfile::require($request);
+
+        return DB::transaction(function () use ($profile) {
+            // 同時に始めても、回数をこえないよう、プロフィールの行を握る
+            UserProfile::query()->whereKey($profile->id)->lockForUpdate()->firstOrFail();
+
+            return SantaGame::start($profile);
+        });
+    })->name('plays.store');
+
+    Route::post('/plays/{play}/abandon', function (Request $request, ProfileGamePlay $play) {
+        $profile = ActiveProfile::require($request);
+        abort_unless($play->user_profile_id === $profile->id && $play->game === SantaGame::GAME, 404);
+
+        return SantaGame::abandon($play);
+    })->name('plays.abandon');
+
+    Route::post('/plays/{play}/finish', function (Request $request, ProfileGamePlay $play) {
+        $profile = ActiveProfile::require($request);
+        abort_unless($play->user_profile_id === $profile->id && $play->game === SantaGame::GAME, 404);
+        $data = $request->validate(['score' => ['required', 'integer', 'min:0'], 'delivered' => ['required', 'integer', 'between:0,'.config('games.spru_santa.course.target_count')]]);
+
+        return DB::transaction(function () use ($play, $data) {
+            $locked = ProfileGamePlay::query()->whereKey($play->id)->lockForUpdate()->firstOrFail();
+
+            return SantaGame::finish($locked, $data['score'], $data['delivered']);
         });
     })->name('plays.finish');
 });

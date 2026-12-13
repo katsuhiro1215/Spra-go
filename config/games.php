@@ -199,6 +199,34 @@ return [
         'px_per_m' => 40,
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | スプラのサンタ便(期間限定)
+    |--------------------------------------------------------------------------
+    |
+    | docs/design/2026-12-05-spru-santa-design.md。練習はサーバーに送らない。本番は1日 daily_real_plays 回、
+    | ごほうびはランのタネ(タネ交換所のクリスマスのきせかえにつながる)。公開するときに released_on / ends_on を決める。
+    | course と score は、santa-engine.ts の定数と同じ値にする(サーバーで「出せる点数・かかる時間」を確かめるため)。
+    |
+    */
+
+    'spru_santa' => [
+        // 公開するとき、.env の SPRU_SANTA_RELEASED_ON / SPRU_SANTA_ENDS_ON に日付を書く(それまでは出ない)
+        'catalog' => ['released_on' => env('SPRU_SANTA_RELEASED_ON', '2099-01-01'), 'ends_on' => env('SPRU_SANTA_ENDS_ON'), 'season' => null],
+        'difficulty' => 'ふつう',
+        'daily_real_plays' => 2,
+        'first_play_bonus' => 50,
+        // 点数100点につきタネ6個。ほぼ満点(約5000点)で、1回最大300個
+        'seeds_per_100_points' => 6,
+        'max_seeds_per_play' => 300,
+        'abandon_free_ms' => 10000,
+        'unfinished_expire_ms' => 600000,
+        // santa-engine.ts: TARGET_COUNT・FIRST_TARGET_Z・TARGET_GAP・SPEED_MAX・MAX_OBSTACLES
+        'course' => ['target_count' => 24, 'first_target_z' => 70, 'target_gap' => 45, 'speed_max' => 25, 'max_obstacles' => 70],
+        // santa-engine.ts: POINTS・MULT_STEP・MULT_MAX
+        'score' => ['perfect' => 100, 'dodge' => 10, 'tree' => 200, 'mult_step' => 0.1, 'mult_max' => 2.0],
+    ],
+
     'rollout' => [
         'new_days' => 14,
         'daily_rewarded_total' => 6,

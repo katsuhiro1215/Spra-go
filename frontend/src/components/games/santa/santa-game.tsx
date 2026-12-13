@@ -8,6 +8,7 @@ import { useSound } from "@/components/app/sound-provider";
 import { prefersReducedMotion } from "@/lib/motion";
 
 import { createSanta, currentScore, deliveredCount, FINISH_Z, GOOD_R, guideTarget, setSteer, TARGET_COUNT, throwPresent, tick, type SantaState } from "./santa-engine";
+import { quitMessage } from "../swim/swim-flow";
 import type { SantaScene } from "./santa-scene";
 
 const COUNTDOWN_FROM = 3;
@@ -43,7 +44,7 @@ export function SantaGame({
   const pausedRef = useRef(true);
   const finishedRef = useRef(false);
   const startedAt = useRef(0);
-  const quitSince = useRef(0);
+  const [quitSince, setQuitSince] = useState(0);
   const popupKey = useRef(0);
   const popupTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -91,9 +92,10 @@ export function SantaGame({
     return () => clearTimeout(timer);
   }, [ready, countdown]);
 
+  // サーバーの時計は「本番を始めた」ときから動くので、読み込み・カウントダウンも含めて、この画面を開いた時点から数える
   useEffect(() => {
-    if (ready && countdown === 0 && startedAt.current === 0) startedAt.current = Date.now();
-  }, [ready, countdown]);
+    startedAt.current = Date.now();
+  }, []);
 
   // 毎コマ
   useEffect(() => {
@@ -212,7 +214,7 @@ export function SantaGame({
                 variant="default"
                 size="sm"
                 onClick={() => {
-                  quitSince.current = startedAt.current ? Date.now() - startedAt.current : 0;
+                  setQuitSince(Date.now() - startedAt.current);
                   setConfirmQuit(true);
                 }}
               >
@@ -306,7 +308,7 @@ export function SantaGame({
             <p className="text-lg font-black">
               <AutoFurigana text="この端末では、3Dが動かなかったよ" />
             </p>
-            <AppButton variant="default" onClick={() => onQuit(stateRef.current, 0)}>
+            <AppButton variant="default" onClick={() => onQuit(stateRef.current, Date.now() - startedAt.current)}>
               もどる
             </AppButton>
           </div>
@@ -342,10 +344,10 @@ export function SantaGame({
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[rgba(10,12,30,0.5)] px-6" onPointerDown={(e) => e.stopPropagation()}>
           <div role="dialog" aria-modal="true" aria-labelledby="santa-quit-title" className="flex w-full max-w-[320px] flex-col items-center gap-4 rounded-3xl bg-[#fffaf0] p-6 text-center text-[#3b3226]">
             <p id="santa-quit-title" className="text-base font-black">
-              <AutoFurigana text={mode === "practice" ? "やめる？練習だから、記録は残らないよ" : "やめる？ここまでの記録で終わるよ"} />
+              <AutoFurigana text={quitMessage(mode, quitSince)} />
             </p>
             <div className="grid w-full grid-cols-2 gap-3">
-              <AppButton variant="default" onClick={() => onQuit(stateRef.current, quitSince.current)}>
+              <AppButton variant="default" onClick={() => onQuit(stateRef.current, quitSince)}>
                 やめる
               </AppButton>
               <AppButton variant="primary" onClick={() => setConfirmQuit(false)}>
