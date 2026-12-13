@@ -224,7 +224,7 @@ export function SantaPageView() {
               ランキング
             </AppButton>
           </Link>
-          <Link href="/run-seed-shop" className="contents">
+          <Link href="/games/spru-run/shop" className="contents">
             <AppButton variant="default" className="h-12">
               タネ交換所
             </AppButton>
