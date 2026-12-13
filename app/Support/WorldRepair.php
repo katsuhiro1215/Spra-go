@@ -62,6 +62,33 @@ class WorldRepair
     }
 
     /**
+     * 引いた水が、今は目印・もとの道・海・雲のマス、または自分の道のマスにかかっているものを消す(道と同じ。重なったときは道を残す)
+     *
+     * @return array<int, list<array{0: int, 1: int}>> プロフィールの番号 => 消した(消す)水のマス
+     */
+    public static function waters(bool $dryRun = false): array
+    {
+        $result = [];
+
+        UserProfile::query()->whereHas('waters')->orderBy('id')->each(function (UserProfile $profile) use ($dryRun, &$result) {
+            $roads = collect(WorldRoads::tiles($profile))->mapWithKeys(fn (array $t) => ["{$t[0]},{$t[1]}" => true]);
+            $bad = $profile->waters()->orderBy('id')->get()->filter(
+                fn ($water) => ! WorldLand::inBounds($water->x, $water->y) || ! WorldLand::isOpen($water->x, $water->y, $profile->level)
+                    || WorldLand::isBlocked($water->x, $water->y) || $roads->has("{$water->x},{$water->y}"),
+            );
+            if ($bad->isEmpty()) {
+                return;
+            }
+            if (! $dryRun) {
+                $profile->waters()->whereIn('id', $bad->pluck('id'))->delete();
+            }
+            $result[$profile->id] = $bad->map(fn ($water) => [$water->x, $water->y])->values()->all();
+        });
+
+        return $result;
+    }
+
+    /**
      * その子の町で、今の決まりでは置けない物の番号(置いた順に調べ、先に置いた物のマスを使う物は戻す)
      *
      * @return list<int>

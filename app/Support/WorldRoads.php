@@ -32,7 +32,9 @@ class WorldRoads
     public static function apply(UserProfile $active, array $add, array $remove): array
     {
         return DB::transaction(function () use ($active, $add, $remove) {
-            // 同時に引いても数・重なりが崩れないよう、プロフィールをロックしてから調べる
+            // 同時に引いても数・重なりが崩れないよう、プロフィールをロックしてから調べる。
+            // 道と水の両方が同じマスに入らないのは、書く側が必ず「このロック → もう一方の集合を読む」の順だから成り立つ。
+            // ロックの前に、道・水を読まないこと(順番を変えると、同時の書き込みですり抜ける)
             $profile = UserProfile::query()->whereKey($active->id)->lockForUpdate()->firstOrFail();
             $key = fn (array $t) => "{$t[0]},{$t[1]}";
             $existing = collect(self::tiles($profile))->mapWithKeys(fn (array $t) => [$key($t) => $t]);
@@ -44,11 +46,13 @@ class WorldRoads
             }
 
             $occupied = WorldPlacement::occupied($profile, 0);
+            $waterSet = collect(WorldWater::tiles($profile))->mapWithKeys(fn (array $t) => [$key($t) => true]);
             foreach ($adding as $k => $t) {
                 [$x, $y] = $t;
                 abort_unless(WorldLand::inBounds($x, $y), 422, 'そこには、道をひけないよ。');
                 abort_unless(WorldLand::isOpen($x, $y, $profile->level), 422, 'まだ雲に隠れているよ。');
                 abort_if(WorldLand::isBlocked($x, $y), 422, 'そこには、道をひけないよ。');
+                abort_if($waterSet->has($k), 422, 'そこには、あなたの引いた水があるよ。');
                 abort_if($existing->has($k) || $removing->has($k), 422, 'そこには、もう道があるよ。');
                 abort_if(isset($occupied[$k]), 422, 'アイテムがあるところには、道をひけないよ。');
             }

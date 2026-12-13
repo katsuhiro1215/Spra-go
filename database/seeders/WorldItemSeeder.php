@@ -61,7 +61,7 @@ class WorldItemSeeder extends Seeder
             ['name' => '若い木', 'price' => 15, 'min_level' => 1, 'asset_key' => 'young_tree'],
             ['name' => '道ばたの花', 'price' => 15, 'min_level' => 1, 'asset_key' => 'pathside_flowers'],
             ['name' => '道ばたの石', 'price' => 15, 'min_level' => 2, 'asset_key' => 'pathside_stone'],
-            ['name' => '小川', 'price' => 40, 'min_level' => 3, 'asset_key' => 'stream'],
+            ['name' => '小川', 'price' => 40, 'min_level' => 3, 'asset_key' => 'stream', 'retired' => true],
             ['name' => '菜園', 'price' => 35, 'min_level' => 3, 'asset_key' => 'vegetable_bed'],
             ['name' => '広葉樹', 'price' => 60, 'min_level' => 4, 'asset_key' => 'broadleaf_tree'],
             ['name' => 'わき水の泉', 'price' => 60, 'min_level' => 5, 'asset_key' => 'spring'],
@@ -156,8 +156,8 @@ class WorldItemSeeder extends Seeder
             ['name' => 'ひつじ', 'price' => 45, 'min_level' => 4, 'asset_key' => 'sheep'],
             ['name' => '小鳥の巣箱', 'price' => 40, 'min_level' => 3, 'asset_key' => 'birdhouse'],
             ['name' => 'ミツバチの巣箱', 'price' => 50, 'min_level' => 4, 'asset_key' => 'beehive'],
-            ['name' => '小川の曲がり', 'price' => 50, 'min_level' => 5, 'asset_key' => 'stream_curve'],
-            ['name' => '小川の池', 'price' => 60, 'min_level' => 6, 'asset_key' => 'stream_pool'],
+            ['name' => '小川の曲がり', 'price' => 50, 'min_level' => 5, 'asset_key' => 'stream_curve', 'retired' => true],
+            ['name' => '小川の池', 'price' => 60, 'min_level' => 6, 'asset_key' => 'stream_pool', 'retired' => true],
             // 町の乗り物(2026-10-13)。2×2は大きな乗り物
             ['name' => '赤い車', 'price' => 90, 'min_level' => 6, 'asset_key' => 'car_red'],
             ['name' => 'タクシー', 'price' => 110, 'min_level' => 7, 'asset_key' => 'taxi'],
@@ -181,7 +181,8 @@ class WorldItemSeeder extends Seeder
                     'price' => ShopPricing::scaled($item['price']),
                     'currency' => 'point',
                     'min_level' => $item['min_level'],
-                    'meta' => ['asset_key' => $item['asset_key']],
+                    // 売り止めの物(retired)は、お店に出さない。すでに置いた物・持っている物は、そのまま残る
+                    'meta' => ['asset_key' => $item['asset_key'], ...(($item['retired'] ?? false) ? ['not_for_sale' => true] : [])],
                 ],
             );
         }

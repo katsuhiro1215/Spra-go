@@ -50,6 +50,7 @@ class WorldPlacement
 
         foreach ($tiles as [$tx, $ty]) {
             abort_if(WorldRoads::has($profile, $tx, $ty), 422, 'そこには、あなたの引いた道があるよ。');
+            abort_if(WorldWater::has($profile, $tx, $ty), 422, 'そこには、あなたの引いた水があるよ。');
         }
 
         $occupied = self::occupied($profile, $item->id);

@@ -60,6 +60,12 @@ export type WorldLand = {
   custom_paths?: Tile[];
   /** 引ける数の上限(マス) */
   roads_max?: number;
+  /** 自分で引いた水だけ(消せる水。docs/design/2026-12-08-town-water-design.md) */
+  custom_water?: Tile[];
+  /** 引ける水の数の上限(マス) */
+  water_max?: number;
+  /** 水の道具がつかえるレベル */
+  water_min_level?: number;
   blocked: Tile[];
   /** 海のマス(陸の四隅を欠いた海岸線。地図の外と同じで、開いた区画の中でも陸ではない) */
   water?: Tile[];

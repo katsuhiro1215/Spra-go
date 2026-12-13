@@ -31,6 +31,13 @@ class RepairWorldCommand extends Command
         }
         $this->info(($dryRun ? '消す(--dry-run のため、まだ消していません)' : '消しました').': 引いた道 '.array_sum(array_map('count', $roads)).'マス');
 
+        // 引いた水も同じ(道と重なるときは道を残す)
+        $waters = WorldRepair::waters($dryRun);
+        foreach ($waters as $profileId => $tiles) {
+            $this->line("プロフィール {$profileId}: 引いた水 ".count($tiles).'マス（'.implode(' ', array_map(fn ($t) => "({$t[0]},{$t[1]})", $tiles)).'）');
+        }
+        $this->info(($dryRun ? '消す(--dry-run のため、まだ消していません)' : '消しました').': 引いた水 '.array_sum(array_map('count', $waters)).'マス');
+
         return self::SUCCESS;
     }
 }

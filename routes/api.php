@@ -81,6 +81,7 @@ use App\Support\Words;
 use App\Support\WorldLand;
 use App\Support\WorldPlacement;
 use App\Support\WorldRoads;
+use App\Support\WorldWater;
 use App\Support\Zukan;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Http\Request;
@@ -1698,6 +1699,24 @@ Route::middleware(['auth:sanctum'])->prefix('world')->name('world.')->group(func
 
         return ['custom_paths' => WorldRoads::apply($profile, $add, $remove)];
     })->name('roads');
+
+    // 自分で水を引く・消す(docs/design/2026-12-08-town-water-design.md 5章)。全部通るか、全部通らないか
+    Route::post('/water', function (Request $request) {
+        $profile = ActiveProfile::require($request);
+        $data = $request->validate([
+            'add' => ['array', 'max:100'],
+            'add.*' => ['array', 'size:2'],
+            'add.*.*' => ['integer'],
+            'remove' => ['array', 'max:100'],
+            'remove.*' => ['array', 'size:2'],
+            'remove.*.*' => ['integer'],
+        ]);
+        $add = array_map('array_values', $data['add'] ?? []);
+        $remove = array_map('array_values', $data['remove'] ?? []);
+        abort_if($add === [] && $remove === [], 422, '引く水も、消す水もないよ。');
+
+        return ['custom_water' => WorldWater::apply($profile, $add, $remove)];
+    })->name('water');
 
     Route::get('/', function (Request $request) {
         $profile = ActiveProfile::require($request);

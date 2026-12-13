@@ -2,6 +2,7 @@ import { GROUND_DECALS } from "../ground-art";
 import { HALF_H, HALF_W, LAND_THICKNESS, tileCenter } from "../iso";
 import { BLEND_FALLBACK, SOIL } from "./palette";
 import { drawClouds } from "./draw-clouds";
+import type { Flow } from "../water/water-kind";
 import { CLIFF_SRC, type GroundModel, type SceneModel } from "./scene-model";
 
 /**
@@ -225,8 +226,41 @@ function pondOutline(ponds: [number, number][]): Path2D {
   return outline;
 }
 
+/** 川のマスの、流れの線(向きは、となりの水のマスで決まる)。マスの中心を原点に、マス座標の向きで引く */
+function drawFlow(ctx: Ctx, x: number, y: number, flow: Flow) {
+  if (!flow) return;
+  ctx.save();
+  const at = (du: number, dv: number): [number, number] => corner(x + 0.5 + du, y + 0.5 + dv);
+  ctx.beginPath();
+  if (flow.type === "line") {
+    const [ax, ay] = flow.axis;
+    const [px, py] = [-ay, ax];
+    for (const o of [-0.17, 0.17]) {
+      const [x1, y1] = at(ax * 0.3 + px * o, ay * 0.3 + py * o);
+      const [x2, y2] = at(-ax * 0.3 + px * o, -ay * 0.3 + py * o);
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+    }
+  } else {
+    const { a, b } = flow;
+    for (const o of [-0.17, 0.17]) {
+      const [x1, y1] = at(a[0] * 0.42 + b[0] * o, a[1] * 0.42 + b[1] * o);
+      const [x2, y2] = at(b[0] * 0.42 + a[0] * o, b[1] * 0.42 + a[1] * o);
+      const [cx, cy] = at((a[0] + b[0]) * o, (a[1] + b[1]) * o);
+      ctx.moveTo(x1, y1);
+      ctx.quadraticCurveTo(cx, cy, x2, y2);
+    }
+  }
+  ctx.strokeStyle = "rgba(236,252,240,0.8)";
+  ctx.lineWidth = 1.6;
+  ctx.lineCap = "round";
+  ctx.stroke();
+  ctx.restore();
+}
+
 function drawPonds(ctx: Ctx, ground: GroundModel) {
   if (ground.ponds.length === 0) return;
+  const rivers = new Map(ground.rivers.map((r) => [`${r.x},${r.y}`, r.flow]));
   const shape = new Path2D();
   for (const [x, y] of ground.ponds) tilePath(shape, x, y);
   const outline = pondOutline(ground.ponds);
@@ -273,7 +307,10 @@ function drawPonds(ctx: Ctx, ground: GroundModel) {
       ctx.ellipse(sx + ((a + i * 37) % 30) - 15, sy + ((a + i * 23) % 14) - 7, 10 + i * 6, 2.5, 0, 0.15, 2.6);
       ctx.stroke();
     }
-    if (a % 3 === 0) {
+    const flow = rivers.get(`${x},${y}`);
+    if (rivers.has(`${x},${y}`)) {
+      drawFlow(ctx, x, y, flow ?? null);
+    } else if (a % 3 === 0) {
       ctx.fillStyle = "#87ae66";
       ctx.beginPath();
       ctx.ellipse(sx + (a % 20) - 10, sy + (a % 10) - 5, 7, 3.2, 0, 0.2, 6.1);

@@ -262,6 +262,12 @@ class UserProfile extends Model
         return $this->hasMany(ProfileRoad::class);
     }
 
+    /** 自分で引いた町の水(docs/design/2026-12-08-town-water-design.md) */
+    public function waters(): HasMany
+    {
+        return $this->hasMany(ProfileWater::class);
+    }
+
     public function seeds(): HasMany
     {
         return $this->hasMany(ProfileSeed::class);

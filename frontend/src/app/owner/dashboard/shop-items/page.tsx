@@ -378,7 +378,7 @@ export default function Page() {
                   <Detail label="絵のキー" value={`${detail.meta.asset_key}(${artLabel(detail.meta.asset_key)})`} />
                 )}
                 {detail.meta?.souvenir_of && <Detail label="おみやげ" value={`${detail.meta.souvenir_of}で入手`} />}
-                {detail.meta?.not_for_sale && <Detail label="販売" value="非売品(種から咲く・旅で入手)" />}
+                {detail.meta?.not_for_sale && <Detail label="販売" value="非売品(種から咲く・旅で入手・販売終了)" />}
                 <Detail label="持っている数" value={`${detail.owned_count}個(全プレイヤーの合計)`} />
               </dl>
               <DialogFooter>

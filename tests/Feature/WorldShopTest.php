@@ -183,3 +183,36 @@ it('Owner管理画面のアイテム一覧に、カテゴリ・大きさ・持�
     expect($rows[$bakery->id])->toMatchArray(['category' => 'house', 'w' => 2, 'h' => 2, 'owned_count' => 2])
         ->and($rows[$potion->id])->toMatchArray(['category' => null, 'w' => null, 'h' => null, 'owned_count' => 0]);
 });
+
+it('小川3種は、お店に出ない・買えない。すでに持っている物は、そのまま町に置ける(町の水の地形化)', function () {
+    $this->seed(WorldItemSeeder::class);
+    $profile = createActiveProfile();
+    $profile->update(['points' => 100000, 'level' => 10]);
+    $retired = ShopItem::query()->whereIn('meta->asset_key', ['stream', 'stream_curve', 'stream_pool'])->get();
+
+    expect($retired)->toHaveCount(3);
+    $listed = collect($this->getJson('/api/shop')->assertOk()->json())->pluck('asset_key');
+    foreach ($retired as $item) {
+        expect($listed)->not->toContain($item->assetKey());
+        $this->postJson("/api/shop/{$item->id}/purchase")->assertStatus(422);
+    }
+    // 小さな池・わき水の泉は、そのまま売る
+    expect($listed)->toContain('spring');
+
+    // 売り止めの前に買った物は、バッグにあり、置ける
+    $owned = $profile->worldItems()->create(['shop_item_id' => $retired->first()->id]);
+    $this->patchJson("/api/world/items/{$owned->id}", ['x' => 5, 'y' => 5])->assertOk();
+});
+
+it('売り止めのあとにシーダーを流し直しても、持っている小川・置いた小川は残り、売り止めのまま', function () {
+    $this->seed(WorldItemSeeder::class);
+    $profile = createActiveProfile();
+    $stream = ShopItem::query()->where('meta->asset_key', 'stream')->firstOrFail();
+    $owned = $profile->worldItems()->create(['shop_item_id' => $stream->id, 'x' => 5, 'y' => 5]);
+
+    $this->seed(WorldItemSeeder::class);
+
+    expect($owned->fresh()->shop_item_id)->toBe($stream->id)
+        ->and($owned->fresh()->x)->toBe(5)
+        ->and($stream->fresh()->meta['not_for_sale'])->toBeTrue();
+});

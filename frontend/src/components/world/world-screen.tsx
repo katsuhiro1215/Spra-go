@@ -75,6 +75,8 @@ import { WorldHud } from "./world-hud";
 import { WorldScene } from "./world-scene";
 import type { RoadControls } from "./canvas/town-canvas";
 import { sendRoads } from "./roads/road-api";
+import { sendWater } from "./water/water-api";
+import { canDigAt, canFillAt, canUseWater, diffWaterStroke, withCustomWater } from "./water/water-edit";
 import {
   applyEdit,
   canDrawAt,
@@ -88,7 +90,7 @@ import {
   withCustomRoads,
   type Edit,
 } from "./roads/road-edit";
-import { RoadToolbar, type RoadMode } from "./roads/road-toolbar";
+import { RoadToolbar, type RoadLayer, type RoadMode } from "./roads/road-toolbar";
 import { AutoFurigana } from "@/components/app/auto-furigana";
 
 const WELCOME_AMOUNT = 100;
@@ -113,7 +115,13 @@ export function WorldScreen() {
   const [message, setMessage] = useState<string | null>(null);
   // 道をつくる道具(docs/design/2026-10-19-town-roads-design.md)。null は、道具を出していない
   const [roadMode, setRoadMode] = useState<RoadMode | null>(null);
-  const [roadHistory, setRoadHistory] = useState(emptyHistory);
+  // 道具が引くもの(道・水。docs/design/2026-12-08-town-water-design.md)。道具を開くたび、道に戻す
+  const [roadLayer, setRoadLayer] = useState<RoadLayer>("road");
+  // もどす・やりなおすは、道と水で別々に持つ(切り替えても、取り違えない)
+  const [histories, setHistories] = useState({ road: emptyHistory(), water: emptyHistory() });
+  const roadHistory = histories[roadLayer];
+  const setLayerHistory = (layer: RoadLayer, update: (h: ReturnType<typeof emptyHistory>) => ReturnType<typeof emptyHistory>) =>
+    setHistories((all) => ({ ...all, [layer]: update(all[layer]) }));
   // 道をつくる間の短いお知らせ(上の赤い帯だと、地図がずれて引きにくいので、道具の上に出す)
   const [roadNote, setRoadNote] = useState<string | null>(null);
   const roadQueue = useRef<Promise<void>>(Promise.resolve());
@@ -619,18 +627,31 @@ export function WorldScreen() {
   }
 
   // 道を引く・消す: 画面にすぐ反映し、サーバーへは順番に送る(送っている間に次を送らない)。失敗したら、サーバーの道に戻す
-  function commitRoadEdit(edit: Edit) {
+  function commitRoadEdit(edit: Edit, layer: RoadLayer) {
     if (!world || isEmptyEdit(edit)) return;
-    setWorld((prev) => (prev ? { ...prev, land: withCustomRoads(prev.land, applyEdit(prev.land.custom_paths ?? [], edit)) } : prev));
+    // 送っている間に道具を切り替えても、この操作は、始めたときのもの(道か水か)に送る
+    const isWater = layer === "water";
+    setWorld((prev) =>
+      prev
+        ? {
+            ...prev,
+            land: isWater
+              ? withCustomWater(prev.land, applyEdit(prev.land.custom_water ?? [], edit))
+              : withCustomRoads(prev.land, applyEdit(prev.land.custom_paths ?? [], edit)),
+          }
+        : prev,
+    );
     roadQueue.current = roadQueue.current.then(async () => {
-      const result = await sendRoads(edit);
+      const result = await (isWater ? sendWater(edit) : sendRoads(edit));
       if (result.ok) {
-        setWorld((prev) => (prev ? { ...prev, land: withCustomRoads(prev.land, result.custom) } : prev));
+        setWorld((prev) =>
+          prev ? { ...prev, land: isWater ? withCustomWater(prev.land, result.custom) : withCustomRoads(prev.land, result.custom) } : prev,
+        );
         return;
       }
       setRoadNote(result.message);
       setEvent({ kind: "error", at: Date.now() });
-      setRoadHistory(emptyHistory());
+      setLayerHistory(layer, emptyHistory);
       const res = await apiFetch("/api/world").catch(() => null);
       if (res?.ok) {
         const fresh = (await res.json()) as WorldData;
@@ -641,28 +662,41 @@ export function WorldScreen() {
 
   function handleRoadStroke(tiles: [number, number][]) {
     if (!world || (roadMode !== "draw" && roadMode !== "erase")) return;
-    const edit = diffStroke(roadMode, tiles, world.land, world.items);
+    const isWater = roadLayer === "water";
+    const edit = isWater ? diffWaterStroke(roadMode, tiles, world.land, world.items) : diffStroke(roadMode, tiles, world.land, world.items);
     if (isEmptyEdit(edit)) {
-      if (tiles.length > 0) setRoadNote(roadMode === "draw" ? "ここには、道をひけないよ。" : "ここには、消せる道がないよ。");
+      if (tiles.length > 0) {
+        const noun = isWater ? "水" : "道";
+        setRoadNote(roadMode === "draw" ? `ここには、${noun}をひけないよ。` : `ここには、消せる${noun}がないよ。`);
+      }
       return;
     }
     setRoadNote(null);
-    setRoadHistory((history) => recordEdit(history, edit));
-    commitRoadEdit(edit);
+    setLayerHistory(roadLayer, (history) => recordEdit(history, edit));
+    commitRoadEdit(edit, roadLayer);
+  }
+
+  // もどす・やりなおすで足すマスが、いまはもう引けないとき(別の層で使ったなど)は、送らずにお知らせだけ出す。履歴は残す
+  function editStillValid(edit: Edit): boolean {
+    if (!world) return false;
+    const fits = roadLayer === "water" ? canDigAt : canDrawAt;
+    if (edit.add.every(([x, y]) => fits(world.land, world.items, x, y))) return true;
+    setRoadNote(`そこは、いま${roadLayer === "water" ? "水" : "道"}をひけないよ。`);
+    return false;
   }
 
   function undoRoad() {
     const undone = undoEdit(roadHistory);
-    if (!undone) return;
-    setRoadHistory(undone.history);
-    commitRoadEdit(undone.edit);
+    if (!undone || !editStillValid(undone.edit)) return;
+    setLayerHistory(roadLayer, () => undone.history);
+    commitRoadEdit(undone.edit, roadLayer);
   }
 
   function redoRoad() {
     const redone = redoEdit(roadHistory);
-    if (!redone) return;
-    setRoadHistory(redone.history);
-    commitRoadEdit(redone.edit);
+    if (!redone || !editStillValid(redone.edit)) return;
+    setLayerHistory(roadLayer, () => redone.history);
+    commitRoadEdit(redone.edit, roadLayer);
   }
 
   useEffect(() => {
@@ -676,8 +710,15 @@ export function WorldScreen() {
     setSelected(null);
     setMessage(null);
     setRoadNote(null);
-    setRoadHistory(emptyHistory());
+    setHistories({ road: emptyHistory(), water: emptyHistory() });
+    setRoadLayer("road");
     setRoadMode("draw");
+  }
+
+  function switchRoadLayer(layer: RoadLayer) {
+    if (layer === roadLayer) return;
+    setRoadNote(null);
+    setRoadLayer(layer);
   }
 
   const roadControls: RoadControls | null =
@@ -686,7 +727,14 @@ export function WorldScreen() {
           tool: roadMode,
           width: world.land.width,
           height: world.land.height,
-          valid: (x, y) => (roadMode === "erase" ? canEraseAt(world.land, x, y) : canDrawAt(world.land, world.items, x, y)),
+          valid: (x, y) =>
+            roadLayer === "water"
+              ? roadMode === "erase"
+                ? canFillAt(world.land, x, y)
+                : canDigAt(world.land, world.items, x, y)
+              : roadMode === "erase"
+                ? canEraseAt(world.land, x, y)
+                : canDrawAt(world.land, world.items, x, y),
           onStroke: handleRoadStroke,
         }
       : null;
@@ -893,6 +941,9 @@ export function WorldScreen() {
 
       {roadMode && (
         <RoadToolbar
+          layer={roadLayer}
+          waterAvailable={!!world && canUseWater(world.land, world.profile.level)}
+          onLayer={switchRoadLayer}
           mode={roadMode}
           canUndo={roadHistory.past.length > 0}
           canRedo={roadHistory.future.length > 0}

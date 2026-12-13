@@ -284,6 +284,16 @@ describe("池", () => {
     expect(withWater([[3, 3]]).ground.ponds).toEqual([]); // 東が雲の区画(竹林)
     expect(buildSceneModel(input()).ground.ponds).toEqual([]);
   });
+
+  it("自分で引いた水(custom_water)も、池の絵として地面に入り、小物は出ない(docs/design/2026-12-08-town-water-design.md 4章)", () => {
+    const custom: [number, number][] = [
+      [1, 1],
+      [2, 1],
+    ];
+    const model = buildSceneModel(input({ land: { ...land, custom_water: custom, blocked: [...land.blocked, ...custom] } }));
+    expect(model.ground.ponds).toEqual(custom);
+    expect(model.ground.decals.some((d) => custom.some(([x, y]) => d.x === x && d.y === y))).toBe(false);
+  });
 });
 
 describe("長方形のアイテム", () => {

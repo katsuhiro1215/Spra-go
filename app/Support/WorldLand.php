@@ -184,6 +184,7 @@ class WorldLand
         $open = fn (int $x, int $y) => self::isOpen($x, $y, $level);
         // 自分で引いた道は、もとの道と同じに、paths と blocked(置けない)に入れる。引いた道だけの一覧は custom_paths
         $custom = $profile ? array_values(array_filter(WorldRoads::tiles($profile), fn (array $t) => $open($t[0], $t[1]))) : [];
+        $customWater = $profile ? array_values(array_filter(WorldWater::tiles($profile), fn (array $t) => $open($t[0], $t[1]))) : [];
 
         return [
             'width' => self::width(),
@@ -193,7 +194,10 @@ class WorldLand
             'paths' => [...array_values(array_filter(self::paths(), fn (array $t) => $open($t[0], $t[1]))), ...$custom],
             'custom_paths' => $custom,
             'roads_max' => (int) config('world.roads.max'),
-            'blocked' => [...array_values(array_filter(self::blocked(), fn (array $t) => $open($t[0], $t[1]))), ...$custom],
+            'custom_water' => $customWater,
+            'water_max' => (int) config('world.water_tool.max'),
+            'water_min_level' => (int) config('world.water_tool.min_level'),
+            'blocked' => [...array_values(array_filter(self::blocked(), fn (array $t) => $open($t[0], $t[1]))), ...$custom, ...$customWater],
             'water' => self::water(),
             'spru' => config('world.land.spru'),
         ];

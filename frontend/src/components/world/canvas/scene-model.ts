@@ -1,3 +1,4 @@
+import { riverTiles, type RiverTile } from "../water/water-kind";
 import { bloomRect, type Bloom } from "@/components/spru/bloom";
 import type { SpruView } from "@/components/spru/mood";
 import { plantImage } from "@/components/spru/plant";
@@ -110,6 +111,8 @@ export type GroundModel = {
   plots: { key: string; ground: Ground; points: Pt[]; art: { src: string; size: number } }[];
   /** 池のマス(まわりが開いた陸でかこまれた水。陸の中の池として描く) */
   ponds: Tile[];
+  /** ponds のうち、川のマスと、その流れの線(池のマスは入らない。はすは池にだけ出す) */
+  rivers: RiverTile[];
   /** 絵のない地面の市松 */
   checker: { x: number; y: number; color: string }[];
   pathTiles: Tile[];
@@ -245,7 +248,8 @@ export function buildGroundModel(input: Pick<SceneInput, "land" | "items" | "com
       points: parsePoints(plotPoints(plot)),
       art: { src: GROUND_ART[plot.ground]!.src, size: GROUND_ART[plot.ground]!.size },
     })),
-    ponds: pondTiles(land),
+    ponds: [...pondTiles(land), ...(land.custom_water ?? [])],
+    rivers: riverTiles(land.custom_water ?? [], pondTiles(land)),
     checker,
     pathTiles,
     road: road ? { src: road.art.src, size: road.art.size } : null,

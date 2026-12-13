@@ -148,6 +148,9 @@ return [
     // 自分で引ける道(docs/design/2026-10-19-town-roads-design.md)。max は引ける数の上限(マス)
     'roads' => ['max' => 300],
 
+    // 自分で引ける水(docs/design/2026-12-08-town-water-design.md)。max は引ける数の上限(マス)、min_level はつかえるレベル
+    'water_tool' => ['max' => 100, 'min_level' => 3],
+
     'land' => [
         'plots' => [
             ['key' => 'town', 'name' => 'はじまりの町', 'x' => 0, 'y' => 0, 'w' => 7, 'h' => 7, 'min_level' => 1, 'ground' => 'grass'],
